@@ -1,0 +1,91 @@
+"""Matched retrieval control. Reject incomplete runs; never label recall LLM accuracy."""
+import argparse
+from collections import defaultdict
+import gzip
+import json
+from pathlib import Path
+import numpy as np
+import run_m2w as M
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def ci_mean(rows):
+    by = defaultdict(list)
+    for task, value in rows:
+        by[task].append(value)
+    if not by:
+        return [None, None, None]
+    sums = np.array([[sum(by[t]), len(by[t])] for t in sorted(by)], dtype=float)
+    rng = np.random.default_rng(20261008)
+    totals = sums[rng.integers(len(sums), size=(2000, len(sums)))].sum(axis=1)
+    return [float(sums[:, 0].sum()/sums[:, 1].sum()), *np.percentile(totals[:, 0]/totals[:, 1], [2.5, 97.5]).tolist()]
+
+
+def main(intents):
+    suffix = "" if intents == "quoted" else "_lf2"
+    comp = {r["sid"] for r in M.load_jsonl(str(ROOT / f"results/m2w_compiled{suffix}.jsonl")) if r.get("query")}
+    expected = set()
+    for p in sorted((ROOT / "data/m2w_views").glob("*.json.gz")):
+        sid = p.name[:-8]
+        if sid not in comp:
+            continue
+        with gzip.open(p, "rt") as f:
+            variants = json.load(f)["variants"]
+        expected.update((sid, op) for op, v in variants.items() if op == "BASE" or any(v["applied"].values()))
+    source = M.load_jsonl(str(ROOT / f"results/cross_encoder_{intents}_mps.jsonl"))
+    ce = {(r["sid"], r["op"]): r for r in source}
+    if len(ce) != len(source) or set(ce) != expected:
+        raise RuntimeError(f"Incomplete/duplicate run: expected={len(expected)}, observed={len(source)}, missing={len(expected-set(ce))}")
+    old = {(r["sid"], r["op"]): r for r in M.load_jsonl(str(ROOT / f"results/m2w_llm_ground_q7{suffix}.jsonl"))}
+    if not expected <= set(old):
+        raise RuntimeError("Missing baseline shortlist records")
+    out = {"intents": intents, "n_steps": sum(op == "BASE" for _, op in ce), "n_rows": len(ce),
+           "ranker": source[0]["model"], "revision": source[0]["revision"],
+           "bootstrap": "2000 task-cluster replicates; seed 20261008",
+           "interpretation": "Retrieval recall/top-1 relevance, not downstream LLM grounding accuracy. Same step-only query and pools.", "views": {}}
+    for view in ("ax", "mindact", "rawdom"):
+        result = {}
+        for op in M.VARIANTS:
+            keys = [k for k in sorted(ce) if k[1] == op]
+            for k in keys:
+                if ce[k]["g"][view]["n_cands"] != old[k]["g"][view]["n_cands"]:
+                    raise RuntimeError("Candidate count mismatch")
+            measures = {"ce_recall15": [], "minilm_recall15": [], "recall15_difference": [], "ce_top1": []}
+            for k in keys:
+                c, b = ce[k]["g"][view], old[k]["g"][view]
+                task = ce[k]["task_id"]
+                for name, val in [("ce_recall15", c["gold_in_topk"]), ("minilm_recall15", b["gold_in_topk"]),
+                                  ("recall15_difference", int(c["gold_in_topk"])-int(b["gold_in_topk"])), ("ce_top1", c["top1_hit"])]:
+                    measures[name].append((task, val))
+            result[op] = {"n": len(keys), "metrics": {m: ci_mean(v) for m, v in measures.items()}}
+        frontier = {}
+        # Match the manuscript's single-operator pool: do not double count ALL.
+        for state in (True, False):
+            pairs = [(ce[(sid, "BASE")]["g"][view], r["g"][view]) for (sid, op), r in ce.items()
+                     if op not in ("BASE", "ALL") and r["frontier"] == state]
+            ncorrect = sum(b["top1_hit"] for b, _ in pairs)
+            frontier[str(state)] = {"n": len(pairs), "top1_selection_changes": sum(b["top1_mark"] != d["top1_mark"] for b,d in pairs),
+                                    "clean_top1_correct": ncorrect,
+                                    "top1_correct_to_wrong": sum(b["top1_hit"] and not d["top1_hit"] for b,d in pairs),
+                                    "shortlist_changes": sum(b["shortlist_marks"] != d["shortlist_marks"] for b,d in pairs)}
+        out["views"][view] = {"operators": result, "frontier": frontier}
+    (ROOT / f"results/cross_encoder_summary_{intents}.json").write_text(json.dumps(out, indent=2)+"\n")
+    if intents in ("quoted", "lf2"):
+        macros = []
+        prefix = "ce" if intents == "quoted" else "ceLf"
+        for view, label in (("ax", "Ax"), ("mindact", "Ma"), ("rawdom", "Raw")):
+            metrics = out["views"][view]["operators"]["BASE"]["metrics"]
+            for key, short in (("ce_recall15", "Recall"), ("recall15_difference", "Gain")):
+                p, lo, hi = metrics[key]
+                macros.append("\\newcommand{\\%s%s%s}{%.1f}\n" % (prefix,short,label,100*p))
+                macros.append("\\newcommand{\\%s%s%sCI}{%.1f, %.1f}\n" % (prefix,short,label,100*lo,100*hi))
+        filename = "cross-encoder-numbers.tex" if intents == "quoted" else "cross-encoder-lf-numbers.tex"
+        (ROOT.parent / "manuscript" / filename).write_text("% Generated by analyze_cross_encoder.py\n"+"".join(macros))
+    print(json.dumps({v: {"BASE": r["operators"]["BASE"], "frontier": r["frontier"]} for v,r in out["views"].items()}, indent=2))
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--intents", choices=("quoted", "lf2"), default="quoted")
+    main(p.parse_args().intents)

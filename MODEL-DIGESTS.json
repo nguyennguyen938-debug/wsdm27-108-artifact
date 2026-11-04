@@ -1,0 +1,281 @@
+{
+  "models": [
+    {
+      "repo": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+      "revision": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+      "resolved_sha": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+      "files": [
+        {
+          "path": "config.json",
+          "git_blob": "151502158a020c611321e9526c2a225b6ac159d0",
+          "sha256": null,
+          "size": 841
+        },
+        {
+          "path": "generation_config.json",
+          "git_blob": "cdb9fc9fa399db7f238933ee017a53ac093a893a",
+          "sha256": null,
+          "size": 243
+        },
+        {
+          "path": "merges.txt",
+          "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+          "sha256": null,
+          "size": 1671839
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "git_blob": "ed95ad79f5a2a4da8fae536a3c4dfb76d232b4d8",
+          "sha256": "4ad6e70f93823a9228931615e04b5e9293854c236fb4bd5f85e27f3b600605ad",
+          "size": 3996422976
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "git_blob": "f8bf62c98e4a7adeccf413e8631b88a3585006e5",
+          "sha256": "920a8cc9d3c81668f18014a69bb041ab8bab22a31640a713f90f5e7580e2f126",
+          "size": 1574406784
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "git_blob": "bca75b7cf2f2ee31586b7455a57eb559436dc2ad",
+          "sha256": null,
+          "size": 62662
+        },
+        {
+          "path": "tokenizer.json",
+          "git_blob": "443909a61d429dff23010e5bddd28ff530edda00",
+          "sha256": null,
+          "size": 7031645
+        },
+        {
+          "path": "tokenizer_config.json",
+          "git_blob": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+          "sha256": null,
+          "size": 7305
+        },
+        {
+          "path": "vocab.json",
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "sha256": null,
+          "size": 2776833
+        }
+      ]
+    },
+    {
+      "repo": "Qwen/Qwen2.5-32B-Instruct-AWQ",
+      "revision": "5c7cb76a268fc6cfbb9c4777eb24ba6e27f9ee6c",
+      "resolved_sha": "5c7cb76a268fc6cfbb9c4777eb24ba6e27f9ee6c",
+      "files": [
+        {
+          "path": "config.json",
+          "git_blob": "3be673dd7e8109d5f4ef1808d12fb946e0e8549d",
+          "sha256": null,
+          "size": 841
+        },
+        {
+          "path": "generation_config.json",
+          "git_blob": "cdb9fc9fa399db7f238933ee017a53ac093a893a",
+          "sha256": null,
+          "size": 243
+        },
+        {
+          "path": "merges.txt",
+          "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+          "sha256": null,
+          "size": 1671839
+        },
+        {
+          "path": "model-00001-of-00005.safetensors",
+          "git_blob": "66b436d35cbb4aa5de58262da6ace16df57d75f1",
+          "sha256": "548f5c7078e297088c74bec4443bfe9e3b4183ee7457f328107c37a5eb861ea1",
+          "size": 3943575336
+        },
+        {
+          "path": "model-00002-of-00005.safetensors",
+          "git_blob": "cf67bc7cd909647150a47ea8dc680eda05897ff2",
+          "sha256": "735d1b5aa8ef01420f2079b355d84cfa7a4b37571d44715276b3b903c06d65d8",
+          "size": 3980134208
+        },
+        {
+          "path": "model-00003-of-00005.safetensors",
+          "git_blob": "490d5d137d619a09a2641b5c4ba96fed847bcedd",
+          "sha256": "f158db037c405677ea6ca21a5cb67a800ddc256217c722c0dee0eb31f3f75fb8",
+          "size": 3947411392
+        },
+        {
+          "path": "model-00004-of-00005.safetensors",
+          "git_blob": "1a6e271a12033a2b585096b1f1c1e777a55b3c70",
+          "sha256": "ece82d2cd5ecc9691572aae55cf2d66fa52edd2c199d5a6dccb8182145bae59c",
+          "size": 3980134240
+        },
+        {
+          "path": "model-00005-of-00005.safetensors",
+          "git_blob": "e309ffdbbfa1ee4aa073fb3a45b0eb5e585b2f7c",
+          "sha256": "1af3bf12ce80cf2f85bacb57a7d2fd584712a945f481cf394f0c7b17983269e5",
+          "size": 3477738728
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "git_blob": "b31675298097719673d7208a456e2dc37d132400",
+          "sha256": null,
+          "size": 143195
+        },
+        {
+          "path": "tokenizer.json",
+          "git_blob": "443909a61d429dff23010e5bddd28ff530edda00",
+          "sha256": null,
+          "size": 7031645
+        },
+        {
+          "path": "tokenizer_config.json",
+          "git_blob": "07bfe0640cb5a0037f9322287fbfc682806cf672",
+          "sha256": null,
+          "size": 7305
+        },
+        {
+          "path": "vocab.json",
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "sha256": null,
+          "size": 2776833
+        }
+      ]
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "resolved_sha": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "files": [
+        {
+          "path": "1_Pooling/config.json",
+          "git_blob": "d1514c3162bbe87b343f565fadc62e6c06f04f03",
+          "sha256": null,
+          "size": 190
+        },
+        {
+          "path": "config.json",
+          "git_blob": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00",
+          "sha256": null,
+          "size": 612
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "git_blob": "fd1b291129c607e5d49799f87cb219b27f98acdf",
+          "sha256": null,
+          "size": 116
+        },
+        {
+          "path": "data_config.json",
+          "git_blob": "2e85f0eac205cf444bdf97ede4935603ca6a0416",
+          "sha256": null,
+          "size": 39265
+        },
+        {
+          "path": "model.safetensors",
+          "git_blob": "d49eff1e4a6f0e3ba5069f21c6d20aad156dd2c9",
+          "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+          "size": 90868376
+        },
+        {
+          "path": "modules.json",
+          "git_blob": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+          "sha256": null,
+          "size": 349
+        },
+        {
+          "path": "openvino/openvino_model.bin",
+          "git_blob": "b706c3c25989b3595ebf22cfbb565e0e619dcb6b",
+          "sha256": "8b86cab4722e2aefab310cf96d4d5a9eb3b187f7d9670a082afc55c7fa0d392a",
+          "size": 90265744
+        },
+        {
+          "path": "openvino/openvino_model_qint8_quantized.bin",
+          "git_blob": "7a3e2ea667afee1712b24ac4096126e029de7fdc",
+          "sha256": "c92ea4af3c6bc7b4a0f3b3d61b147c850f4dbdd7c9e7beee0c0c70dc12da289b",
+          "size": 22933664
+        },
+        {
+          "path": "pytorch_model.bin",
+          "git_blob": "3417920b056b9a3d4257fba7a8bae5c5ae2910d6",
+          "sha256": "c3a85f238711653950f6a79ece63eb0ea93d76f6a6284be04019c53733baf256",
+          "size": 90888945
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "git_blob": "59d594003bf59880a884c574bf88ef7555bb0202",
+          "sha256": null,
+          "size": 53
+        },
+        {
+          "path": "special_tokens_map.json",
+          "git_blob": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+          "sha256": null,
+          "size": 112
+        },
+        {
+          "path": "tokenizer.json",
+          "git_blob": "cb202bfe2e3c98645018a6d12f182a434c9d3e02",
+          "sha256": null,
+          "size": 466247
+        },
+        {
+          "path": "tokenizer_config.json",
+          "git_blob": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0",
+          "sha256": null,
+          "size": 350
+        },
+        {
+          "path": "vocab.txt",
+          "git_blob": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+          "sha256": null,
+          "size": 231508
+        }
+      ]
+    }
+  ],
+  "ollama": {
+    "name": "qwen2.5:7b",
+    "manifest_sha256": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "manifest": {
+      "schemaVersion": 2,
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "config": {
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "digest": "sha256:2f15b3218f0552c60647ce60ada83632d2c09755b16259b13e3e4458e9ae419d",
+        "size": 487
+      },
+      "layers": [
+        {
+          "mediaType": "application/vnd.ollama.image.model",
+          "digest": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+          "size": 4683073952
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.system",
+          "digest": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+          "size": 68
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.template",
+          "digest": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+          "size": 1482
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.license",
+          "digest": "sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+          "size": 11343
+        }
+      ]
+    },
+    "evidence": "Existing local manifest last modified before experiment collection; no experiment-time digest was separately recorded."
+  },
+  "dataset_files": [
+    {
+      "name": "train_10.json",
+      "sha256": "182542d7947b3fa9e90fc57a3d82d4d8f2997ca5a06664217720d7a78a956e33"
+    },
+    {
+      "name": "train_0.json",
+      "sha256": "c8b622901057bca813a6d171733c41e4fc266c2902a23d63b9094c0add3f8f2c"
+    }
+  ]
+}

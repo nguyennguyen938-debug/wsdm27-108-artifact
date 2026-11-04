@@ -1,0 +1,451 @@
+{
+  "schema": 1,
+  "scope": "code-only staging bundle; not a complete reproduction package",
+  "policy": {
+    "data/": "Excluded: all snapshots, third-party datasets, normalized views and indexes.",
+    "results/": "Excluded: all caches, prompts, generated labels, per-example and aggregate outputs pending content review.",
+    "logs/": "Excluded: operational logs can contain prompts or identifying information.",
+    "venv/": "Excluded: dependencies are installed independently.",
+    "default": "Excluded unless the exact relative path is in ALLOW; no wildcard inclusions.",
+    "tunnel_lineage": "All Wayback tunnel captures and descendants are excluded, including real_views, real_compiled and *_ship.sqlite."
+  },
+  "contains_page_snapshots": false,
+  "contains_model_generated_page_derivatives": false,
+  "files": [
+    {
+      "path": "DATA.md",
+      "bytes": 19904,
+      "sha256": "9759d42feae221b94249c20593f2ac2bcda8fc2263ae39e4c9c4a130ea788b71"
+    },
+    {
+      "path": "LINEAGE.json",
+      "bytes": 21229,
+      "sha256": "8ad43090d619df9e081840f13cc439a0138fdfb2bf3940af31475a30b02bdea4"
+    },
+    {
+      "path": "MODEL-DIGESTS.json",
+      "bytes": 9418,
+      "sha256": "e2f0334fda71080f32ac04fe3eaa6226e7ca57406884c5d5917fcabf321a321e"
+    },
+    {
+      "path": "PROOFS.md",
+      "bytes": 8362,
+      "sha256": "dbb9eb53a631fce94e172e81113cd519c860872364ea762aa31ed2b0bf59cc4b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 15128,
+      "sha256": "41652ecc51b555116f2ec44e47b90540edc381a8ae5fde5678470df3da5d5ee0"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 8112,
+      "sha256": "892e600ada159792e6cdd0aaf7a7306b03fec741bd130d94557d2baa285f7a2f"
+    },
+    {
+      "path": "RESCORE.md",
+      "bytes": 4875,
+      "sha256": "18a2992b15bab666b0fce2a9ca8d8c2f434395e0a772f6151069fa7f274781cd"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 7560,
+      "sha256": "4e73ebb40c192159d019b78e4106d7ca81005013b4e3cd0ec1a690581c9660a8"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1720,
+      "sha256": "fa99ce1d77a159f570237fab24858077dbf9f42e906b9fcb685094452dba2afd"
+    },
+    {
+      "path": "code/acquire_reprobreak.py",
+      "bytes": 3800,
+      "sha256": "3f53de87e298c12ffe5e7c1877b60290668b9ed0a351ea2727ec748f62d06bdb"
+    },
+    {
+      "path": "code/analyze_cross_encoder.py",
+      "bytes": 5316,
+      "sha256": "8036d013b28fe8e277849fb224f1bdf474ffcdec76b7a1ee3305dfea0bdea65d"
+    },
+    {
+      "path": "code/analyze_frontier.py",
+      "bytes": 1509,
+      "sha256": "0cb69f14b675efc71ce7e43b7319069f3ab10f9382cb6e7640a9f76952c9c6a0"
+    },
+    {
+      "path": "code/analyze_m2w.py",
+      "bytes": 25399,
+      "sha256": "251fe18ec6084a0ffccb0d09a7f918d6cea636d8c66ef36e7eafa2ac59961a4f"
+    },
+    {
+      "path": "code/analyze_reader.py",
+      "bytes": 2433,
+      "sha256": "8b2c68d6083a2a272a73fe65813143b493848129fa907ad87084e61f75c5f874"
+    },
+    {
+      "path": "code/analyze_reader_retrieval.py",
+      "bytes": 12184,
+      "sha256": "a3f69294951ff8e629c77ae0b523548b07c29fae4ca9b48ab9e673b552a2950c"
+    },
+    {
+      "path": "code/analyze_repair.py",
+      "bytes": 10826,
+      "sha256": "2a6a678207279a4f24c86d2e5855fd5eaf47c4f092ed093606d155e8d4147a9b"
+    },
+    {
+      "path": "code/analyze_semantic_uncertainty.py",
+      "bytes": 4765,
+      "sha256": "a0136a00815cec22ed4117abd2916bc91babed89a186aa78e6bcb7aa5820faf3"
+    },
+    {
+      "path": "code/analyze_sentences.py",
+      "bytes": 1556,
+      "sha256": "8d9382f24a913bb28251b3eb37083e725601e44d33cc8be7f392b0cc32c4c9a7"
+    },
+    {
+      "path": "code/analyze_task_channel.py",
+      "bytes": 4374,
+      "sha256": "8e4f5f1553bd4e6f8cbfa999c322e4ac02d398688aefaa9374ba29e816b4a6c9"
+    },
+    {
+      "path": "code/analyze_verifier_factorial.py",
+      "bytes": 7028,
+      "sha256": "7099433314c3026b0bc4ef229b9607be0ab19953405372bd5d4bc6bfd3fb5161"
+    },
+    {
+      "path": "code/audit_composed_frontier.py",
+      "bytes": 2404,
+      "sha256": "a65cf88f711505a30de0d6469fd02b497eeb7d1332a11b90f17731ba6b608b6e"
+    },
+    {
+      "path": "code/audit_inputs.py",
+      "bytes": 5694,
+      "sha256": "0440ba0a748195103ebc5bafc0eb89d0d3a9dfbffaeeb52c4a2ef572825649dc"
+    },
+    {
+      "path": "code/audit_release_restoration.py",
+      "bytes": 4181,
+      "sha256": "5440ccf46ca410b759d51f83c492c07a69ea84728038e8ddb477767077537270"
+    },
+    {
+      "path": "code/audit_snapshot_resources.py",
+      "bytes": 3372,
+      "sha256": "cbcc57f536b11c5e08858776c4992c1cd25c07fc7ae3b93f1573248e8dbe909b"
+    },
+    {
+      "path": "code/axtree.py",
+      "bytes": 3529,
+      "sha256": "465f7b8555fefae455fd986e2567a543ae2c39d6af82f2c97f4ce7e3d7bc2132"
+    },
+    {
+      "path": "code/build_fixedset.py",
+      "bytes": 1995,
+      "sha256": "2c6c796ffe7746a99f6fb2f9cb69b872dd65d12d366548dd84eda2f0c9d00c41"
+    },
+    {
+      "path": "code/build_m2w.py",
+      "bytes": 2085,
+      "sha256": "d2063d9191dbc1d9a17c593d7e7237a68784b05cd9a124700476ff339a4a2167"
+    },
+    {
+      "path": "code/calibrate_release_edits.py",
+      "bytes": 9388,
+      "sha256": "01e0d27a16d8e289b2a69db9ac4398c75a6387fad1163a104a366930b724c81f"
+    },
+    {
+      "path": "code/capture_reprobreak.py",
+      "bytes": 12392,
+      "sha256": "09dc7a5f82102c4d7d57612b99ea7e65991e0fbb79238fb6b5a635b3fc45bbec"
+    },
+    {
+      "path": "code/cross_encoder_rank.py",
+      "bytes": 5586,
+      "sha256": "6ca767bd892ab552ffb01d09dab028afd5820a10a5c0f8e039a24e4478bc2150"
+    },
+    {
+      "path": "code/determinism.py",
+      "bytes": 1172,
+      "sha256": "d6c067b958d0c6d674aced0a1976e70fc5522f98f048bbe8cdd49b293db03425"
+    },
+    {
+      "path": "code/diagnose_calibrated_ax.py",
+      "bytes": 3090,
+      "sha256": "2580e2ec3a7f90149bbcd8b10aede23bf757576bbcc9fe1ac9ebf170e8a12a0e"
+    },
+    {
+      "path": "code/diagnose_menu_prefix.py",
+      "bytes": 1850,
+      "sha256": "ff941727c4e3b863ec29ba0766e269580c53283de808a159b33e006a0b475576"
+    },
+    {
+      "path": "code/embpick.py",
+      "bytes": 4012,
+      "sha256": "efe5ef847fb315bcd1e80f2be7d283662cbad1664ed65012a48f456441f6d30c"
+    },
+    {
+      "path": "code/enhanced_similo.py",
+      "bytes": 7839,
+      "sha256": "255f3dd587b99b2e00bc94952c8b2a233343aa3d439760b4bccf69095c0898f3"
+    },
+    {
+      "path": "code/evaluate_calibrated_release.py",
+      "bytes": 7096,
+      "sha256": "b5d61aeb98ec110f2eea01aad8f1c84cf3ca1a8c749a4b06dfcd41bc8b3a90ce"
+    },
+    {
+      "path": "code/evaluate_menu_states.py",
+      "bytes": 5494,
+      "sha256": "a8d2d3762804301e5da4736a0e4cc6607c05874c09b32a8f88cb7cb2d2dc2a2f"
+    },
+    {
+      "path": "code/evaluate_reprobreak.py",
+      "bytes": 5957,
+      "sha256": "760386bad947f13e780914e20d74e1928e1c0ac339e450861dd244cb9ce51cf3"
+    },
+    {
+      "path": "code/frontier_extras.py",
+      "bytes": 3558,
+      "sha256": "56bc39804cd1fe7a3460ecfe418657399aa154e01f8b7736fa54d1b3e1f8fc70"
+    },
+    {
+      "path": "code/inventory_distribution_rights.py",
+      "bytes": 5660,
+      "sha256": "5058eb303b8333e702d59c01b95327101f4eca635f67699988def3eb65b59fa4"
+    },
+    {
+      "path": "code/labelfree.py",
+      "bytes": 7021,
+      "sha256": "d4bd7fa092155a6f4141cf42f18cfbd9120730fe67551104a41bbca751c5af43"
+    },
+    {
+      "path": "code/llm.py",
+      "bytes": 5407,
+      "sha256": "61c0ff62d182cb72cd6cc5278908adb508ddf07758ea4fdcd520ac9e0c58c7d3"
+    },
+    {
+      "path": "code/make_revision_numbers.py",
+      "bytes": 5685,
+      "sha256": "3f6a8abecfab8a711c91f69d665be10e2c277447d12a9bb5b5d91746ae46079d"
+    },
+    {
+      "path": "code/make_semantic_table.py",
+      "bytes": 2476,
+      "sha256": "b8cb203a5ee4a29c96dbcdbaec35d30df2d9535190d1f366e93bfc472a0d264e"
+    },
+    {
+      "path": "code/make_table1.py",
+      "bytes": 2330,
+      "sha256": "4c798e0fef8a2d8e2e13bdeee438d7fa62e8d588025ce8c2fe9629d32ccd754d"
+    },
+    {
+      "path": "code/make_tables.py",
+      "bytes": 16382,
+      "sha256": "1947977ab9bf77c452000e6566eceb7c743fafae83428aa785cdc9b21f66766d"
+    },
+    {
+      "path": "code/make_wording_table.py",
+      "bytes": 1239,
+      "sha256": "4965126da05729d36538fc5e6b47d389922b4bf5a3754a2738b55d69a589be93"
+    },
+    {
+      "path": "code/operators.py",
+      "bytes": 12008,
+      "sha256": "de613dc6e4390e772d74f09bcf0aa926a68bb5be9f56e62f523aa2ac1ad945a1"
+    },
+    {
+      "path": "code/package_artifact.py",
+      "bytes": 6073,
+      "sha256": "e383a5d1c3d5f807f46037b88ba76c94a2a2e1b482ab270229a2548a93996af8"
+    },
+    {
+      "path": "code/pages.py",
+      "bytes": 3872,
+      "sha256": "f262ba0857e64e848b1f3786dd17482d593a4695fb6b14e599243f9de6c8d75c"
+    },
+    {
+      "path": "code/paperfig.py",
+      "bytes": 1225,
+      "sha256": "6167a5b864dae59c4876a28439bff41f6d6e5018eb11bc96da9ddc895229ea19"
+    },
+    {
+      "path": "code/probe_reprobreak_menu_states.py",
+      "bytes": 13827,
+      "sha256": "cd67c5bafff22251b437d66cda16cf880963cbc1be5dcf0534912b3161bdb703"
+    },
+    {
+      "path": "code/reader_retrieval_control.py",
+      "bytes": 14057,
+      "sha256": "1ca908e8b18a97c350ec744cf28023058a5a77a3a9a785dafe448618f084bc98"
+    },
+    {
+      "path": "code/reader_retrieval_server.py",
+      "bytes": 5731,
+      "sha256": "e9567a8d16f71c7ce235b4e877d328665708a7b670b133a61d6d3a0e5fc004d5"
+    },
+    {
+      "path": "code/reprobreak_inventory.py",
+      "bytes": 2349,
+      "sha256": "103d6e694fb32268f17594b9b5345f6606bc560dbe4cd0e17d50b5ecf65344ca"
+    },
+    {
+      "path": "code/rescore_semantic_benchmark.py",
+      "bytes": 10928,
+      "sha256": "f0bb0f3b4baf73218e61779345fc39c0eccbbf18fba657054904891eb14c80cf"
+    },
+    {
+      "path": "code/revision_a1_data_counts.py",
+      "bytes": 5407,
+      "sha256": "96bcc8fc1200ad8c78474ac8f581da2867dac453fff6e2360c0393d99941c9cb"
+    },
+    {
+      "path": "code/revision_a1_make_lineage.py",
+      "bytes": 11017,
+      "sha256": "c67521ad92b9a7686c09f26a1574bb3831e565ad2e36ddbc56b93f4649d838f1"
+    },
+    {
+      "path": "code/revision_a1_numbers.py",
+      "bytes": 18648,
+      "sha256": "cc3ad23e764b9d82dcfdffd377d18eea892ac186735dc714c589df0f1581546b"
+    },
+    {
+      "path": "code/revision_a2_analysis.py",
+      "bytes": 32428,
+      "sha256": "2a25a6e9654cb69ebe710a4d8878349725492ae24d37305ebf941798af6d161d"
+    },
+    {
+      "path": "code/revision_a2_run_audit.py",
+      "bytes": 958,
+      "sha256": "5890c7835adb63f877c11b72fde0dd4045743d7a453025eb4ed456a7a4e0c466"
+    },
+    {
+      "path": "code/revision_a3_numbers.py",
+      "bytes": 5832,
+      "sha256": "31b86d7af5dcc28b172e570a5e5d3dbcda552ffc515147e61b99ca116bd4c68d"
+    },
+    {
+      "path": "code/revision_a5_flips.py",
+      "bytes": 11351,
+      "sha256": "7f3dd00a0b85d8a1f2035908840b0608f260c97de1aa1775fb6940e9e4280a49"
+    },
+    {
+      "path": "code/run_m2w.py",
+      "bytes": 15879,
+      "sha256": "a6a4d19e3e6e425a3d804aa362ed7386012c9bff302447b3507ec8e30779d89f"
+    },
+    {
+      "path": "code/sim_bound.py",
+      "bytes": 5429,
+      "sha256": "c7e459a88db2cf95e31cc329ba18940774d139f5412f51e9a702fd75b635e541"
+    },
+    {
+      "path": "code/similo_repro.py",
+      "bytes": 3558,
+      "sha256": "bf695e2c65d990239a8ae079d3851bed7bd7bd643afbcbaeed379cf7182fef1d"
+    },
+    {
+      "path": "code/summarize_input_audit.py",
+      "bytes": 4130,
+      "sha256": "8a22eadfcae6c9fad7ab6f6d9307877b97cd4f667b6271c4800ef513c5ccc9c4"
+    },
+    {
+      "path": "code/summarize_revision_controls.py",
+      "bytes": 3490,
+      "sha256": "809ff625394b0d5499d5e38a48e136928a9b249ddadef6981a42463e7ed4ea01"
+    },
+    {
+      "path": "code/validate_reprobreak.py",
+      "bytes": 7078,
+      "sha256": "22d83962f2872b5a5436fec888f5fddd3685cbc6560d9d4b84e38fdd75225561"
+    },
+    {
+      "path": "code/verifier_factorial.py",
+      "bytes": 9112,
+      "sha256": "8df5cefc952c4f0ae654a73c201917b2ff22290e7877d9e4327734899aa7ccd0"
+    },
+    {
+      "path": "code/verify_ctx.py",
+      "bytes": 2690,
+      "sha256": "4492b5016e682282f98a823402bc3572146d9d9196e068964c150e3a528ee956"
+    },
+    {
+      "path": "code/verify_table1_inputs.py",
+      "bytes": 1148,
+      "sha256": "131294eecee0a15cf51c2fabcb1d8e2e1cf0004e377bf1f92fdfba531b3fd4c8"
+    },
+    {
+      "path": "code/views.py",
+      "bytes": 16654,
+      "sha256": "f8cf2781fbb4fb7e22388b26103c1f50df4e77a9cf204540826ac35db8871da7"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 356,
+      "sha256": "7de40055c7270d9719c357b923c0546f80ecc01e4f215b9228f436f1bce0f932"
+    },
+    {
+      "path": "tests/test_enhanced_similo.py",
+      "bytes": 2062,
+      "sha256": "5f1e73a09e50fad62501583f698a6ad71c0de453442dfbd53c7138ac1b54f727"
+    },
+    {
+      "path": "tests/test_frontier.py",
+      "bytes": 7424,
+      "sha256": "f24fef6f278764d9c537005059e69c89f67fd36f0c4fb328ec8105aa6ee65c48"
+    },
+    {
+      "path": "tests/test_menu_mapping.py",
+      "bytes": 1207,
+      "sha256": "c824cd142befb10a93b8c0b27cf5a42858cd533d226d0d8dd594649b4575615e"
+    },
+    {
+      "path": "tests/test_packaging.py",
+      "bytes": 2381,
+      "sha256": "2a2516c2f6f98d191f3d0fa0fd34f06b37c13c6a4fa4ccf14098312e409d685b"
+    },
+    {
+      "path": "tests/test_ranking.py",
+      "bytes": 780,
+      "sha256": "f51559f72984bb426959fd129beabb987431ec94858b279dfba8e117e6ee55db"
+    },
+    {
+      "path": "tests/test_reader_analysis.py",
+      "bytes": 3062,
+      "sha256": "b4028b5a626e0c5f535aafe0114884223fc25e8356bb03a8a894a9e363b95973"
+    },
+    {
+      "path": "tests/test_reader_retrieval.py",
+      "bytes": 1498,
+      "sha256": "d2bf46cabbd0c7d2f3674aad00537557d40bfd2b1a808d85878437bd2f86216a"
+    },
+    {
+      "path": "tests/test_reprobreak.py",
+      "bytes": 1841,
+      "sha256": "b6d433d81633af559a7744fa323eb59950be3b9c7c551a7729984f36226287da"
+    },
+    {
+      "path": "tests/test_revision_analysis.py",
+      "bytes": 2545,
+      "sha256": "7d77bec239c5cc99c467965c3925f22f2dc66c64a021ced362362a42a285ceb8"
+    },
+    {
+      "path": "tests/test_rights_inventory.py",
+      "bytes": 1372,
+      "sha256": "7cfee8c5e7f403426a4bcdeb8a50f6ebb3b8f99f98cf30091b88325774f58b02"
+    },
+    {
+      "path": "tests/test_semantic_uncertainty.py",
+      "bytes": 1873,
+      "sha256": "174d36383ac91d2567731f183f39e039e971e887a9bd569a620e701251716da3"
+    },
+    {
+      "path": "tests/test_snapshot_resources.py",
+      "bytes": 896,
+      "sha256": "4be31b9d4efb10462d62ca2e16599e8df938f9e66ec492eee575c61a735e9148"
+    },
+    {
+      "path": "tests/test_verifier_factorial.py",
+      "bytes": 1031,
+      "sha256": "a94ca85424f7c9a78d71a8fd21f46dd5e62060cf87ccaff4d62de683fb1c5d38"
+    }
+  ]
+}

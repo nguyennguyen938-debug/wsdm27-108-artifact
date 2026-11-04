@@ -1,0 +1,535 @@
+{
+ "_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; results/ and data/ are not in the code-only package.",
+ "repo": "WSDM-08-WebShape (zip of 2026-11-02, no git)",
+ "entries": [
+  {
+   "output": "manuscript/cross-encoder-lf-numbers.tex",
+   "output_sha256": "f20e3314e11187244938592ea6be7b7bf2b549fc6efe21012c5bbc5b60277b2b",
+   "script": "artifact/code/analyze_cross_encoder.py --intents lf2",
+   "script_sha256": "8036d013b28fe8e277849fb224f1bdf474ffcdec76b7a1ee3305dfea0bdea65d",
+   "result_inputs": [
+    {
+     "path": "artifact/results/cross_encoder_lf2_mps.jsonl",
+     "exists": true,
+     "sha256": "d31d4451613a7a877272d9701ca1aa6e47ffed9280ca313cd888fcfbf97c97f9"
+    },
+    {
+     "path": "artifact/results/m2w_compiled_lf2.jsonl",
+     "exists": true,
+     "sha256": "7fefead470aee3b29d84d80ef63a307aa9268665be459ac56ea2a8358cf39c66"
+    },
+    {
+     "path": "artifact/results/m2w_llm_ground_q7_lf2.jsonl",
+     "exists": true,
+     "sha256": "726e4c564dd3f1a48822a3c2b45cd73a1b928fb483eb0be306e2d17636ffbd16"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/m2w_views/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 546
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/cross_encoder_summary_lf2.json."
+  },
+  {
+   "output": "manuscript/cross-encoder-numbers.tex",
+   "output_sha256": "802406f21dcbb24048ef95b60948f073e6b476e16440a75e6d307acee9fee368",
+   "script": "artifact/code/analyze_cross_encoder.py --intents quoted",
+   "script_sha256": "8036d013b28fe8e277849fb224f1bdf474ffcdec76b7a1ee3305dfea0bdea65d",
+   "result_inputs": [
+    {
+     "path": "artifact/results/cross_encoder_quoted_mps.jsonl",
+     "exists": true,
+     "sha256": "0b1c9c685763074f3887241ff0e6921aa11e2873fee5777b299012a17fd6c3ef"
+    },
+    {
+     "path": "artifact/results/m2w_compiled.jsonl",
+     "exists": true,
+     "sha256": "3ea249eb37a306d23e02b8726de00e4c7c4e43b4930e3fbb3f8211b808c9ebd5"
+    },
+    {
+     "path": "artifact/results/m2w_llm_ground_q7.jsonl",
+     "exists": true,
+     "sha256": "9510afc632e19742e8aca4a81581b6ea4b13ab59ce740a6be7c114ea4ae2c67d"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/m2w_views/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 546
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/cross_encoder_summary_quoted.json (the macros are computed from that summary's contents)."
+  },
+  {
+   "output": "manuscript/external-control-numbers.tex",
+   "output_sha256": "a33ed5c9112e50b9442ea822fd6bdedb1d8fb5e019e54a7556f2e5d109462523",
+   "script": "artifact/code/summarize_revision_controls.py",
+   "script_sha256": "809ff625394b0d5499d5e38a48e136928a9b249ddadef6981a42463e7ed4ea01",
+   "result_inputs": [
+    {
+     "path": "artifact/results/reprobreak_edit_calibration.json",
+     "exists": true,
+     "sha256": "7c04c6dc43f716af4cbb07797896308aad223951f1d8695612938bb9e3c53d94"
+    },
+    {
+     "path": "artifact/results/reprobreak_calibrated_summary.json",
+     "exists": true,
+     "sha256": "9cab7953574037e268e9ff304e3373e4cee00fe8f4451be3e63cd3e5d2dfaaff"
+    },
+    {
+     "path": "artifact/results/reprobreak_initial_baselines.json",
+     "exists": true,
+     "sha256": "5f220ab899b82df22460f594afaec1b514cdce5ddb83bac7493396dae140f9f5"
+    },
+    {
+     "path": "artifact/results/reprobreak_calibrated_rows.jsonl",
+     "exists": true,
+     "sha256": "475aafd9e783d80022f20ffa3a949db19838615c894cbf98efc7a8f4d3220595"
+    },
+    {
+     "path": "artifact/results/reprobreak_restoration_audit.json",
+     "exists": true,
+     "sha256": "88b1cae0949bfcc95aa3f180f9c68fb25be3a8addc2dabf59c53970ad35f1747"
+    },
+    {
+     "path": "artifact/results/reprobreak_calibrated_ax_diagnosis.json",
+     "exists": true,
+     "sha256": "58dfd086dc4fe11e2f449f61104730d456d40a35a275b739f7a702b115482d2f"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Also writes results/revision_controls_summary.json. reprobreak_restoration_audit.json comes from audit_release_restoration.py."
+  },
+  {
+   "output": "manuscript/factorial-numbers.tex",
+   "output_sha256": "4ea4b0e40bb888df83f43e945e3d7a7ea94fa6cb6b29b5fbbc2d1ab27c44b19e",
+   "script": "artifact/code/analyze_verifier_factorial.py",
+   "script_sha256": "7099433314c3026b0bc4ef229b9607be0ab19953405372bd5d4bc6bfd3fb5161",
+   "result_inputs": [
+    {
+     "path": "artifact/results/verifier_factorial_manifest.json",
+     "exists": true,
+     "sha256": "f1198d021dc60abfa44ecbd368953fa162ad080b2c7db11ab708fe4a2911f638"
+    },
+    {
+     "path": "artifact/results/verifier_factorial_7b.jsonl",
+     "exists": true,
+     "sha256": "c9dd5220f81eb2586128a81b1805b038100908117af2581c7d5db62b5fec9efe"
+    },
+    {
+     "path": "artifact/results/verifier_factorial_32b.jsonl",
+     "exists": true,
+     "sha256": "28050141eb491dcee078faea8cc3387bad967b5f787e4c4174211cb56c1447d5"
+    },
+    {
+     "path": "artifact/results/verifier_factorial_7b_provenance.json",
+     "exists": true,
+     "sha256": "51956cd026d89d16e5ccfe72792a18ca3232002dbc42557e10248849c765c7ba"
+    },
+    {
+     "path": "artifact/results/verifier_factorial_32b_provenance.json",
+     "exists": true,
+     "sha256": "05f9e71a1cf10f09c0f0aec60dd23459da0b309f6df1a312df29971e8914c3f5"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/code/verifier_factorial.py",
+     "exists": true,
+     "sha256": "8df5cefc952c4f0ae654a73c201917b2ff22290e7877d9e4327734899aa7ccd0"
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/verifier_factorial_summary.json. The manifest lists further input files with their own SHA-256 (checked by the script)."
+  },
+  {
+   "output": "manuscript/input-audit-numbers.tex",
+   "output_sha256": "605492eb772fb91a2d420907eab8d7937c09f41ce550cc2f5a5eb9b5bdc4a765",
+   "script": "artifact/code/summarize_input_audit.py",
+   "script_sha256": "8a22eadfcae6c9fad7ab6f6d9307877b97cd4f667b6271c4800ef513c5ccc9c4",
+   "result_inputs": [
+    {
+     "path": "artifact/results/input_audit_rows.jsonl",
+     "exists": true,
+     "sha256": "89136981c7a65446af2eb7b5ce07fb9e9a421461ee1b95eb8df943f236a08c80"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/m2w_index.jsonl",
+     "exists": true,
+     "sha256": "5499083efb481fbe3520204eb4dde8e358fa083e3b37997bfe380606a1f94288"
+    },
+    {
+     "path": "artifact/data/mind2web/train_0.json",
+     "exists": true,
+     "sha256": "c8b622901057bca813a6d171733c41e4fc266c2902a23d63b9094c0add3f8f2c"
+    },
+    {
+     "path": "artifact/data/mind2web/train_10.json",
+     "exists": true,
+     "sha256": "182542d7947b3fa9e90fc57a3d82d4d8f2997ca5a06664217720d7a78a956e33"
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/input_audit_summary.json. input_audit_rows.jsonl and input_audit.json come from audit_inputs.py (Chromium offline, no LLM), rerun with Chromium 151.0.7922.34, not the historical 153.0.8010.12. auditAbsentNorm is the number of steps whose gold is absent after normalization, auditAbsentRaw those also absent from the raw HTML."
+  },
+  {
+   "output": "manuscript/menu-probe-numbers.tex",
+   "output_sha256": "3cdb89c5a0d2ed98e1eabb398b8cb31c0bb03ba68ce5535ebebd3b84e6da22a3",
+   "script": "artifact/code/evaluate_menu_states.py",
+   "script_sha256": "a8d2d3762804301e5da4736a0e4cc6607c05874c09b32a8f88cb7cb2d2dc2a2f",
+   "result_inputs": [
+    {
+     "path": "artifact/results/reprobreak_menu_states_v2.json",
+     "exists": true,
+     "sha256": "ce3e9fa7228ac7769de39c9bb108275a90c4fad921d75b5a9bbbeaffc884cdf9"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/external/reprobreak_menu_states_v2/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 4
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/reprobreak_menu_baselines_v2.json and refuses to overwrite it. Needs Chromium and the pinned enhanced-similo checkout under data/external/."
+  },
+  {
+   "output": "manuscript/numbers.tex",
+   "output_sha256": "f4e974177bc21edc0d2b2f1b081852eb2775bd0dcf1325f30991b123bd26d55e",
+   "script": "artifact/code/make_tables.py",
+   "script_sha256": "1947977ab9bf77c452000e6566eceb7c743fafae83428aa785cdc9b21f66766d",
+   "result_inputs": [
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7_lf.json",
+     "exists": true,
+     "sha256": "803b2b9bcd74b85478eef41ecfe00660859e6e207fd42cee8435914b680d94e2"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7_lf2.json",
+     "exists": true,
+     "sha256": "c8fc667121ff3806fbcfbcb8dc10ef1ba902ae3ae190e8e86a6f8626116a72ae"
+    },
+    {
+     "path": "artifact/results/m2w_summary_l8.json",
+     "exists": true,
+     "sha256": "0d42ac5f240d7c7ebdea32236a8e3ecf186bcaaf5d0c34eacfbf98ff7a540818"
+    },
+    {
+     "path": "artifact/results/repair_summary_q7.json",
+     "exists": true,
+     "sha256": "79c258c077952e53eda41397b8b82767ddd1f8f8272c4a781095cca0cb8b4ede"
+    },
+    {
+     "path": "artifact/results/repair_summary_q7_lf2.json",
+     "exists": true,
+     "sha256": "e9288cb0340399e339f65b531579f52fc02fb8af785324477acef02f8b42dc5c"
+    },
+    {
+     "path": "artifact/results/repair_prediction_q7.json",
+     "exists": true,
+     "sha256": "16fd86fd65817bf7bb173b784621b90d6927182f0d904b54446437fffff339ee"
+    },
+    {
+     "path": "artifact/results/frontier_extras_q7.json",
+     "exists": true,
+     "sha256": "3dd221492f150362a8a35596aeecf984cc12a31e9c28bbfd6009da716cc7bdb3"
+    },
+    {
+     "path": "artifact/results/intent_quote_audit.json",
+     "exists": true,
+     "sha256": "2c0c5a926787ac18427051d1261c3251c03b122e66af6a4ce135720de3d2c797"
+    },
+    {
+     "path": "artifact/results/similo_repro.json",
+     "exists": true,
+     "sha256": "eef493c5c649e04c0ed976734a07c62b4d116f5d99c822ee98b4d03b0d6b8fc8"
+    },
+    {
+     "path": "artifact/results/reader_q32.json",
+     "exists": true,
+     "sha256": "ae400e5f73114c27eb36ed0864bef1da34f168c1b0fca765c2025912cbdf25d8"
+    },
+    {
+     "path": "artifact/results/reader_retrieval_cuda_summary.json",
+     "exists": true,
+     "sha256": "6fbfec7b751a995021d5d1daa40b11de8c11f1f4ba2a926d1a9d432c2272f89a"
+    },
+    {
+     "path": "artifact/results/sentence_retention.json",
+     "exists": true,
+     "sha256": "5004299d65f9ef781fa253ee62c148b9787654eda3a119ab97342f7e816bafdd"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Also writes tables/tab_main.tex and figures/fig_repair.pdf. reader_retrieval_summary.json is an optional fallback of reader_retrieval_cuda_summary.json. results/intent_quote_audit.json (labelfree.py audit) was regenerated on 2026-11-04; without it the script would silently drop ten numbers.tex macros (nLfTwoDrop and nTaskLabel among them)."
+  },
+  {
+   "output": "manuscript/release-numbers.tex",
+   "output_sha256": "29ea65f8c5a4b0c280cf150263604f38e03dbbe1a6a7eac2baa6b797872c4ef5",
+   "script": "artifact/code/evaluate_reprobreak.py",
+   "script_sha256": "760386bad947f13e780914e20d74e1928e1c0ac339e450861dd244cb9ce51cf3",
+   "result_inputs": [
+    {
+     "path": "artifact/results/reprobreak_initial_validation.json",
+     "exists": true,
+     "sha256": "1f1756ea616ad20bf61b479a696252c35cfa0746f30364e5d30606c95a89bd94"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/external/reprobreak_snapshots/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 50
+    },
+    {
+     "path": "artifact/data/external/reprobreak_features/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 16
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/reprobreak_initial_baselines.json. reprobreak_initial_validation.json comes from validate_reprobreak.py."
+  },
+  {
+   "output": "manuscript/revision-numbers.tex",
+   "output_sha256": "27d4c2ce16e4d97f59cca5187e5925a3e8be57b60d11112866394b5f9bad5d6b",
+   "script": "artifact/code/make_revision_numbers.py",
+   "script_sha256": "3f6a8abecfab8a711c91f69d665be10e2c277447d12a9bb5b5d91746ae46079d",
+   "result_inputs": [
+    {
+     "path": "artifact/results/revision/a1-numbers.tex",
+     "exists": true,
+     "sha256": "5730df1cbc8615821043639e3e93df53ea47a6a5d3346e7c158c903191ddfdcf"
+    },
+    {
+     "path": "artifact/results/revision/a2-numbers.tex",
+     "exists": true,
+     "sha256": "dc924fb0b7555a646cac94777bf246c4b1f88b4f2a8e51befc4155ee7d377520"
+    },
+    {
+     "path": "artifact/results/revision/a3-numbers.tex",
+     "exists": true,
+     "sha256": "27e4fcdd15524b1f5b6c1ac3c302ed61b993a4f9112dc76d42115f40e8f19009"
+    },
+    {
+     "path": "artifact/results/revision/a5-numbers.tex",
+     "exists": true,
+     "sha256": "ec5f19d63b31b36d6415b5771ce9a56dd59083cdab3aafc10fee9029cb9557e9"
+    },
+    {
+     "path": "artifact/results/composed_frontier_audit.json",
+     "exists": true,
+     "sha256": "30ff2be099d4c395baa7d750b5990fdf9c8134b1912306c3ce2343f8e4ce6e3f"
+    },
+    {
+     "path": "artifact/results/semantic_rescoring.json",
+     "exists": true,
+     "sha256": "a8d849bcb6a01a0637c1781713a0d1fbdf7961a9043c8f2d39306b40912c9ac1"
+    },
+    {
+     "path": "artifact/results/semantic_uncertainty.json",
+     "exists": true,
+     "sha256": "99d7ed80614d26ebccc0e70130ce200dd6cddb88dcbb1535288d6ae626828fb9"
+    },
+    {
+     "path": "artifact/results/similo_repro.json",
+     "exists": true,
+     "sha256": "eef493c5c649e04c0ed976734a07c62b4d116f5d99c822ee98b4d03b0d6b8fc8"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results/frontier_extras_q7.json",
+     "exists": true,
+     "sha256": "3dd221492f150362a8a35596aeecf984cc12a31e9c28bbfd6009da716cc7bdb3"
+    },
+    {
+     "path": "artifact/results/reader_retrieval_cuda_summary.json",
+     "exists": true,
+     "sha256": "6fbfec7b751a995021d5d1daa40b11de8c11f1f4ba2a926d1a9d432c2272f89a"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/code/build_m2w.py",
+     "exists": true,
+     "sha256": "d2063d9191dbc1d9a17c593d7e7237a68784b05cd9a124700476ff339a4a2167"
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Copies only the macros the manuscript uses. a1-numbers.tex comes from revision_a1_numbers.py (summaries, ReproBreak results, data/m2w_views, data/m2w_index.jsonl, data/external/reprobreak_snapshots); a2-numbers.tex from revision_a2_analysis.py (saved Mind2Web outcome rows, data/m2w_index.jsonl and results/revision/input_audit_rows.jsonl, which revision_a2_run_audit.py regenerates with Chromium 151, not the historical 153); a3-numbers.tex comes from revision_a3_numbers.py (m2w_summary_q7.json, m2w_summary_q7_lf2.json, reprobreak_menu_states_v2.json, reprobreak_inventory.json, the saved LLM rows and data/m2w_views); a5-numbers.tex from revision_a5_flips.py (the saved LLM and MiniLM rows, data/m2w_views, m2w_summary_q7.json, reprobreak_initial_baselines.json). The Table 2 suite sizes and the Mind2Web sampling parameters (build_m2w.py) are read directly by make_revision_numbers.py."
+  },
+  {
+   "output": "manuscript/semantic-uncertainty-numbers.tex",
+   "output_sha256": "795c7e90db28430d3737f81d79d96a658584c53bc192c2cdf7e500b934ada9ba",
+   "script": "artifact/code/make_semantic_table.py",
+   "script_sha256": "b8cb203a5ee4a29c96dbcdbaec35d30df2d9535190d1f366e93bfc472a0d264e",
+   "result_inputs": [
+    {
+     "path": "artifact/results/semantic_rescoring.json",
+     "exists": true,
+     "sha256": "a8d849bcb6a01a0637c1781713a0d1fbdf7961a9043c8f2d39306b40912c9ac1"
+    },
+    {
+     "path": "artifact/results/semantic_uncertainty.json",
+     "exists": true,
+     "sha256": "99d7ed80614d26ebccc0e70130ce200dd6cddb88dcbb1535288d6ae626828fb9"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Same script writes tables/tab_semantic.tex."
+  },
+  {
+   "output": "manuscript/tables/tab_main.tex",
+   "output_sha256": "ef556a695f72bf568caae7f74aa8eae4e68a8e503ae29968deae97b715e06169",
+   "script": "artifact/code/make_table1.py",
+   "script_sha256": "4c798e0fef8a2d8e2e13bdeee438d7fa62e8d588025ce8c2fe9629d32ccd754d",
+   "result_inputs": [
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7_lf2.json",
+     "exists": true,
+     "sha256": "c8fc667121ff3806fbcfbcb8dc10ef1ba902ae3ae190e8e86a6f8626116a72ae"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "make_tables.py also writes this file from the same rows; make_table1.py is the one with a provenance record (results/table1_provenance.json)."
+  },
+  {
+   "output": "manuscript/tables/tab_semantic.tex",
+   "output_sha256": "5b10bb0ba15befe0f53cf51fe34642effd3ae13c5393327ef459090051a1cb2e",
+   "script": "artifact/code/make_semantic_table.py",
+   "script_sha256": "b8cb203a5ee4a29c96dbcdbaec35d30df2d9535190d1f366e93bfc472a0d264e",
+   "result_inputs": [
+    {
+     "path": "artifact/results/semantic_rescoring.json",
+     "exists": true,
+     "sha256": "a8d849bcb6a01a0637c1781713a0d1fbdf7961a9043c8f2d39306b40912c9ac1"
+    },
+    {
+     "path": "artifact/results/semantic_uncertainty.json",
+     "exists": true,
+     "sha256": "99d7ed80614d26ebccc0e70130ce200dd6cddb88dcbb1535288d6ae626828fb9"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Same script writes semantic-uncertainty-numbers.tex. The Inside column is descriptive (score and hits, no interval). semantic_uncertainty.json is made by analyze_semantic_uncertainty.py from semantic_rescoring.json plus data/external/semantic-escalation-bench and semantic-rescoring/membership.json."
+  },
+  {
+   "output": "manuscript/tables/tab_wording.tex",
+   "output_sha256": "616fd3fcc2643d375ab4b2423bda17f84e5aa0eb975c2209b067471c160c06ab",
+   "script": "artifact/code/make_wording_table.py",
+   "script_sha256": "4965126da05729d36538fc5e6b47d389922b4bf5a3754a2738b55d69a589be93",
+   "result_inputs": [
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7_lf2.json",
+     "exists": true,
+     "sha256": "c8fc667121ff3806fbcfbcb8dc10ef1ba902ae3ae190e8e86a6f8626116a72ae"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Same script writes wording-numbers.tex."
+  },
+  {
+   "output": "manuscript/task-channel-numbers.tex",
+   "output_sha256": "7566888fdfeceebbb036b27d5760f4f13ddeb6abaae18ec46d0b17f7adca8fab",
+   "script": "artifact/code/analyze_task_channel.py",
+   "script_sha256": "8e4f5f1553bd4e6f8cbfa999c322e4ac02d398688aefaa9374ba29e816b4a6c9",
+   "result_inputs": [
+    {
+     "path": "artifact/results/input_audit_rows.jsonl",
+     "exists": true,
+     "sha256": "89136981c7a65446af2eb7b5ce07fb9e9a421461ee1b95eb8df943f236a08c80"
+    },
+    {
+     "path": "artifact/results/m2w_llm_ground_q7.jsonl",
+     "exists": true,
+     "sha256": "9510afc632e19742e8aca4a81581b6ea4b13ab59ce740a6be7c114ea4ae2c67d"
+    },
+    {
+     "path": "artifact/results/m2w_llm_ground_q7_lf2.jsonl",
+     "exists": true,
+     "sha256": "726e4c564dd3f1a48822a3c2b45cd73a1b928fb483eb0be306e2d17636ffbd16"
+    }
+   ],
+   "local_data_inputs": [
+    {
+     "path": "artifact/data/m2w_views/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 546
+    }
+   ],
+   "missing_result_inputs": [],
+   "note": "Also writes results/task_channel_strata.json."
+  },
+  {
+   "output": "manuscript/wording-numbers.tex",
+   "output_sha256": "c8fb6d68e6aa4c70f914603e952c2db84e0fd8ffd2b1b28b99292ca1535577c9",
+   "script": "artifact/code/make_wording_table.py",
+   "script_sha256": "4965126da05729d36538fc5e6b47d389922b4bf5a3754a2738b55d69a589be93",
+   "result_inputs": [
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results/m2w_summary_q7_lf2.json",
+     "exists": true,
+     "sha256": "c8fc667121ff3806fbcfbcb8dc10ef1ba902ae3ae190e8e86a6f8626116a72ae"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Same script writes tables/tab_wording.tex."
+  }
+ ],
+ "inputs_absent_from_this_tree": [],
+ "macros_depending_on_absent_inputs": {},
+ "table1_provenance_check": {
+  "recorded_in": "artifact/results/table1_provenance.json",
+  "inputs_match": {
+   "m2w_summary_q7.json": true,
+   "m2w_summary_q7_lf2.json": true
+  },
+  "table_sha256_matches_manuscript/tables/tab_main.tex": true
+ }
+}
