@@ -1,0 +1,19 @@
+{
+  "source": "local measured Mind2Web views; no new model calls",
+  "input_files": 546,
+  "input_inventory_sha256": "61cd819e4f7e967979024bc5337c62969749a9fa4724d48e5d117566a1572b90",
+  "composed_inside": 12,
+  "tasks": 2,
+  "pointed_and_unpointed_signatures_equal": 12,
+  "baseline_and_composed_ax_node_count": 3,
+  "identical_single_skip_navigation_candidate": 12,
+  "gold_exposed_as_candidate": 0,
+  "composed_operator_applied_counts": {
+    "ATTR": 12,
+    "WRAP": 12,
+    "RELABEL": 10,
+    "REORDER": 12,
+    "NAVMOVE": 0
+  },
+  "interpretation": "AX representation-coverage edge cases; invariance does not establish successful grounding"
+}

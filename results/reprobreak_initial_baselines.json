@@ -1,0 +1,2497 @@
+{
+  "protocol": "reprobreak-initial-baselines-v1",
+  "validation_sha256": "1f1756ea616ad20bf61b479a696252c35cfa0746f30364e5d30606c95a89bd94",
+  "source": {
+    "repository": "https://github.com/ast-fortiss-tum/web-element-localization-using-similo-like-approaches",
+    "revision": "17dca8de97a1551a2b20a7bddbd9756d9c7bf0bf",
+    "source_sha256": {
+      "similo-thesis/src/main/java/legacy/LegacyComparisons.java": "7e6397fe6436580dfdbf66c57a01014763a938d444f9044e6a03397be2c346c7",
+      "similo-thesis/src/main/java/legacy/LegacyElementUtils.java": "4799f4840e32c0e8b7fa1d915d646bb0a57841e03517edb93fec94301c06a7c7",
+      "similo-thesis/src/main/resources/application.conf": "28f442f72dc0f089ade002d5f6a83f7a84e38489b334c7dc8005705077ad50d0",
+      "similo-thesis/src/main/resources/javascript/attribute_extractor.js": "deba2ca405313785202a35ad777c8d6845d83cbcb04c9c1cf97ffe83e4834427",
+      "similo-thesis/src/main/resources/javascript/css_attribute_extractor.js": "5f0537a5a063d831b3c3818dc21a7df5852ee1058551075a962913ae54f51d33",
+      "similo-thesis/src/main/resources/javascript/css_selector_extractor.js": "8fe13a9d7864e4b0fa77e4348bec6114a7b3440c13fa6c575fda3370f7ea1c39",
+      "similo-thesis/src/main/resources/javascript/direct_text_extractor.js": "a8fa060446273d303442d17ff2e78c532f12a6bc8543788c2d85dc9d105c1c3b",
+      "similo-thesis/src/main/resources/javascript/elements_extractor.js": "1974d25eaf24ee57b045661f232c84ec01bb0eccb4c7744541219c1b2a17f76a",
+      "similo-thesis/src/main/resources/javascript/xpath_extractor.js": "9580cb05a500e3acafd3eb97abf7c49026b930439db635478d3b786e74bbf601",
+      "similo-thesis/src/main/resources/logback.xml": "1c10b1ad9571cf82dd6cd3bdff70800ab6cc3b262d664e27a705d44490a23f92",
+      "similo-thesis/src/main/scala/Main.scala": "e71f9fb94abcb23e7b1c196080a1264b4051ce0ff7a403ef8f26a7cc6215b0f0",
+      "similo-thesis/src/main/scala/elements/Dom.scala": "1955ea501f0dc51433f27bffffee404e49c90223ca51dcf179c85b081cc469cb",
+      "similo-thesis/src/main/scala/elements/Element.scala": "1024459c6e2f217fe3480958b43a1f8e3817a6955e86b73881acb46dc9962c50",
+      "similo-thesis/src/main/scala/elements/Xpath.scala": "61924646e941d3a342ba2cadf007aa70765441387c3d2319434da7c4314a64b4",
+      "similo-thesis/src/main/scala/evalutation/Classification.scala": "cfe4b1bbfe7497e3630f6abd63ee79c0dc331bfadf94b02cbdfe9e7c75787fdf",
+      "similo-thesis/src/main/scala/evalutation/ComputeClassification.scala": "7b8151c6c9a385a2eae8bf623ecf9c89bbe6d5f2893bed64b0caceefc6bc76a3",
+      "similo-thesis/src/main/scala/evalutation/EvaluateSurvivability.scala": "134d5df2c956e769b0ac67a327ce59096b640a51726506f12423db1d36d5b209",
+      "similo-thesis/src/main/scala/evalutation/EvaluationComputing.scala": "22c7f55479a4288ef668fba001c1c63d44ae069012123ce117b1d142d8b6945b",
+      "similo-thesis/src/main/scala/evalutation/EvaluationData.scala": "92875440ebb31fb0bf52cd0cad0f42f233f42f7ee314d4a39a69852fb5ff7124",
+      "similo-thesis/src/main/scala/evalutation/EvaluationStatistics.scala": "5bc4745dc776e4ebd753c89b593f62ed617e9d9e554b4857b685a16235ec85b0",
+      "similo-thesis/src/main/scala/optimization/BruteForceOptimization.scala": "3267ff8b1422782725868c1b38f2ca2251ad587119d457042c96b94a84c3b4a8",
+      "similo-thesis/src/main/scala/optimization/GeneticOptimization.scala": "6567a04ca8d58100827c50ed4a708c095675abfea010811902179d223dc2bc37",
+      "similo-thesis/src/main/scala/optimization/OneAtTheTime.scala": "37c4921f545f1c766ed8c2c45ed453e04a506805be6a8f9cb3c193055b613dc8",
+      "similo-thesis/src/main/scala/optimization/VonSimiloThreshold.scala": "8228e2a535bff493c9943ad715d826cefb12791b94d0619daa04e1946a49b020",
+      "similo-thesis/src/main/scala/scrape/ClipboardCollector.scala": "c7c39ca3e14ab20ab26d06c8fcef26a1f55804068cd28415a88fccc492e8e62e",
+      "similo-thesis/src/main/scala/scrape/LoadAllWebsites.scala": "257c283546dd17edae8eff63b70d38bca51b1b118108e747bff5fcba2d988332",
+      "similo-thesis/src/main/scala/scrape/SetElementsInteractive.scala": "9d6c8c4267bafbfc35c2291e58e4ed4ae8003dab34e628743f09e0dc6e136916",
+      "similo-thesis/src/main/scala/scrape/SetupDrivers.scala": "72f755bd226a87d9e19600b8a7b09d80b10032b0940e4a70abcc750ed54abb04",
+      "similo-thesis/src/main/scala/scrape/Site.scala": "a38b8cc5c26aa5a84e866cef2889c118d2e4f5147f374569efb51cce599c165c",
+      "similo-thesis/src/main/scala/scrape/VisualSelectionValidation.scala": "603b12722a9d613a81e09b1d6129bea1ec9882ee2668859ef7af710740e0a715",
+      "similo-thesis/src/main/scala/scrape/WayBackApi.scala": "a42e02fea31b2dd4a57ba463ce149ecae8441df80b95dca47371462d8350586a",
+      "similo-thesis/src/main/scala/scrape/WebsiteScreenshot.scala": "98c0047a73136431d421a6242a0d1732d1142d5bd217caf73457e550edeaea46",
+      "similo-thesis/src/main/scala/scripts/AttributeFrequency.scala": "dcf5308383f3679efe73903843b08c4ca9d519e21cb5707480295d192d31de6b",
+      "similo-thesis/src/main/scala/scripts/AttributeStability.scala": "8fa439cfda47c7709cd35075e789014b5c269a0766c8b27e0b9260cdfd996d85",
+      "similo-thesis/src/main/scala/scripts/CalculateDataStatistics.scala": "0116e059259a0af80407d3d532c83b62501365e74e7f463870469814dc1cea48",
+      "similo-thesis/src/main/scala/scripts/FetchTagInterchangeability.scala": "d6bb9ba687107099889d79c1e1e1ab0aa026011984c0cdbbbec8b9551fa924a9",
+      "similo-thesis/src/main/scala/scripts/GeneticBruteForce.scala": "9d63d87ea64619ecb1e6dc1f489a139562a90927033a8cb478fdd142c7ba40ee",
+      "similo-thesis/src/main/scala/scripts/OverlapUsability.scala": "d33552782af3bb6e2db8e7f9bce96b1fa0c10e8dffab478a24616d5ad3dfaba6",
+      "similo-thesis/src/main/scala/scripts/SelfScoresStats.scala": "60b0d286a5fdc6ec5c8da03febb02158805935767c5ab9ea5dd04a559b41c87f",
+      "similo-thesis/src/main/scala/similo/AttributeComparison.scala": "032061c278b122bacf9b2f132b8ffaa0fa6e37b64bdaff735b0587a3f97e4763",
+      "similo-thesis/src/main/scala/similo/Locator.scala": "b645d7291dd6a97c975cd035877fd7f0d9e5865be95b9c58303ff09f0f387cba",
+      "similo-thesis/src/main/scala/similo/State.scala": "b83c1b2d88241b2a5263a7472292a976d7084f8930d1240e13a5594b1d4117f5",
+      "similo-thesis/src/main/scala/similo/baseline/Color.scala": "c95402e0a893c54aca6eedbfedd661bcd40befd6c07ab25b0d6bf20648f2d6a5",
+      "similo-thesis/src/main/scala/similo/baseline/MultiLocator.scala": "3518d0de227288850b8fc060d4c8a189128d4f0ef8bd8923439706d643f09cd8",
+      "similo-thesis/src/main/scala/similo/baseline/SinglePropertyEqual.scala": "70587257d04b03429a4ce561eb40cd5078f3666cbb5f647b526350ee3d7e2b63",
+      "similo-thesis/src/main/scala/similo/combined/SimiloCombined.scala": "2b64755a46e290918bf7868b3a5ab75dc530a59c99038b552e59488bc4f80ff7",
+      "similo-thesis/src/main/scala/similo/combined/SimiloCombinedState.scala": "f9db3d3dc9a155465be4cc228d564296a4ba018103e5df11ca8e5fd25a3deeca",
+      "similo-thesis/src/main/scala/similo/comparing/DimensionCompare.scala": "057d4027f3cc4bd5ec7bf23ead0d96314781f22748fab2628fe401b90fbe63a2",
+      "similo-thesis/src/main/scala/similo/comparing/LegacyCompare.scala": "52a10aa3c25a2b1c689070262f16d785e183e9339ebc9bcf4b0c10598a335d93",
+      "similo-thesis/src/main/scala/similo/comparing/LocationCompare.scala": "4e04cccc6c126c29b784a6e7d8644915f0d39af816c2899d3b84c0313b603938",
+      "similo-thesis/src/main/scala/similo/comparing/MapCompare.scala": "9ff65d9d7bf58f241a789f7bcf34881c9b8d36eeab3d59c43e2202c9f68e3f51",
+      "similo-thesis/src/main/scala/similo/comparing/StringCompare.scala": "54769dc3ce87a635f24225c9dbc178a489290d159478c01b64e9d8e24d69fa69",
+      "similo-thesis/src/main/scala/similo/comparing/ValueCompare.scala": "4e6f5efa6c40855716054492dc6983d6982c8bc99440fdb4183645d4db316c1a",
+      "similo-thesis/src/main/scala/similo/legacy/LegacyCombined.scala": "5578fa1598db32d7db894618d23258ed9054ccd6330dae0e2e526ae09bfec1ca",
+      "similo-thesis/src/main/scala/similo/legacy/LegacySimilo.scala": "78cf746462855b826eeea9b4056f6dee1a401dcbfcfdcc973decac01e52e22cb",
+      "similo-thesis/src/main/scala/similo/legacy/LegacyVonSimilo.scala": "ada874c543f792b93eafdfb427a6400c0ba72fc23b9135a5773cd83ab722feca",
+      "similo-thesis/src/main/scala/similo/optimized/OptimizedCombinedSimilo.scala": "3ab483221e734d43839ff540f0a8762044724422a2987c7bcdc236af770edc6e",
+      "similo-thesis/src/main/scala/similo/optimized/OptimizedMinimalSimilo.scala": "04811c18a1339402a2d5615042317490ad989356c9be5ef4c6b4d3c59a86ce5f",
+      "similo-thesis/src/main/scala/similo/optimized/OptimizedSimilo.scala": "36339a9bf39e527eaff3404f13154146b07bcd9031b7955fd62e24de7d858962",
+      "similo-thesis/src/main/scala/similo/optimized/OptimizedVonSimilo.scala": "5609e26a665b80e32dd5f13c17365a654c7c784de0a2feda772a8dd816011f27",
+      "similo-thesis/src/main/scala/similo/similo/Similo.scala": "b391a8e7ba883fb16f4acfd402e48ce9b395e456b54d5dfe3e4127da3793eeef",
+      "similo-thesis/src/main/scala/similo/similo/SimiloState.scala": "6047f6fee965032c0fe08424c7fbb48a0d1decbccef995cfa22e84f744d423c4",
+      "similo-thesis/src/main/scala/similo/von/VonSimilo.scala": "0fce57d51c62aa9bd987881d001d52393fb657d193ed3e851b2fcf2a3b5a4702",
+      "similo-thesis/src/main/scala/similo/von/VonSimiloState.scala": "2a71f49cddbea8c764a129ab4e58b242ec4a2521532bc9eb0840db6465ead6dd",
+      "similo-thesis/src/main/scala/util/Compare.scala": "511801497d04da6381cc9d027eb0bd8ae04ab3a768cfe83e271522f97c1b021f",
+      "similo-thesis/src/main/scala/util/Csv.scala": "c27783952ceb65250527998f039529d047f76a506407e9c7c86116ab13c03960",
+      "similo-thesis/src/main/scala/util/Draw.scala": "be0ecd79e13c7c975d810d2fe9398b2c51f58322f0a6f9a4f544c4e47a698dda",
+      "similo-thesis/src/main/scala/util/Load.scala": "3091ac783cfbe9587ffc00d490d8b8c93689f5c35457401df322fc15c3997464",
+      "similo-thesis/src/main/scala/util/Setup.scala": "dcb795dd7423653d74180ee6655bb85becce6742ed55b608138c602497b77ee2",
+      "similo-thesis/src/main/scala/util/Utils.scala": "f438f5e5fc91802ef418902a14d1102f4a5f43a93c0ad3945344fbcaa438e77a"
+    },
+    "port_version": "legacy-port-v2-java-whitespace",
+    "port_sha256": "255f3dd587b99b2e00bc94952c8b2a233343aa3d439760b4bccf69095c0898f3",
+    "implementation": "Python reimplementation with original browser extractor; release Legacy variants"
+  },
+  "n_unique_targets": 43,
+  "n_commit_pairs": 1,
+  "before_frontier_filter": {
+    "attr": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    },
+    "ax_rolename": {
+      "n": 43,
+      "exact_hits": 23,
+      "action_hits": 27
+    },
+    "idxpath": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    },
+    "legacy_hybrid": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    },
+    "legacy_similo": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    },
+    "legacy_von": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    },
+    "released_css": {
+      "n": 43,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "xpath": {
+      "n": 43,
+      "exact_hits": 43,
+      "action_hits": 43
+    }
+  },
+  "after_frontier_filter": {
+    "attr": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "ax_rolename": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "idxpath": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "legacy_hybrid": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "legacy_similo": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "legacy_von": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "released_css": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    },
+    "xpath": {
+      "n": 0,
+      "exact_hits": 0,
+      "action_hits": 0
+    }
+  },
+  "remaining_targets": 0,
+  "ranking_after_filter": "undefined: no remaining eligible targets",
+  "limitations": [
+    "Initial state only; not full stateful Cypress replay",
+    "Single selected commit pair; no across-commit inference",
+    "Source-based Python port, not a run of the original Scala binary",
+    "Exact-element and action-equivalence outcomes must not be conflated"
+  ],
+  "rows": [
+    {
+      "route": "/composite-editor",
+      "old_mark": "385",
+      "new_mark": "385",
+      "source_case_ids": [
+        1418
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "385",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "386",
+      "new_mark": "386",
+      "source_case_ids": [
+        1420,
+        1421
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "386",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "403",
+      "new_mark": "403",
+      "source_case_ids": [
+        1422
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "403",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "420",
+      "new_mark": "420",
+      "source_case_ids": [
+        1423
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "420",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "402",
+      "new_mark": "402",
+      "source_case_ids": [
+        1424,
+        1425
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "402",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "419",
+      "new_mark": "419",
+      "source_case_ids": [
+        1426,
+        1427
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "419",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "422",
+      "new_mark": "422",
+      "source_case_ids": [
+        1428,
+        1429
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "422",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "439",
+      "new_mark": "439",
+      "source_case_ids": [
+        1430,
+        1431
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "439",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "409",
+      "new_mark": "409",
+      "source_case_ids": [
+        1432,
+        1439,
+        1440
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "409",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "392",
+      "new_mark": "392",
+      "source_case_ids": [
+        1433,
+        1437,
+        1438
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "392",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "391",
+      "new_mark": "391",
+      "source_case_ids": [
+        1434
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "391",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "408",
+      "new_mark": "408",
+      "source_case_ids": [
+        1435
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "408",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "425",
+      "new_mark": "425",
+      "source_case_ids": [
+        1436
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "425",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "426",
+      "new_mark": "426",
+      "source_case_ids": [
+        1441,
+        1442,
+        1443,
+        1444
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "426",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "387",
+      "new_mark": "387",
+      "source_case_ids": [
+        1447,
+        1450,
+        1452,
+        1458,
+        1459,
+        1461
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "387",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "old_mark": "411",
+      "new_mark": "411",
+      "source_case_ids": [
+        1464,
+        1465,
+        1466
+      ],
+      "frontier": true,
+      "n_old_candidates": 437,
+      "n_new_candidates": 438,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "411",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/context",
+      "old_mark": "306",
+      "new_mark": "306",
+      "source_case_ids": [
+        1335,
+        1336,
+        1340,
+        1341
+      ],
+      "frontier": true,
+      "n_old_candidates": 539,
+      "n_new_candidates": 539,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "306",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/context",
+      "old_mark": "301",
+      "new_mark": "301",
+      "source_case_ids": [
+        1337,
+        1338,
+        1339
+      ],
+      "frontier": true,
+      "n_old_candidates": 539,
+      "n_new_candidates": 539,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "301",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1087",
+      "new_mark": "1087",
+      "source_case_ids": [
+        1488
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1087",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1090",
+      "new_mark": "1090",
+      "source_case_ids": [
+        1489
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1090",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1134",
+      "new_mark": "1134",
+      "source_case_ids": [
+        1490
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1134",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1144",
+      "new_mark": "1144",
+      "source_case_ids": [
+        1491
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1144",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1136",
+      "new_mark": "1136",
+      "source_case_ids": [
+        1492
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1093",
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1136",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1138",
+      "new_mark": "1138",
+      "source_case_ids": [
+        1493
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1093",
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1138",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1135",
+      "new_mark": "1135",
+      "source_case_ids": [
+        1494
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1135",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1142",
+      "new_mark": "1142",
+      "source_case_ids": [
+        1495
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1142",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1147",
+      "new_mark": "1147",
+      "source_case_ids": [
+        1496
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1148",
+          "exact_hit": false,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1147",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "old_mark": "1103",
+      "new_mark": "1103",
+      "source_case_ids": [
+        1497
+      ],
+      "frontier": true,
+      "n_old_candidates": 493,
+      "n_new_candidates": 493,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1104",
+          "exact_hit": false,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1103",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "757",
+      "new_mark": "757",
+      "source_case_ids": [
+        1177,
+        1179
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "756",
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "757",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "774",
+      "new_mark": "774",
+      "source_case_ids": [
+        1180
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "774",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "776",
+      "new_mark": "776",
+      "source_case_ids": [
+        1182,
+        1183
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "776",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "777",
+      "new_mark": "777",
+      "source_case_ids": [
+        1184
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "777",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "779",
+      "new_mark": "779",
+      "source_case_ids": [
+        1185,
+        1186
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "779",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "737",
+      "new_mark": "737",
+      "source_case_ids": [
+        1190,
+        1192,
+        1200,
+        1202
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "737",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "739",
+      "new_mark": "739",
+      "source_case_ids": [
+        1194,
+        1195,
+        1204,
+        1205
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "739",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "740",
+      "new_mark": "740",
+      "source_case_ids": [
+        1196,
+        1206
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "legacy_similo": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "740",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/editor",
+      "old_mark": "742",
+      "new_mark": "742",
+      "source_case_ids": [
+        1197,
+        1198,
+        1207,
+        1208
+      ],
+      "frontier": true,
+      "n_old_candidates": 632,
+      "n_new_candidates": 632,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "742",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/frozen",
+      "old_mark": "224",
+      "new_mark": "224",
+      "source_case_ids": [
+        1297,
+        1303
+      ],
+      "frontier": true,
+      "n_old_candidates": 672,
+      "n_new_candidates": 672,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "224",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/gridstate",
+      "old_mark": "1056",
+      "new_mark": "1056",
+      "source_case_ids": [
+        1263,
+        1264
+      ],
+      "frontier": true,
+      "n_old_candidates": 452,
+      "n_new_candidates": 452,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "1060",
+          "exact_hit": false,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "1056",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/odata",
+      "old_mark": "265",
+      "new_mark": "265",
+      "source_case_ids": [
+        1215
+      ],
+      "frontier": true,
+      "n_old_candidates": 305,
+      "n_new_candidates": 305,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "265",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "old_mark": "281",
+      "new_mark": "281",
+      "source_case_ids": [
+        1355
+      ],
+      "frontier": true,
+      "n_old_candidates": 370,
+      "n_new_candidates": 370,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "281",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "old_mark": "287",
+      "new_mark": "287",
+      "source_case_ids": [
+        1356
+      ],
+      "frontier": true,
+      "n_old_candidates": 370,
+      "n_new_candidates": 370,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "288",
+          "exact_hit": false,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "287",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "old_mark": "243",
+      "new_mark": "243",
+      "source_case_ids": [
+        1373
+      ],
+      "frontier": true,
+      "n_old_candidates": 370,
+      "n_new_candidates": 370,
+      "models": {
+        "released_css": {
+          "mark": null,
+          "exact_hit": false,
+          "action_hit": false
+        },
+        "xpath": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "idxpath": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "attr": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "ax_rolename": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_similo": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_von": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        },
+        "legacy_hybrid": {
+          "mark": "243",
+          "exact_hit": true,
+          "action_hit": true
+        }
+      }
+    }
+  ]
+}

@@ -47,8 +47,9 @@ The measured partition is 10 inside, 22 outside, zero unresolved. Five sweeps ha
 identical outcomes within every scenario-policy cell. Scores therefore count
 scenarios, not 800 independent samples. Rankings change from D > C > B2 > A > B
 to D > A > C > B = B2. Dropping the two class-level-zero controls gives 8/30 inside
-and the same before/after ranking. Raw captures and per-scenario AX data remain
-local and are excluded from the code-only bundle.
+and the same before/after ranking. Raw captures and per-scenario AX trees remain
+local and are excluded from the distributed package; only the per-scenario membership labels and
+tree hashes ship, in `results_public/`.
 
 `analyze_semantic_uncertainty.py` verifies the membership digest and all 25 released
 result-file digests against `semantic_rescoring.json` before analysis. It resamples

@@ -150,4 +150,4 @@ venv/bin/python code/audit_composed_frontier.py
 It checks equal pointed and unpointed signatures, identical single skip-navigation
 candidates, absent gold candidates, and operator application flags. These limited
 AX-coverage cases establish input invariance without successful grounding. Raw
-views and generated result files are excluded from the code-only staging bundle.
+views and the generated result files that hold page text are excluded from the staging bundle.

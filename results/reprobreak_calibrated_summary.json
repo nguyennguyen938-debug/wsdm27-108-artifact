@@ -1,0 +1,118 @@
+{
+  "protocol": "loo-route-attribute-frequency-v1",
+  "n_commit_pairs": 1,
+  "n_unique_targets": 43,
+  "port_version": "legacy-port-v2-java-whitespace",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_synthetic_target_instances": 215,
+  "real_frontier_fraction": 1.0,
+  "models": {
+    "attr": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "ax_rolename": {
+      "real_exact_accuracy": 0.5348837209302325,
+      "synthetic_exact_accuracy_by_seed": [
+        0.5348837209302325,
+        0.5348837209302325,
+        0.5348837209302325,
+        0.5348837209302325,
+        0.5348837209302325
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "idxpath": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "legacy_hybrid": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "legacy_similo": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "legacy_von": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "released_css": {
+      "real_exact_accuracy": 0.0,
+      "synthetic_exact_accuracy_by_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    },
+    "xpath": {
+      "real_exact_accuracy": 1.0,
+      "synthetic_exact_accuracy_by_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mean_synthetic_minus_real": 0.0
+    }
+  },
+  "limitations": [
+    "Leave-one-route-out within one chosen release pair, not held-out releases",
+    "Attribute-only calibrated extension, not original ATTR scramble",
+    "Stylesheet/text/structural edits are unmodeled; exclusions in manifest",
+    "Seed ranges describe Monte Carlo variation only, not confidence intervals"
+  ],
+  "synthetic_frontier_by_seed": [
+    0.6976744186046512,
+    0.6976744186046512,
+    0.6976744186046512,
+    0.6976744186046512,
+    0.5348837209302325
+  ]
+}

@@ -9,7 +9,7 @@ package. Remote copies on the rented server remain unverified pending endpoint a
 destruction confirmation; complete deletion is not yet claimed. No archive permission was obtained and no capture was resumed.
 Current manuscript numbers use independent Mind2Web, ReproBreak and Semantic Escalation Bench inputs.
 All remaining page snapshots, per-example derivatives and caches stay outside the exact-path
-code-only distribution allowlist. `REPRODUCE.md` and `MODEL-DIGESTS.json` specify reconstruction.
+distribution allowlist (code and numeric result files only). `REPRODUCE.md` and `MODEL-DIGESTS.json` specify reconstruction.
 
 The authors' ReproBreak Zenodo release (10.5281/zenodo.21171968, with an
 included MIT license file; the record page itself has no typed license value)

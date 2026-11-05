@@ -1,0 +1,54 @@
+[
+  {
+    "version": "old",
+    "grid": "grid1",
+    "geometry": {
+      "rectHeight": 226,
+      "cssHeight": "225px",
+      "boxSizing": "content-box",
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "borderTop": "0px",
+      "borderBottom": "1px"
+    }
+  },
+  {
+    "version": "old",
+    "grid": "grid2",
+    "geometry": {
+      "rectHeight": 226,
+      "cssHeight": "225px",
+      "boxSizing": "content-box",
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "borderTop": "0px",
+      "borderBottom": "1px"
+    }
+  },
+  {
+    "version": "new",
+    "grid": "grid1",
+    "geometry": {
+      "rectHeight": 226,
+      "cssHeight": "225px",
+      "boxSizing": "content-box",
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "borderTop": "0px",
+      "borderBottom": "1px"
+    }
+  },
+  {
+    "version": "new",
+    "grid": "grid2",
+    "geometry": {
+      "rectHeight": 226,
+      "cssHeight": "225px",
+      "boxSizing": "content-box",
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "borderTop": "0px",
+      "borderBottom": "1px"
+    }
+  }
+]

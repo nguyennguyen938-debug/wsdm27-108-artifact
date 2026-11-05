@@ -1,0 +1,353 @@
+{
+  "database_sha256": "3769f2296dd67c20ce138d5323cb10b90dc6088eb41f3f03bc6b1988b3f1aa91",
+  "sqlite_quick_check": "ok",
+  "locator_changes": 9572,
+  "released_break_rows": 449,
+  "unique_break_ids": 449,
+  "repositories": {
+    "ghiscoding/angular-slickgrid": 258,
+    "microsoft/playwright": 50,
+    "nasa/openmct": 48,
+    "tryghost/koenig": 93
+  },
+  "release_pairs": 56,
+  "pairs": [
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "4bb25eb7cfd2b8a731c5fc7a1aec75afddad6d6d",
+      "new": "236add4ea8aa6ad744c07221272e2542f0b220a3",
+      "n": 1
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "6ff7f98f22fc019dd395d1538d75bcdbfccf1706",
+      "new": "80f9e99d01cfae5f70fd5ddf0207c4cfc9507615",
+      "n": 1
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "79a6802b75b15effa6f1b9fbce30f57c36dd7559",
+      "new": "b779ef14186481ebbd3ff32c1167729989feb3cf",
+      "n": 33
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "891007c696c55bd5ec2f85f58761cd8608623092",
+      "new": "cb20cf6554c83808b1253928690aac06afd3bb39",
+      "n": 210
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "9255f0bb856332c381c209c3b17c0f65555a227e",
+      "new": "2483f66f0f4882d6a220ccacdd2e00320283ad45",
+      "n": 1
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "9c1ec741e89f4d3a4b2c73ab2e040d8b5b766f6c",
+      "new": "14097d37c9f665ba9b5181f49ad1f7184b7fae86",
+      "n": 1
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "9df19323b48ff5587f20645a39331ea42ff38073",
+      "new": "85cabd70066b5421aaae621670e742c492be86a2",
+      "n": 3
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "c84d79a407d6c489c48a4662a836005d5b92f16e",
+      "new": "ecc7c39ad08b8a8f3a1b8a65e03bad3388d8c893",
+      "n": 5
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "e8054490b630980d51290e872f9c9f283787c520",
+      "new": "b2416825393df27efddb8294596d101b7c263579",
+      "n": 1
+    },
+    {
+      "repository": "ghiscoding/angular-slickgrid",
+      "old": "f33916375c99a84de8e56d7580ea9ca7c7521916",
+      "new": "596a8529f6377083b427fa0280cb51ceb3ea1e03",
+      "n": 2
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "067e423d14d6ea96afd98307bd6995abf9c45778",
+      "new": "f374f8db38c8ab1fe9674a1839bd9fdbc5023842",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "0728d0f7fb334cabfe5022f321fcc1182090f2c1",
+      "new": "8a65cf9aacdbe77d14f5b7dd347225be304fb2c5",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "14a57a788b504536e9bcb3d2e2ac0a01769b8afe",
+      "new": "8f31191637bca917b90a15e589b5734aa379fa41",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "3ac61f5c49d6661c8aa12d31d75131bc074bcf6c",
+      "new": "41c312cd045f7608d603e75a70a44c73a176ff73",
+      "n": 4
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "3fa19e80ada5c44a8285ef841f8d8b8ba298f22a",
+      "new": "ed41fd064317446bd191d29d2f4e43f22cae3009",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "49f647ca579a7c60378107f9af47ff918105467f",
+      "new": "59b9a397407bf37d0a0dba45fd014509ac99f79c",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "583964f8dde00e04c75a258d9af28c31c22a1f5c",
+      "new": "a339bead0954ce2a0cade966d540c335e00c0948",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "6ea17a5d82e8a9f783a86f76f7a0c1219d4a495a",
+      "new": "2e8e7a66cd9d6dae8f4a9d2a60331bcc4c7d24f0",
+      "n": 4
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "87bc0f48efdc941ac0f36ef1ceeaa05b011b12a9",
+      "new": "0467c28722044a4ae84aac055f3f1c6059a0bf70",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "987f496c4be8e4e45fd093f0613da34fba42fa01",
+      "new": "fbac4b6942eea7ecb2e6f4badc800aa8d3f97fd7",
+      "n": 2
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "a764706d68cce4f52d28b67f20fc6a39e47ff3b6",
+      "new": "d893c0028e95f54e2261a88e2494a2f1971b352d",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "aa3f4f208e3a1a97b213ee1e7593859691353d15",
+      "new": "167c35ca6600bb1a3722b0c0ece4201ce776e44d",
+      "n": 8
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "aa952c1b03d5676c29760793cdefa0bdc78222f9",
+      "new": "623a8916f9acf76f3a49287f3d63af9f9dac591a",
+      "n": 14
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "baded7263b64ee244781b0e3222a5dc89d1f5fb4",
+      "new": "1072d14efc3a2dbce25d70b0dc0f516061ba4d9e",
+      "n": 4
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "cd49f5c4668ca6ed4cc024bdacc0d27960049688",
+      "new": "5e0574dc4417f881442f465b8d4d2b6af74ce19a",
+      "n": 1
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "d1eb9589f88fa17fe42531c082242918eea0e270",
+      "new": "817e1727fb59a7c3a284340762cc052562f786b4",
+      "n": 4
+    },
+    {
+      "repository": "microsoft/playwright",
+      "old": "f48861ddeeb3ea7d46e485836c7320980c537bdd",
+      "new": "5752a28f877c09301b9a465fb94d8729f2750051",
+      "n": 1
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "01434ff2d51adda220713d24f275fad94b7c48e3",
+      "new": "43ae3cf655feb3b202fa57f85275d274b4079bcd",
+      "n": 15
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "09ad12b24583f5a09492f86fed890739129749c1",
+      "new": "4935d5e38048576cddea095ec0c93b23eafe45fb",
+      "n": 2
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "13311b9fc8d2b1defa4ac1325ad05561bc483f57",
+      "new": "8f92cd42060fed98bc80719237ee0a3ac9299cf5",
+      "n": 1
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "172e0b23fd6a180635579a09ee81bde4f936bbfa",
+      "new": "caa7bc6faebc204f67aedae3e35fb0d0d3ce27a7",
+      "n": 1
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "2050af4b6772bb80f73301f6bda06b017f6a0be4",
+      "new": "670449a4931b4356d937e5de6494926a4c17170e",
+      "n": 2
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "43d56a68bb3fd3fdb9c8303c3803f474c30daa51",
+      "new": "968eee669805bdad8e0e4f959a77e1ece8d2b428",
+      "n": 2
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "4ee68cccd66105d068337f2ba50772651dcdb1c2",
+      "new": "0413e77d8a4a1514c052b766367b696fe20e2a58",
+      "n": 16
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "6f3bb5fc6ff1830eff6d7363eedf1085f8ed0b11",
+      "new": "70de7363d8193528141481411a93939cf47b3760",
+      "n": 3
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "6fd7b6f7a3812296b1360c34d3ec8d058fa713a9",
+      "new": "6ce340cebd423b19e35595258c7981a644a80278",
+      "n": 5
+    },
+    {
+      "repository": "nasa/openmct",
+      "old": "b39d5e8bccc9fcb6f6e65652640913bea1d1db36",
+      "new": "5df7971438acb9e8b933edda2aed432b1b8bb27d",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "328ff21b9a1d4457375cfb37e6548b404fedf6f2",
+      "new": "ddee33cf8e82908d68ee14613eb8d8a76965b550",
+      "n": 2
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "3b062613c96b4edec09ab33b0720c153fd9f6474",
+      "new": "a3ab1eb608f85df2db279ff8e669e8b183951280",
+      "n": 2
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "3ba4b1aa8777a32a7a8bc8274275e11c7e292b9f",
+      "new": "be7221b04998766fead7a3830f1adf94fff2ef2a",
+      "n": 13
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "3cdb46a65b5e6915781b92e03dc35a269f2a0d8a",
+      "new": "3ba4b1aa8777a32a7a8bc8274275e11c7e292b9f",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "47cb98ca6f0eba1dea73e7eb87a6363761160635",
+      "new": "c5a1dbf580e206cb74b8966e260d038e099eb2ce",
+      "n": 2
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "5b08acb6aad9cf45ab19ba4333ba719ca3f5f1ae",
+      "new": "47847878d2b37cba846d31e2d97c0fe1e4441a20",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "608538d3d8a7d7823197f78f2412ffb291f6c5bd",
+      "new": "7efd028b0d1608a3ae10e90e9609931299228389",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "692f2270fd7e0d1e9ec04c13fa294d39654914cd",
+      "new": "f2d79731f635934393c95353b1853a897c968c50",
+      "n": 3
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "720099929ea89af158e57bba1a142277f4ab465c",
+      "new": "85d2db68ea05a1bd6fc94b2c4412162a864266b9",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "78b4d527da4b343679790a3c8d790a31a1f0e836",
+      "new": "93882b2c1d3f2358d8bd8b93315f283972b07732",
+      "n": 35
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "860019013d55a8ab2dd4c2750876ba54b075bd09",
+      "new": "0f13173347d32001be82b87a98d6b3abc29a8468",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "874cc43a4cfd8daae9e20ff5f96201f68b0c031e",
+      "new": "1a453f7c348abf3eec7b15818d896fa3b2c52ebd",
+      "n": 15
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "8c2840566d2da973bd4e7fc4fd13ce719cfa5f49",
+      "new": "ecee2a8e61e60b562ce7193729c98c7bb03cddbc",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "8fcb1f3cc2e316a769cfb10064b87b3e04d97a5c",
+      "new": "0287844b585c5b30fc2716b2d780df5a8aa427c8",
+      "n": 1
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "961229b20a93cfb491b6985afb2cee6837a3cac6",
+      "new": "02d257a7ef0aa74fe6fd6022185cfda69e1b5534",
+      "n": 2
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "9890d041a5506303b822c71a325060afaaad7af2",
+      "new": "88a6de9d5cb4787fa548cb8868f55538c9efbc40",
+      "n": 6
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "cdcfdc812b054b104f8f96fc4b979e21b670ba83",
+      "new": "cabe34a7ea46255561bff8f090830327848e6ef6",
+      "n": 3
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "ddae98348a8ac316602d6da42dcf622b77500b75",
+      "new": "07bbb08e61b3e5e6fddfe86edf5080716d78d095",
+      "n": 2
+    },
+    {
+      "repository": "tryghost/koenig",
+      "old": "fee89f61dab3fef238ee13e2426a12f477902337",
+      "new": "46b8d7c3972af402bbc0489d16427e5ba3bdd26c",
+      "n": 1
+    }
+  ],
+  "warning": "No browser reproduction or target correspondence validated by this inventory."
+}

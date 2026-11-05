@@ -1,0 +1,14 @@
+{
+  "indexed_steps": 548,
+  "evaluated_steps": 546,
+  "absent_from_normalized_dom": 2,
+  "also_absent_from_raw_dom": 0,
+  "capture_visible_steps": 546,
+  "not_visible_after_restoration": 26,
+  "no_reachable_ax_candidate": 36,
+  "lf2_steps": 535,
+  "lf2_sentence_label_overlap": 0,
+  "lf2_task_label_overlap": 279,
+  "lf2_no_overlap_either_channel": 256,
+  "caveat": "Visibility discrepancy is not isolated CSS/script causation. Lexical non-overlap does not rule out semantic cues."
+}

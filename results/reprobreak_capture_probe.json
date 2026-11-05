@@ -1,0 +1,14 @@
+{
+  "protocol": "initial-state-v2",
+  "benchmark_break_cases": 449,
+  "selected_pair_cases": 210,
+  "captured_routes": 17,
+  "selected_pair_routes": 17,
+  "is_smoke_subset": false,
+  "evaluated_initial_cases": 210,
+  "compatible_initial_cases": 82,
+  "unpointed_ax_equal_routes": 15,
+  "live_frozen_equal_pages": 32,
+  "failed_pages": 2,
+  "warning": "Initial-state eligibility only, not full Cypress replay or validated cross-release correspondences."
+}

@@ -1,0 +1,40 @@
+{
+  "inputs_sha256": {
+    "calibration": "7c04c6dc43f716af4cbb07797896308aad223951f1d8695612938bb9e3c53d94",
+    "synthetic": "9cab7953574037e268e9ff304e3373e4cee00fe8f4451be3e63cd3e5d2dfaaff",
+    "real": "5f220ab899b82df22460f594afaec1b514cdce5ddb83bac7493396dae140f9f5",
+    "rows": "475aafd9e783d80022f20ffa3a949db19838615c894cbf98efc7a8f4d3220595",
+    "css": "83dac829c6efc4a59b732e4114e25aad9e7ee240806d1821f5c8b785bf473c43",
+    "diagnosis": "58dfd086dc4fe11e2f449f61104730d456d40a35a275b739f7a702b115482d2f"
+  },
+  "values": {
+    "calSeeds": 5,
+    "calFitRoutes": 13,
+    "calEdits": 6114,
+    "calCases": 215,
+    "calDiagnosticRoutes": 4,
+    "calDiagnosticRestored": 4,
+    "cssDenom": 134,
+    "cssLoss": 32,
+    "cssAbsent": 0
+  },
+  "per_target_exact_outcome_disagreements": {
+    "released_css": 0,
+    "xpath": 0,
+    "idxpath": 0,
+    "attr": 0,
+    "ax_rolename": 0,
+    "legacy_similo": 0,
+    "legacy_von": 0,
+    "legacy_hybrid": 0
+  },
+  "synthetic_frontier_seed_range": [
+    0.5348837209302325,
+    0.6976744186046512
+  ],
+  "css_joint_counts": {
+    "(True, True, True)": 96,
+    "(False, False, False)": 32,
+    "(True, False, True)": 6
+  }
+}

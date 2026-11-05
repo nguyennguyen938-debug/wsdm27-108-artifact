@@ -1,0 +1,23 @@
+{
+  "protocol": "quoted-retrieval-reader-mlx-letters-v2",
+  "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+  "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+  "model_files_sha256": {
+    "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "config.json": "1661a349986919d13820d3981623776138d50783d13e247cdc5b075a22b62698",
+    "model.safetensors": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071",
+    "model.safetensors.index.json": "23cd562592dd96686d2e799eb02e4b578a4038b6045eaefe860d270cc060e24f",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+    "tokenizer_config.json": "4921d4cbae33349a9cb3b2ad3a7622efdea10a5d208c9f333c77b154aa714888",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "manifest_sha256": "f5eff9eb8091fda4e45651525432abe7f9a48150e42667755a217831aea77613",
+  "code_sha256": "1ca908e8b18a97c350ec744cf28023058a5a77a3a9a785dafe448618f084bc98",
+  "packages": {
+    "mlx": "0.32.3",
+    "mlx-lm": "0.32.0",
+    "transformers": "5.18.0",
+    "torch": "2.14.1"
+  }
+}

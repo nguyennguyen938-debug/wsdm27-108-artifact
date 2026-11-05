@@ -1,0 +1,18 @@
+{
+ "artifact/results/m2w_llm_ground_q7.jsonl": "9510afc632e19742e8aca4a81581b6ea4b13ab59ce740a6be7c114ea4ae2c67d",
+ "artifact/results/m2w_llm_ground_q7_lf2.jsonl": "726e4c564dd3f1a48822a3c2b45cd73a1b928fb483eb0be306e2d17636ffbd16",
+ "artifact/data/m2w_index.jsonl": "5499083efb481fbe3520204eb4dde8e358fa083e3b37997bfe380606a1f94288",
+ "artifact/results/m2w_summary_q7.json": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3",
+ "artifact/results/sentence_retention.json": "5004299d65f9ef781fa253ee62c148b9787654eda3a119ab97342f7e816bafdd",
+ "artifact/results/task_channel_strata.json": "0fdbf1bcbd05bb1fd81705b667620b07a71ac7f6e3682b008819cd0f5362a75c",
+ "artifact/results/m2w_compiled_lf2.jsonl": "7fefead470aee3b29d84d80ef63a307aa9268665be459ac56ea2a8358cf39c66",
+ "artifact/results/m2w_compiled.jsonl": "3ea249eb37a306d23e02b8726de00e4c7c4e43b4930e3fbb3f8211b808c9ebd5",
+ "artifact/results/server_m2w_embpick.0.jsonl": "e71fb85d924c613d4c33809205c5228564bee0c6ebb6ad36a4fe511bac26a4f3",
+ "artifact/results/server_m2w_embpick.1.jsonl": "0d770c05f4e5660bea721751e3a933d207dcdbd9efca931e33649682e0c04cd5",
+ "artifact/results/server_m2w_embpick.2.jsonl": "0e8dcae672108cd6cb37d7cf26c3cc95678606a83a8fe4f3ed3ce6bf89c8f175",
+ "artifact/results/server_m2w_embpick.jsonl": "1e03747b76ebb34639e34883b5fa460f371110486493eb0e0b680692d81d45e1",
+ "artifact/results/server_m2w_embpick_lf.jsonl": "89ce8fa6a07d51fe71a89f7786ca8d13ea6e1c8aba8a3824e8b362f482578ef2",
+ "artifact/results/server_m2w_embpick_lf2.jsonl": "81441a48d7a2e2dde88f88697ef53f5c3787a2322a5a36f294a147976e38c1b0",
+ "artifact/results/revision/input_audit_rows.jsonl": "89136981c7a65446af2eb7b5ce07fb9e9a421461ee1b95eb8df943f236a08c80",
+ "artifact/data/m2w_views/*.json.gz (546 files; sha256 of the sorted 'name sha256' lines)": "508fcc2a8e3e0cffcd97a38297b94cf67e594082ee8759d6d34d5885b6b186dd"
+}

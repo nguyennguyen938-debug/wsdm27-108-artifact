@@ -1,14 +1,18 @@
-"""Build a fail-closed, code-only staging bundle, never the whole working directory.
+"""Build a fail-closed staging bundle of code plus numeric result files, never the whole working directory.
 
-This is not yet the complete paper reproduction release. Add reviewed aggregate
-results explicitly only after their content/provenance audit. Unknown files and
-all data/results/caches are excluded, including newly created derivatives.
+This is not the complete paper reproduction release (no snapshots, no model text). The only files
+under results/ and results_public/ are the exact paths in export_public_results.PUBLIC_RESULTS:
+numbers, ids, flags and hashes, each re-checked by `export_public_results.scan_bytes` when the
+bundle is built. Unknown files and all other data/results/caches are excluded, including newly
+created derivatives.
 """
 import argparse
 import hashlib
 import json
 from pathlib import Path
 import zipfile
+
+import export_public_results as pub
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOW = (
@@ -47,16 +51,22 @@ ALLOW = (
     "code/revision_a1_make_lineage.py",
     # packaging and rights gate
     "code/package_artifact.py", "code/inventory_distribution_rights.py",
+    # numeric result files and the scripts that write and re-use them
+    "code/export_public_results.py", "code/recompute_public.py",
     # tests
     "tests/test_frontier.py", "tests/test_packaging.py", "tests/test_semantic_uncertainty.py",
     "tests/test_enhanced_similo.py", "tests/test_menu_mapping.py", "tests/test_ranking.py",
     "tests/test_reader_analysis.py", "tests/test_reader_retrieval.py", "tests/test_reprobreak.py",
     "tests/test_revision_analysis.py", "tests/test_rights_inventory.py",
-    "tests/test_snapshot_resources.py", "tests/test_verifier_factorial.py",
-)
+    "tests/test_snapshot_resources.py", "tests/test_verifier_factorial.py", "tests/test_public_results.py",
+) + pub.PUBLIC_RESULTS
 POLICY = {
     "data/": "Excluded: all snapshots, third-party datasets, normalized views and indexes.",
-    "results/": "Excluded: all caches, prompts, generated labels, per-example and aggregate outputs pending content review.",
+    "results/": "Excluded except the exact files in export_public_results.COPIED (numbers, ids, flags, hashes; no prompt, "
+                "sentence, paraphrase, candidate text, page text or model reply). Caches, prompts, generated labels and "
+                "every other output stay out.",
+    "results_public/": "Only the files written by export_public_results.py from an explicit field whitelist: step ids, "
+                       "operator, grounder, hit flags and node ids.",
     "logs/": "Excluded: operational logs can contain prompts or identifying information.",
     "venv/": "Excluded: dependencies are installed independently.",
     "default": "Excluded unless the exact relative path is in ALLOW; no wildcard inclusions.",
@@ -75,15 +85,19 @@ def payload(root):
         if not source.is_file() or not source.resolve().is_relative_to(root):
             raise ValueError(f"Missing/unsafe included path: {rel}")
         content[rel] = source.read_bytes()
+    for rel in pub.PUBLIC_RESULTS:      # fail closed: a numeric result file must still pass the field policy
+        problems = pub.scan_bytes(rel, content[rel])
+        if problems:
+            raise ValueError("Public result file breaks the field policy: %s: %s" % (rel, problems[:3]))
     return content
 
 
 def build(root, output):
     content = payload(root)
     manifest = {
-        "schema": 1, "scope": "code-only staging bundle; not a complete reproduction package",
+        "schema": 2, "scope": "code plus numeric result files (numbers, ids, flags); not a complete reproduction package",
         "policy": POLICY, "contains_page_snapshots": False,
-        "contains_model_generated_page_derivatives": False,
+        "contains_model_generated_page_derivatives": False, "contains_numeric_result_files": True,
         "files": [{"path": k, "bytes": len(v), "sha256": hashlib.sha256(v).hexdigest()}
                   for k, v in sorted(content.items())],
     }

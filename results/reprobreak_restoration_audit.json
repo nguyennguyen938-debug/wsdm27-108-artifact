@@ -1,0 +1,2031 @@
+{
+  "protocol": "release-css-intervention-v1",
+  "n_unique_route_version_elements": 134,
+  "n_route_version_pages": 28,
+  "counts": {
+    "control_not_visible": 0,
+    "css_removed_not_visible": 32,
+    "visible_to_not_visible": 32,
+    "css_removed_dom_absent": 0,
+    "ax_reachable_to_unreachable": 0,
+    "ax_unreachable_to_reachable": 6
+  },
+  "limitations": [
+    "One selected commit pair; unique elements are not independent releases",
+    "Initial source-selector matches, not all validated cross-version gold pairs",
+    "Both conditions freeze DOM and disable scripts; this does not estimate a script-removal effect",
+    "This cannot causally explain the separate Mind2Web discrepancies"
+  ],
+  "rows": [
+    {
+      "route": "/autoheight",
+      "version": "old",
+      "mark": "204",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/autoheight",
+      "version": "new",
+      "mark": "213",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "385",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "386",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "387",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "388",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "391",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "392",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "399",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "402",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "403",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "405",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "408",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "409",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "411",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "419",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "420",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "422",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "425",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "426",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "old",
+      "mark": "439",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "385",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "386",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "387",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "389",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "391",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "392",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "402",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "403",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "408",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "409",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "411",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "416",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "419",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "420",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "422",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "425",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "426",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "439",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/composite-editor",
+      "version": "new",
+      "mark": "442",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/context",
+      "version": "old",
+      "mark": "301",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/context",
+      "version": "old",
+      "mark": "306",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/context",
+      "version": "new",
+      "mark": "301",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/context",
+      "version": "new",
+      "mark": "306",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1087",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1090",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1103",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1134",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1135",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1136",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1138",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1142",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1144",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "old",
+      "mark": "1147",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1087",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1090",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1103",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1134",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1135",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1136",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1138",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1142",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1144",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/custom-tooltip",
+      "version": "new",
+      "mark": "1147",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/draggrouping",
+      "version": "old",
+      "mark": "352",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/draggrouping",
+      "version": "old",
+      "mark": "361",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/draggrouping",
+      "version": "new",
+      "mark": "353",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/draggrouping",
+      "version": "new",
+      "mark": "362",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "737",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "739",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "740",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "742",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "747",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "757",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "758",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "774",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "776",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "777",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "779",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "old",
+      "mark": "784",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "737",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "738",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "739",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "740",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "742",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "756",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "757",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "774",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "775",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "776",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "777",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/editor",
+      "version": "new",
+      "mark": "779",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "old",
+      "mark": "224",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "old",
+      "mark": "247",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "old",
+      "mark": "281",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "new",
+      "mark": "224",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "new",
+      "mark": "225",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "new",
+      "mark": "248",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/frozen",
+      "version": "new",
+      "mark": "282",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/gridstate",
+      "version": "old",
+      "mark": "1056",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/gridstate",
+      "version": "new",
+      "mark": "1056",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/gridtabs",
+      "version": "old",
+      "mark": "179",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/gridtabs",
+      "version": "new",
+      "mark": "186",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/grouping",
+      "version": "old",
+      "mark": "310",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/grouping",
+      "version": "new",
+      "mark": "311",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/odata",
+      "version": "old",
+      "mark": "265",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/odata",
+      "version": "new",
+      "mark": "265",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "old",
+      "mark": "265",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "old",
+      "mark": "273",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "old",
+      "mark": "284",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "old",
+      "mark": "285",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "new",
+      "mark": "279",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "new",
+      "mark": "286",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "new",
+      "mark": "312",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/rowmove",
+      "version": "new",
+      "mark": "322",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": false
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": false,
+        "ax_reachable": false
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "243",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "251",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "281",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "287",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "392",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "old",
+      "mark": "419",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "243",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "249",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "251",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "257",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "281",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "287",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "398",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "version": "new",
+      "mark": "425",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-parent-child",
+      "version": "old",
+      "mark": "299",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-parent-child",
+      "version": "old",
+      "mark": "313",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-parent-child",
+      "version": "old",
+      "mark": "326",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-parent-child",
+      "version": "new",
+      "mark": "305",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    },
+    {
+      "route": "/tree-data-parent-child",
+      "version": "new",
+      "mark": "339",
+      "css_preserved": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      },
+      "css_removed": {
+        "dom_absent": false,
+        "visible": true,
+        "ax_reachable": true
+      }
+    }
+  ]
+}

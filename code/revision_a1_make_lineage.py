@@ -113,7 +113,7 @@ def main():
     check = {"recorded_in": "artifact/results/table1_provenance.json",
              "inputs_match": {n: prov["inputs"][n] == sha(REPO / "artifact/results" / n) for n in prov["inputs"]},
              "table_sha256_matches_manuscript/tables/tab_main.tex": prov["table_sha256"] == sha(MS / "tables/tab_main.tex")}
-    out = {"_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; results/ and data/ are not in the code-only package.",
+    out = {"_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; data/ is not in the package, and of results/ only the numeric files listed in README.md (What the package contains) are.",
            "repo": "WSDM-08-WebShape (zip of 2026-11-02, no git)", "entries": entries,
            "inputs_absent_from_this_tree": sorted({m for e in entries for m in e["missing_result_inputs"]}),
            "macros_depending_on_absent_inputs": need, "table1_provenance_check": check}

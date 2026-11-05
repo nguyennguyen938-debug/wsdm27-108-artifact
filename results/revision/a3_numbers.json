@@ -1,0 +1,89 @@
+{
+ "inputs_sha256": {
+  "reprobreak_menu_states_v2.json": "ce3e9fa7228ac7769de39c9bb108275a90c4fad921d75b5a9bbbeaffc884cdf9",
+  "reprobreak_inventory.json": "81454c1fecf3964b28b65dd566aefbbdb9e7edc54502aa42cc5529b949327e56",
+  "m2w_summary_q7.json": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3",
+  "m2w_summary_q7_lf2.json": "c8fc667121ff3806fbcfbcb8dc10ef1ba902ae3ae190e8e86a6f8626116a72ae"
+ },
+ "macros": {
+  "menuPairCases": 33,
+  "lfTwoRelabelN": 360,
+  "lfTwoRelabelDrop": 9,
+  "noAxSteps": 36,
+  "noAxMindHit": 11,
+  "noAxRawHit": 8,
+  "keptRelabelPairs": 20,
+  "keptRelabelApplied": 20,
+  "keptRelabelDomChanged": 20,
+  "keptReorderPairs": 16,
+  "keptReorderApplied": 16,
+  "keptReorderDomChanged": 16
+ },
+ "results": {
+  "L3": {
+   "menu_pair_cases": 33,
+   "same_repository_pair_sizes_top3": [
+    210,
+    33,
+    5
+   ],
+   "largest_pairs_overall": [
+    [
+     "ghiscoding/angular-slickgrid",
+     210
+    ],
+    [
+     "tryghost/koenig",
+     35
+    ],
+    [
+     "ghiscoding/angular-slickgrid",
+     33
+    ],
+    [
+     "nasa/openmct",
+     16
+    ]
+   ],
+   "note": "the next-largest pair overall (35 cases) belongs to another repository; the probe takes the next-largest of the same repository"
+  },
+  "N10": {
+   "steps_dropped_by_label_free": 11,
+   "label_free_n_llm_steps": 535,
+   "relabel_applicable_main": 369,
+   "relabel_applicable_label_free": 360,
+   "relabel_applicable_dropped": 9
+  },
+  "N3": {
+   "steps_without_ax_gold_candidate": 36,
+   "clean_hits": {
+    "llm_ax": 0,
+    "llm_mindact": 11,
+    "llm_rawdom": 8
+   },
+   "gold_in_top15_among_them": {
+    "llm_ax": 0,
+    "llm_mindact": 20,
+    "llm_rawdom": 17
+   }
+  },
+  "N13": {
+   "RELABEL": {
+    "pairs": 20,
+    "applied_flag": 20,
+    "ax_list_equal": 20,
+    "dom_list_changed": 20,
+    "dom_content_changed": 20,
+    "dom_count_changed": 0
+   },
+   "REORDER": {
+    "pairs": 16,
+    "applied_flag": 16,
+    "ax_list_equal": 16,
+    "dom_list_changed": 16,
+    "dom_content_changed": 16,
+    "dom_count_changed": 0
+   }
+  }
+ }
+}

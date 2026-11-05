@@ -1,0 +1,39 @@
+{
+  "n": 548,
+  "chromium": "151.0.7922.34",
+  "counts": {
+    "in_saved_view_cohort": 546,
+    "capture_any_positive_box": 546,
+    "capture_all_boxes_known": 546,
+    "normalized_gold_absent": 2,
+    "browser_gold_absent": 2,
+    "restored_gold_visible": 520,
+    "gold_mark_in_pruned_ax": 506,
+    "gold_action_reachable_in_ax_candidates": 510,
+    "lf2_available": 535,
+    "has_label_content_words": 539,
+    "task_old_label_overlap": 264,
+    "task_new_label_overlap": 105,
+    "task_any_label_overlap": 287,
+    "lf2_any_label_overlap": 0
+  },
+  "saved_view_cohort_n": 546,
+  "capture_visible_n": 546,
+  "capture_visible_but_restored_not_visible": 26,
+  "capture_visible_but_no_reachable_ax_candidate": 36,
+  "lf2_n": 535,
+  "label_channel_strata": [
+    {
+      "sentence_overlap": false,
+      "task_overlap": false,
+      "n": 256
+    },
+    {
+      "sentence_overlap": false,
+      "task_overlap": true,
+      "n": 279
+    }
+  ],
+  "interpretation": "Recorded-box/restored-browser discrepancy; not a causal estimate of CSS/script removal. Label overlap is a lexical proxy, not proof of semantic leakage.",
+  "source_index_sha256": "5499083efb481fbe3520204eb4dde8e358fa083e3b37997bfe380606a1f94288"
+}

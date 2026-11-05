@@ -1,0 +1,15 @@
+{
+  "protocol": "quoted-retrieval-reader-vllm-awq-letters-v1",
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "revision": "b25037543e9394b818fdfca67ab2a00ecc7dd641",
+  "manifest_sha256": "f5eff9eb8091fda4e45651525432abe7f9a48150e42667755a217831aea77613",
+  "jobs_sha256": "63617bb17b0ea0fc29e083a327d4b5b05dcbd0b356c59060d4056c967d8eeb45",
+  "runner_sha256": "e9567a8d16f71c7ce235b4e877d328665708a7b670b133a61d6d3a0e5fc004d5",
+  "endpoint": "http://127.0.0.1:8108",
+  "choice_protocol": "vLLM guided_choice A..O",
+  "packages": {
+    "vllm": "0.6.3.post1",
+    "torch": "2.4.0",
+    "transformers": "4.45.2"
+  }
+}

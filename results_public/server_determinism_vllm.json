@@ -1,0 +1,7 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+ "backend": "openai",
+ "n": 300,
+ "n_different": 1,
+ "rate": 0.0033333333333333335
+}

@@ -1,0 +1,32 @@
+{
+ "m2w_original": {
+  "n": 546,
+  "quote_label": 468,
+  "quote_rate": 0.8571428571428571,
+  "dropped": 0
+ },
+ "m2w_labelfree": {
+  "n": 541,
+  "quote_label": 0,
+  "quote_rate": 0.0,
+  "dropped": 5,
+  "n_with_paraphrase": 365,
+  "paraphrase_leak": 115,
+  "paraphrase_leak_rate": 0.3150684931506849,
+  "empty_banned": 20,
+  "task_text_contains_label_word": 260,
+  "task_text_rate": 0.4805914972273567
+ },
+ "m2w_labelfree2": {
+  "n": 535,
+  "quote_label": 0,
+  "quote_rate": 0.0,
+  "dropped": 11,
+  "n_with_paraphrase": 359,
+  "paraphrase_leak": 0,
+  "paraphrase_leak_rate": 0.0,
+  "empty_banned": 9,
+  "task_text_contains_label_word": 256,
+  "task_text_rate": 0.4785046728971963
+ }
+}

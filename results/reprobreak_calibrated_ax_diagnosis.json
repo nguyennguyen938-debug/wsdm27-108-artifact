@@ -1,0 +1,386 @@
+{
+  "scope": "First failing seed per route; post-hoc diagnostic, not calibration tuning",
+  "caveat": "Reverting one family tests its conditional contribution in the presence of other edits, not a universal isolated main effect",
+  "rows": [
+    {
+      "route": "/composite-editor",
+      "seed": 4,
+      "original_nodes": 391,
+      "synthetic_nodes": 390,
+      "changed_attributes": {
+        "tabindex": 53,
+        "title": 114,
+        "data-key": 25,
+        "disabled": 1,
+        "class": 45,
+        "selected": 8,
+        "multiple": 1,
+        "style": 11,
+        "aria-expanded": 1,
+        "aria-hidden": 1
+      },
+      "single_family_reversions": {
+        "aria-expanded": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "aria-hidden": {
+          "restores_full_ax": true,
+          "nodes": 391
+        },
+        "class": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "data-key": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "disabled": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "multiple": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "selected": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "style": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "tabindex": {
+          "restores_full_ax": false,
+          "nodes": 390
+        },
+        "title": {
+          "restores_full_ax": false,
+          "nodes": 390
+        }
+      },
+      "first_diff_opcodes": [
+        [
+          "delete",
+          380,
+          381,
+          380,
+          380
+        ]
+      ]
+    },
+    {
+      "route": "/custom-tooltip",
+      "seed": 0,
+      "original_nodes": 336,
+      "synthetic_nodes": 333,
+      "changed_attributes": {
+        "title": 192,
+        "tabindex": 258,
+        "data-key": 81,
+        "class": 418,
+        "aria-hidden": 12,
+        "selected": 3,
+        "multiple": 1,
+        "checked": 15,
+        "style": 28,
+        "aria-expanded": 2
+      },
+      "single_family_reversions": {
+        "aria-expanded": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "aria-hidden": {
+          "restores_full_ax": true,
+          "nodes": 336
+        },
+        "checked": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "class": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "data-key": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "multiple": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "selected": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "style": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "tabindex": {
+          "restores_full_ax": false,
+          "nodes": 333
+        },
+        "title": {
+          "restores_full_ax": false,
+          "nodes": 333
+        }
+      },
+      "first_diff_opcodes": [
+        [
+          "delete",
+          141,
+          142,
+          141,
+          141
+        ],
+        [
+          "replace",
+          160,
+          161,
+          159,
+          160
+        ],
+        [
+          "replace",
+          169,
+          177,
+          168,
+          176
+        ],
+        [
+          "replace",
+          180,
+          181,
+          179,
+          180
+        ],
+        [
+          "replace",
+          182,
+          183,
+          181,
+          182
+        ],
+        [
+          "replace",
+          184,
+          185,
+          183,
+          184
+        ],
+        [
+          "replace",
+          195,
+          196,
+          194,
+          195
+        ],
+        [
+          "replace",
+          205,
+          206,
+          204,
+          205
+        ]
+      ]
+    },
+    {
+      "route": "/odata",
+      "seed": 4,
+      "original_nodes": 317,
+      "synthetic_nodes": 316,
+      "changed_attributes": {
+        "title": 90,
+        "data-key": 25,
+        "tabindex": 51,
+        "aria-hidden": 1,
+        "checked": 3,
+        "class": 19,
+        "selected": 2,
+        "style": 13
+      },
+      "single_family_reversions": {
+        "aria-hidden": {
+          "restores_full_ax": true,
+          "nodes": 317
+        },
+        "checked": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "class": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "data-key": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "selected": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "style": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "tabindex": {
+          "restores_full_ax": false,
+          "nodes": 316
+        },
+        "title": {
+          "restores_full_ax": false,
+          "nodes": 316
+        }
+      },
+      "first_diff_opcodes": [
+        [
+          "replace",
+          113,
+          114,
+          113,
+          114
+        ],
+        [
+          "replace",
+          115,
+          117,
+          115,
+          116
+        ],
+        [
+          "replace",
+          120,
+          121,
+          119,
+          120
+        ],
+        [
+          "replace",
+          123,
+          143,
+          122,
+          142
+        ],
+        [
+          "replace",
+          144,
+          147,
+          143,
+          146
+        ],
+        [
+          "replace",
+          148,
+          149,
+          147,
+          148
+        ],
+        [
+          "replace",
+          152,
+          153,
+          151,
+          152
+        ],
+        [
+          "replace",
+          154,
+          155,
+          153,
+          154
+        ]
+      ]
+    },
+    {
+      "route": "/tree-data-hierarchical",
+      "seed": 0,
+      "original_nodes": 362,
+      "synthetic_nodes": 360,
+      "changed_attributes": {
+        "tabindex": 30,
+        "title": 110,
+        "data-key": 19,
+        "disabled": 1,
+        "checked": 1,
+        "class": 14,
+        "aria-hidden": 5,
+        "selected": 3,
+        "style": 25
+      },
+      "single_family_reversions": {
+        "aria-hidden": {
+          "restores_full_ax": true,
+          "nodes": 362
+        },
+        "checked": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "class": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "data-key": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "disabled": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "selected": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "style": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "tabindex": {
+          "restores_full_ax": false,
+          "nodes": 360
+        },
+        "title": {
+          "restores_full_ax": false,
+          "nodes": 360
+        }
+      },
+      "first_diff_opcodes": [
+        [
+          "delete",
+          183,
+          184,
+          183,
+          183
+        ],
+        [
+          "replace",
+          194,
+          202,
+          193,
+          201
+        ],
+        [
+          "replace",
+          205,
+          213,
+          204,
+          212
+        ],
+        [
+          "delete",
+          221,
+          222,
+          220,
+          220
+        ]
+      ]
+    }
+  ]
+}

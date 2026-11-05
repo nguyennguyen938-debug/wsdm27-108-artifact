@@ -1,0 +1,223 @@
+{
+  "scope": "Full released Phase 2A suite, reference-state AX filtering; published workflow outcomes, no new agent runs",
+  "source_revision": "9b0d2e575bd119710c464c834eb1476ca6bdaca6",
+  "execution_revision": "867723c838a119e6fd99626efe33d78fe77d0a09",
+  "suite_sha256": "a3e77433869ff77f513a0cdb435c5c46fd6627e6b0905be50fc20e1c129ab722",
+  "membership_sha256": "27bf75abe4f00f9a270d4ff55ce14b791e9417bc70d775bc2959f803a2a3b28b",
+  "chromium": "153.0.8010.12",
+  "scenarios": 32,
+  "published_trials": 800,
+  "sweeps_per_cell": 5,
+  "validated_restored_states": 192,
+  "membership_counts": {
+    "inside": 10,
+    "outside": 22,
+    "unresolved": 0
+  },
+  "groups": {
+    "all": {
+      "n": 32,
+      "hits": {
+        "A": 15,
+        "B": 11,
+        "B2": 17,
+        "C": 20,
+        "D": 27
+      },
+      "accuracy": {
+        "A": 0.46875,
+        "B": 0.34375,
+        "B2": 0.53125,
+        "C": 0.625,
+        "D": 0.84375
+      },
+      "rank": {
+        "A": 4,
+        "B": 5,
+        "B2": 3,
+        "C": 2,
+        "D": 1
+      }
+    },
+    "outside": {
+      "n": 22,
+      "hits": {
+        "A": 12,
+        "B": 7,
+        "B2": 7,
+        "C": 10,
+        "D": 17
+      },
+      "accuracy": {
+        "A": 0.5454545454545454,
+        "B": 0.3181818181818182,
+        "B2": 0.3181818181818182,
+        "C": 0.45454545454545453,
+        "D": 0.7727272727272727
+      },
+      "rank": {
+        "A": 2,
+        "B": 4,
+        "B2": 4,
+        "C": 3,
+        "D": 1
+      }
+    },
+    "inside": {
+      "n": 10,
+      "hits": {
+        "A": 3,
+        "B": 4,
+        "B2": 10,
+        "C": 10,
+        "D": 10
+      },
+      "accuracy": {
+        "A": 0.3,
+        "B": 0.4,
+        "B2": 1.0,
+        "C": 1.0,
+        "D": 1.0
+      },
+      "rank": {
+        "A": 5,
+        "B": 4,
+        "B2": 1,
+        "C": 1,
+        "D": 1
+      }
+    },
+    "all_without_zero_controls": {
+      "n": 30,
+      "hits": {
+        "A": 13,
+        "B": 9,
+        "B2": 15,
+        "C": 18,
+        "D": 25
+      },
+      "accuracy": {
+        "A": 0.43333333333333335,
+        "B": 0.3,
+        "B2": 0.5,
+        "C": 0.6,
+        "D": 0.8333333333333334
+      },
+      "rank": {
+        "A": 4,
+        "B": 5,
+        "B2": 3,
+        "C": 2,
+        "D": 1
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "evidence/phase2a/runs/keyed-s1-C/results.json",
+      "sha256": "5322a776f8055bb4ae32bceff731bee07e96ac08ac485888654dbc30c1e59ffa"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s1-D/results.json",
+      "sha256": "df8d5a4076538076e74ec32f5c3dd4c52d26e66c316a11e6843d6639d05aaab9"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s2-C/results.json",
+      "sha256": "ef1519ed79621d5f462d39e1303e045c556be2db3ad129bf242803d68a8b8311"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s2-D/results.json",
+      "sha256": "bcc2651f88a34c5d345963b339db7e33ede75a83e011df834f58669cb118088d"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s3-C/results.json",
+      "sha256": "f39ea066e00a2fa70d2d69b20e5c3ce04d99f1c5ee6c62db7f400a68cae05e34"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s3-D/results.json",
+      "sha256": "4282097bba56db90d5ec355445abaecb41a5b7d0bac1c77b81a49bc9f6a538ef"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s4-C/results.json",
+      "sha256": "f97468a3dd7d083e0a7b0c5a069cc6ff5e4ff3ad044ec82e9da7f2bf40a185f5"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s4-D/results.json",
+      "sha256": "33fe1b2759fd32e31cd4937d266e3190e39d33627e1cb6d40070a7c1882dfa36"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s5-C/results.json",
+      "sha256": "81e2a2228010d785df80ef586dd33f0da92bbab324e11f7b2a7603d3b84239e7"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyed-s5-D/results.json",
+      "sha256": "7527fb1778eacf11d1468ecbfa3c24750d7e48c03effc0bebc916570dd0b865a"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s1-A/results.json",
+      "sha256": "31dee1b04e532d50d13990b71d73b4efb4d1f41fbda13bebfa69631cf1abb9fb"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s1-B/results.json",
+      "sha256": "a533879eac2d5c07e3cfd36b732932b0d39aea0e425ef46afb48d9653ea5acb5"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s1-B2/results.json",
+      "sha256": "ab079eb4901cae025c3cf8d5f01a972c6aeb0f9943ce0919f1f7110b68a86e52"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s2-A/results.json",
+      "sha256": "f9d1d1db007d1877ed531c5de1b41eadaab99105c9e648fc2ef8378ad70eea74"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s2-B/results.json",
+      "sha256": "d553cc280e91e5de4a7226159718313b61930830c4d4ba9b168226370c284cce"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s2-B2/results.json",
+      "sha256": "1062c09cd564201e5a3ad03573d0510aa516f7c7e70f135e309dce67749d8f73"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s3-A/results.json",
+      "sha256": "bb2f2a0a02751ee173631449d39f41fdce1bea883c542b663b40c207ede54813"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s3-B/results.json",
+      "sha256": "8ea7b1e3de88eccf2854cca02dcb1c9940f505afbd54326878d358f3a2d393e6"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s3-B2/results.json",
+      "sha256": "c859515e242642f4d4aa89d94e46c3eed9e6d2c92f089bf24d57b1bfb23e5a3c"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s4-A/results.json",
+      "sha256": "db28477a46dd5b3e172827956f52a440f95b01e4dee0eacfda573ddc430af65d"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s4-B/results.json",
+      "sha256": "c5e044e164da2626268ef8baa0d729e48c474e37da9bcf4e45541129742f9336"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s4-B2/results.json",
+      "sha256": "93f91c433975365a81d1788391c785bd726719fe32f9fc6d4152188f59ea8cc5"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s5-A/results.json",
+      "sha256": "2302eb83f2ad913ed9f14d7bc0792dada1401e88ae4d716d285f7f16878e4fef"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s5-B/results.json",
+      "sha256": "e81b599045883f4e40a3d98fc990f6c356e53f89e6ad60ff3969d32adaab49c1"
+    },
+    {
+      "path": "evidence/phase2a/runs/keyless-s5-B2/results.json",
+      "sha256": "a253cfd61790fe0ed97f11409c8dedcdda32f8a7994ae807011e1f08ad3c34aa"
+    }
+  ],
+  "limits": [
+    "Reference checkpoints do not cover off-reference agent trajectories.",
+    "Equality of AX inputs is not equality of transition semantics or a workflow guarantee.",
+    "Version-1 public results contain accuracy records, not underlying raw extractions.",
+    "Five repeats of the same scenarios are not independent samples."
+  ]
+}

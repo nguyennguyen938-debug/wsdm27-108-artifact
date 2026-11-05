@@ -1,9 +1,11 @@
 # Artifact: drift robustness of web-agent grounding, measured offline
 
 In the authors' working copy, every number in the paper is produced by the scripts in `code/`
-from the raw outputs in `results/`. The distributed package is code-only and contains neither
-`results/` nor `data/`; see "What the package contains" below. Data provenance and licences are
-in `DATA.md`, proofs in `PROOFS.md`.
+from the raw outputs in `results/`. The distributed package holds the code, the pins and a set of
+result files that carry only numbers, ids and flags (summaries, per-step hit tables, frontier
+labels); it holds no `data/` and none of the result files that contain page text or model output.
+See "What the package contains" below. Data provenance and licences are in `DATA.md`, proofs in
+`PROOFS.md`.
 
 ## Layout
 
@@ -30,6 +32,8 @@ code/
   sim_bound.py             numeric checks of the repair accounting and the constant-rate closed form -> results/sim_bound.json
   analyze_m2w.py           synthetic-drift analysis                      -> results/m2w_summary<tag>.json
   make_tables.py           numbers.tex, tables and figures of the manuscript
+  export_public_results.py writes results_public/ (step-level hit tables without text) and checks every shipped result file
+  recompute_public.py      Table 1 statistics and bootstrap intervals from results_public/ alone
   server_*.sh              launch scripts used on the GPU box (working copy only, not in the package)
 ```
 
@@ -140,7 +144,7 @@ Run tags: `_q7` is the main run (Qwen2.5-7B-Instruct-AWQ on vLLM, constrained-ch
 `_vllm`, `_llama` and the laptop file `m2w_llm_ground.jsonl` are an earlier harness with an
 output-parsing fallback and are kept only as a documented defect. Saved Mind2Web outcome rows support local aggregate regeneration. Mixed historical
 prompt caches were deleted; reconstruct page-derived generation and inference using
-REPRODUCE.md when starting from the code-only package.
+REPRODUCE.md when starting from the package.
 
 ## Seeds and determinism
 
@@ -150,24 +154,103 @@ are fixed in the analysis scripts.
 
 ## What the package contains
 
-The code-only package written by `code/package_artifact.py` holds exactly the 88 files in its `ALLOW`
+The package written by `code/package_artifact.py` holds exactly the 177 files in its `ALLOW`
 list, plus the `SHIP-MANIFEST.json` that records their SHA-256:
 
 - Documents and pins (10): `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
   `REPRODUCE.md`, `RESCORE.md`, `requirements.txt`, `MODEL-DIGESTS.json` and `LINEAGE.json`.
-- Code (65 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
+- Code (67 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
   grounding runs behind Table 1 and the analyses built on them (fixed-shortlist ablation, 32B reader,
   repair, paired sentence retention, task channel, cross-encoder and matched-reader controls, verifier
   factorial); the input and snapshot audits; the ReproBreak release checks and the Enhanced Similo
   port; the Table 2 re-scoring; the scripts that write the tables and the number macros
   (`make_tables.py`, `make_table1.py`, `make_wording_table.py`, `make_semantic_table.py`,
   `revision_a1_*.py` to `revision_a3_*.py`, `revision_h1_counts.py`, `make_revision_numbers.py`, `revision_a1_make_lineage.py`);
-  and the packaging and rights gate (`package_artifact.py`, `inventory_distribution_rights.py`).
-- Tests (13 files), one per area above, including `test_packaging.py`.
+  the packaging and rights gate (`package_artifact.py`, `inventory_distribution_rights.py`); and the
+  two scripts that write and re-use the numeric result files (`export_public_results.py`,
+  `recompute_public.py`).
+- Tests (14 files), one per area above, including `test_packaging.py` and `test_public_results.py`.
+- Numeric result files (86 files, listed below).
 
-In the package, `unittest discover` therefore runs all 13 test files. They need the Python packages
-in `requirements.txt` and, for the Chromium fixtures, a Playwright browser; they read no file under
-`data/` or `results/`.
+In the package, `unittest discover` therefore runs all 14 test files. They need the Python packages
+in `requirements.txt` and, for the Chromium fixtures, a Playwright browser; they read nothing under
+`data/`, and under `results/` and `results_public/` only the files listed below.
+
+### Result files in the package
+
+Every one of these files holds numbers, Mind2Web ids (annotation id, backend node id), flags,
+hashes, and the authors' own notes. None holds page text, step sentences, paraphrases, prompts,
+candidate or shortlist text, element names, or any text a model wrote. The Mind2Web ids are the
+dataset's public identifiers. The check is `code/export_public_results.py`, which refuses a field name
+such as `rep`, `text`, `name`, `label`, `query`, `intent`, `prompt`, `reply`, `new_label`,
+`shortlist`, `sentence`, `html`, `title` or `task` (the one exception is `intent` when its value is
+only `quoted` or `lf2`, a run tag), any free-text string outside the notes, and any
+local path, account or address; `package_artifact.py` runs it on every file it packs.
+
+Step-level tables in `results_public/` (written from the working copy by
+`python code/export_public_results.py`; one row per step and drift operator):
+
+| File | Rows | Fields |
+| --- | --- | --- |
+| `m2w_steps.jsonl` | 548 steps | `sid`, `task_id`, `website`, `domain`, `step`, `n_steps`, `action`, `analysed` (546 are analysed) |
+| `m2w_flags.jsonl` | 546 steps x 7 variants | `applicable`, `applied`, `ax_same` and `ax_same_nomark` (the AX-preservation check), `gold_in_ax`, `n_ax`, `n_dom`, `frontier` |
+| `m2w_outcomes_replay.jsonl` | same | `hit` and chosen `unit` of the five replay and Similo grounders |
+| `m2w_outcomes_embpick{,_lf,_lf2}.jsonl` | same | `hit`, `unit` of MiniLM and lexical grounders (original, label-free v1, label-free v2 sentences) |
+| `m2w_outcomes_llm_{q7,q7_lf,q7_lf2,l8,q32}.jsonl` | rows of that run | per view (`ax`, `mindact`, `rawdom`): `hit`, `unit`, `gold_in_cands`, `gold_in_topk`, `n_cands`, `parse_fail`, repair `attempts` (`accept`, `hit`, `unit`, `p_yes`) |
+| `reader_retrieval_control_cuda.jsonl` | 20,034 | matched-reader control: retriever, view, operator, `hit`, `choice_index`, `mark`, `unit`, `n_tokens` |
+| `semantic_membership.json` | 32 scenarios | per scenario: `membership` (inside or outside the AX frontier), seed, state hashes and node counts |
+| `server_determinism_vllm.json` | 1 | serving-noise counts only (the example replies are dropped) |
+| `forecast_record.json` | 3 forecasts | file names, hashes and the order of the forecast and measurement times, converted to UTC |
+
+A step is in the frontier of an operator when the operator applied and the AX signature of the
+drifted page equals the clean page (`frontier` in `m2w_flags.jsonl`); Table 1 pools the five single
+operators, and `All` is the composed variant. The LLM outcome of a step is `g.<view>` in the
+`m2w_outcomes_llm_*` file; the other grounders are `g.<grounder>` in the replay and embpick files.
+Join the files on (`sid`, `op`).
+
+Audited files copied unchanged into `results/` (the same names as in the authors' working copy, so
+the scripts' paths and the SHA-256 in `LINEAGE.json`, `table1_provenance.json` and the provenance
+files still apply):
+
+- all `m2w_summary*.json` (`_q7`, `_q7_lf`, `_q7_lf2`, `_l8`, `_llama`, `_vllm`, and the untagged one),
+  `table1_provenance.json`, `frontier_extras_q7.json`, `frontier_uncached_q7.jsonl`,
+  `fixedset_q7.jsonl`, `composed_frontier_audit.json`, `sim_bound.json`, `similo_repro.json`,
+  `sentence_retention.json`, `intent_quote_audit.json`, `task_channel_strata.json`,
+  `repair_prediction_q7*.json`, `repair_summary_q7*.json` and the
+  `verify_ctx_m2w_q7*.jsonl` verifier scores;
+- the input audit (`input_audit*.json`, `input_audit_rows.jsonl`, `snapshot_resource_inventory.json`);
+- the retrieval, reader and verifier controls (`cross_encoder_*`, `reader_q32.json`,
+  `reader_retrieval_*` summaries, manifests and provenance, `verifier_factorial_*`);
+- Table 2 and the release checks (`semantic_rescoring.json`, `semantic_uncertainty.json`,
+  `revision_controls_summary.json`, `reprobreak_*` inventories, rows, summaries and audits);
+- `results/revision/` (the number macros, `*_numbers.json`, `a2_results.json`, `h1_counts.json` and
+  the `*_tables.md` files).
+
+Recompute Table 1 from the package alone (about two minutes, `numpy` only):
+
+```text
+python code/recompute_public.py
+```
+
+This repeats the task-cluster bootstrap of `analyze_m2w.py` (2000 draws, seeds 0 and 7, same draw
+order) on `results_public/` for the original and the label-free sentences, prints Table 1, and
+compares every printed number with `results/m2w_summary_q7.json` and `results/m2w_summary_q7_lf2.json`;
+it reports `identical` when the largest difference is below 1e-9. One statistic without the bootstrap,
+the break rate of MiniLM on the MindAct view inside the frontier (44 of 364 steps):
+
+```text
+python - <<'EOF'
+import json
+rows = lambda f: [json.loads(l) for l in open("results_public/" + f, encoding="utf-8")]
+front = {(r["sid"], r["op"]) for r in rows("m2w_flags.jsonl") if r["frontier"] and r["op"] != "ALL"}
+hit = {(r["sid"], r["op"]): r["g"]["emb_mindact"]["hit"] for r in rows("m2w_outcomes_embpick.jsonl")}
+right = [k for k in front if hit[(k[0], "BASE")]]
+print(sum(not hit[k] for k in right), "of", len(right))
+EOF
+```
+
+The Table 2 scenarios inside the AX frontier (10 of 32) are
+`python -c "import json,collections; print(collections.Counter(r['membership'] for r in json.load(open('results_public/semantic_membership.json'))['rows']))"`.
 
 `LINEAGE.json` lists, for each manuscript number or table file, the script that writes it, its inputs
 and their SHA-256 in the authors' working copy, and the inputs missing from that copy. The inputs
@@ -177,8 +260,12 @@ Not shipped, and to be reacquired or regenerated:
 
 - Mind2Web source files (download and hash check in `REPRODUCE.md`) and everything under `data/`:
   normalized pages, views, indexes and fixed sets.
-- All of `results/`: generated sentences and paraphrases, prompts, grounder outputs, caches, and
-  the aggregate summaries and macro files built from them.
+- Every other file of `results/`: generated sentences and paraphrases (`m2w_compiled*.jsonl`),
+  prompts and frozen jobs (`reader_retrieval_jobs*.jsonl`, `verifier_factorial_manifest.json`), the raw
+  grounder outputs that hold shortlist text or model replies (`m2w_llm_ground*.jsonl`,
+  `reader_retrieval_control.jsonl`), the ReproBreak files that name page elements
+  (`reprobreak_initial_validation.json`, `reprobreak_menu_*.json`, `reprobreak_edit_calibration.json`),
+  and all SQLite caches. The numbers they feed are in the files above.
 - External inputs: the ReproBreak release (`code/acquire_reprobreak.py`), the Semantic
   Escalation Bench checkout (`RESCORE.md`) and the upstream Similo benchmark attribute files that
   `code/similo_repro.py` reads (`DATA.md`).
@@ -210,9 +297,9 @@ canonicalization, real-Chromium fixtures, and distribution-exclusion tests.
 These are fixture-level checks, not a substitute for empirical frontier counts.
 
 Run `venv/bin/python code/package_artifact.py /path/to/new-staging.zip` to create
-an exact-allowlist code-only archive with a checked SHA-256 manifest. Read
-`RIGHTS.md` first. It excludes all snapshots, raw/model-generated page text,
-results and caches (including legacy sanitized caches). It is not yet a complete
+an exact-allowlist archive of code and numeric result files with a checked SHA-256 manifest. Read
+`RIGHTS.md` first. It excludes all snapshots, raw/model-generated page text, every result file not
+listed above and all caches (including legacy sanitized caches). It is not yet a complete
 paper reproduction release. Never ship the working directory or rely solely on
 the legacy `.shipignore`. No tunnel-collected capture or descendant is approved.
 

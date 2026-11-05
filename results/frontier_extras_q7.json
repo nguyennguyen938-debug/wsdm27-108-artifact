@@ -1,0 +1,30 @@
+{
+ "uncached": {
+  "n": 1112,
+  "same_prompt": 1112,
+  "violations": 0
+ },
+ "fixed_candidate_set": {
+  "ax": {
+   "n": 1100,
+   "violation": 0.0,
+   "break_rate": 0.0,
+   "acc_clean": 0.5418181818181819,
+   "acc_drift": 0.5418181818181819
+  },
+  "mindact": {
+   "n": 1100,
+   "violation": 0.06818181818181818,
+   "break_rate": 0.024875621890547265,
+   "acc_clean": 0.5481818181818182,
+   "acc_drift": 0.55
+  },
+  "rawdom": {
+   "n": 1100,
+   "violation": 0.1409090909090909,
+   "break_rate": 0.08347245409015025,
+   "acc_clean": 0.5445454545454546,
+   "acc_drift": 0.5218181818181818
+  }
+ }
+}

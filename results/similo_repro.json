@@ -1,0 +1,394 @@
+{
+ "per_app": [
+  {
+   "app": "Adobe",
+   "pairs": 2,
+   "located": 2,
+   "located_no_geometry": 2,
+   "published_located": 2,
+   "published_total": 2
+  },
+  {
+   "app": "Aliexpress",
+   "pairs": 39,
+   "located": 36,
+   "located_no_geometry": 37,
+   "published_located": 39,
+   "published_total": 39
+  },
+  {
+   "app": "Amazon",
+   "pairs": 10,
+   "located": 8,
+   "located_no_geometry": 7,
+   "published_located": 10,
+   "published_total": 10
+  },
+  {
+   "app": "Apple",
+   "pairs": 10,
+   "located": 10,
+   "located_no_geometry": 10,
+   "published_located": 9,
+   "published_total": 10
+  },
+  {
+   "app": "Bestbuy",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 29,
+   "published_total": 40
+  },
+  {
+   "app": "Bing",
+   "pairs": 10,
+   "located": 10,
+   "located_no_geometry": 9,
+   "published_located": 4,
+   "published_total": 5
+  },
+  {
+   "app": "Chase",
+   "pairs": 31,
+   "located": 31,
+   "located_no_geometry": 30,
+   "published_located": 30,
+   "published_total": 31
+  },
+  {
+   "app": "Cnn",
+   "pairs": 16,
+   "located": 10,
+   "located_no_geometry": 10,
+   "published_located": 11,
+   "published_total": 16
+  },
+  {
+   "app": "Craigslist",
+   "pairs": 45,
+   "located": 45,
+   "located_no_geometry": 45,
+   "published_located": 45,
+   "published_total": 45
+  },
+  {
+   "app": "Dropbox",
+   "pairs": 11,
+   "located": 6,
+   "located_no_geometry": 5,
+   "published_located": 6,
+   "published_total": 10
+  },
+  {
+   "app": "Ebay",
+   "pairs": 25,
+   "located": 22,
+   "located_no_geometry": 21,
+   "published_located": 21,
+   "published_total": 25
+  },
+  {
+   "app": "Espn",
+   "pairs": 23,
+   "located": 23,
+   "located_no_geometry": 23,
+   "published_located": 21,
+   "published_total": 23
+  },
+  {
+   "app": "Etsy",
+   "pairs": 13,
+   "located": 10,
+   "located_no_geometry": 10,
+   "published_located": 11,
+   "published_total": 13
+  },
+  {
+   "app": "Facebook",
+   "pairs": 25,
+   "located": 24,
+   "located_no_geometry": 24,
+   "published_located": 24,
+   "published_total": 25
+  },
+  {
+   "app": "Fidelity",
+   "pairs": 19,
+   "located": 19,
+   "located_no_geometry": 19,
+   "published_located": 19,
+   "published_total": 19
+  },
+  {
+   "app": "Force",
+   "pairs": 17,
+   "located": 17,
+   "located_no_geometry": 16,
+   "published_located": 17,
+   "published_total": 17
+  },
+  {
+   "app": "Foxnews",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 28,
+   "published_total": 29
+  },
+  {
+   "app": "Google",
+   "pairs": 20,
+   "located": 20,
+   "located_no_geometry": 20,
+   "published_located": 20,
+   "published_total": 20
+  },
+  {
+   "app": "Hulu",
+   "pairs": 2,
+   "located": 2,
+   "located_no_geometry": 2,
+   "published_located": 1,
+   "published_total": 2
+  },
+  {
+   "app": "Imdb",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 5,
+   "published_total": 12
+  },
+  {
+   "app": "Indeed",
+   "pairs": 13,
+   "located": 11,
+   "located_no_geometry": 11,
+   "published_located": 13,
+   "published_total": 13
+  },
+  {
+   "app": "Instagram",
+   "pairs": 15,
+   "located": 11,
+   "located_no_geometry": 11,
+   "published_located": 14,
+   "published_total": 15
+  },
+  {
+   "app": "Instructure",
+   "pairs": 2,
+   "located": 1,
+   "located_no_geometry": 1,
+   "published_located": 1,
+   "published_total": 2
+  },
+  {
+   "app": "Intuit",
+   "pairs": 11,
+   "located": 6,
+   "located_no_geometry": 6,
+   "published_located": 11,
+   "published_total": 11
+  },
+  {
+   "app": "Linkedin",
+   "pairs": 4,
+   "located": 2,
+   "located_no_geometry": 2,
+   "published_located": 3,
+   "published_total": 4
+  },
+  {
+   "app": "Live",
+   "pairs": 3,
+   "located": 1,
+   "located_no_geometry": 1,
+   "published_located": 1,
+   "published_total": 3
+  },
+  {
+   "app": "Microsoft",
+   "pairs": 4,
+   "located": 2,
+   "located_no_geometry": 2,
+   "published_located": 3,
+   "published_total": 4
+  },
+  {
+   "app": "Microsoftonline",
+   "pairs": 6,
+   "located": 6,
+   "located_no_geometry": 6,
+   "published_located": 0,
+   "published_total": 6
+  },
+  {
+   "app": "Myshopify",
+   "pairs": 2,
+   "located": 2,
+   "located_no_geometry": 1,
+   "published_located": 0,
+   "published_total": 2
+  },
+  {
+   "app": "Netflix",
+   "pairs": 3,
+   "located": 1,
+   "located_no_geometry": 1,
+   "published_located": 1,
+   "published_total": 3
+  },
+  {
+   "app": "Nytimes",
+   "pairs": 23,
+   "located": 23,
+   "located_no_geometry": 23,
+   "published_located": 23,
+   "published_total": 23
+  },
+  {
+   "app": "Office",
+   "pairs": 12,
+   "located": 9,
+   "located_no_geometry": 9,
+   "published_located": 10,
+   "published_total": 12
+  },
+  {
+   "app": "Okta",
+   "pairs": 10,
+   "located": 9,
+   "located_no_geometry": 9,
+   "published_located": 8,
+   "published_total": 10
+  },
+  {
+   "app": "Paypal",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 22,
+   "published_total": 23
+  },
+  {
+   "app": "Reddit",
+   "pairs": 30,
+   "located": 30,
+   "located_no_geometry": 30,
+   "published_located": 30,
+   "published_total": 30
+  },
+  {
+   "app": "Spotify",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 15,
+   "published_total": 17
+  },
+  {
+   "app": "Target",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 14,
+   "published_total": 17
+  },
+  {
+   "app": "Twitch",
+   "pairs": 5,
+   "located": 3,
+   "located_no_geometry": 3,
+   "published_located": 3,
+   "published_total": 5
+  },
+  {
+   "app": "Twitter",
+   "pairs": 20,
+   "located": 19,
+   "located_no_geometry": 19,
+   "published_located": 20,
+   "published_total": 20
+  },
+  {
+   "app": "Ups",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 26,
+   "published_total": 29
+  },
+  {
+   "app": "Usps",
+   "pairs": 0,
+   "located": 0,
+   "located_no_geometry": 0,
+   "published_located": 32,
+   "published_total": 36
+  },
+  {
+   "app": "Walmart",
+   "pairs": 7,
+   "located": 3,
+   "located_no_geometry": 3,
+   "published_located": 5,
+   "published_total": 7
+  },
+  {
+   "app": "Wellsfargo",
+   "pairs": 37,
+   "located": 37,
+   "located_no_geometry": 37,
+   "published_located": 35,
+   "published_total": 35
+  },
+  {
+   "app": "Wikipedia",
+   "pairs": 39,
+   "located": 39,
+   "located_no_geometry": 39,
+   "published_located": 39,
+   "published_total": 39
+  },
+  {
+   "app": "Yahoo",
+   "pairs": 17,
+   "located": 12,
+   "located_no_geometry": 12,
+   "published_located": 13,
+   "published_total": 17
+  },
+  {
+   "app": "Youtube",
+   "pairs": 8,
+   "located": 6,
+   "located_no_geometry": 6,
+   "published_located": 3,
+   "published_total": 8
+  },
+  {
+   "app": "Zillow",
+   "pairs": 9,
+   "located": 7,
+   "located_no_geometry": 7,
+   "published_located": 8,
+   "published_total": 9
+  },
+  {
+   "app": "Zoom",
+   "pairs": 8,
+   "located": 7,
+   "located_no_geometry": 7,
+   "published_located": 5,
+   "published_total": 8
+  }
+ ],
+ "pairs": 606,
+ "located": 542,
+ "located_no_geometry": 536,
+ "published_located": 710,
+ "published_total": 801,
+ "apps_exact_match": 14
+}

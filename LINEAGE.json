@@ -1,5 +1,5 @@
 {
- "_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; results/ and data/ are not in the code-only package.",
+ "_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; data/ is not in the package, and of results/ only the numeric files listed in README.md (What the package contains) are.",
  "repo": "WSDM-08-WebShape (zip of 2026-11-02, no git)",
  "entries": [
   {

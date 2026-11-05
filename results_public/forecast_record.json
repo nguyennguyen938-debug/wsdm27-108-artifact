@@ -1,0 +1,31 @@
+{
+ "what": "code-blinded forecasts of the one-repair gain on drifted pages (analyze_repair.py predict)",
+ "caveat": "The forecast code reads only clean-page verifier scores and each operator's first-proposal accuracy. The drifted-page verifier scores were already on disk when each forecast was written, and the forecasts were not committed to any external registry, so they are code-blinded, not pre-registered. File creation times are the only temporal evidence.",
+ "forecasts": [
+  {
+   "tag": "_q7",
+   "file": "results/repair_prediction_q7.json",
+   "sha256": "16fd86fd65817bf7bb173b784621b90d6927182f0d904b54446437fffff339ee",
+   "forecast_created": "2026-10-06T02:24:16Z",
+   "measurement_created": "2026-10-06T02:24:31Z",
+   "drifted_verifier_scores_last_modified_on_server": "2026-10-06T02:16:55Z"
+  },
+  {
+   "tag": "_q7_lf",
+   "file": "results/repair_prediction_q7_lf.json",
+   "sha256": "b61a155d5daed1ddacdaf7f9c7779a2239139c51356cb022ef0c729a297701c4",
+   "forecast_created": "2026-10-06T03:48:57Z",
+   "measurement_created": "2026-10-06T03:49:13Z",
+   "drifted_verifier_scores_last_modified_on_server": "2026-10-06T03:40:58Z"
+  },
+  {
+   "tag": "_q7_lf2",
+   "file": "results/repair_prediction_q7_lf2.json",
+   "sha256": "e11ebb713d95e461d8f746e57ddc9f7df1521073775c1389d9ebdf3cf3e64f73",
+   "forecast_created": "2026-10-06T11:36:41Z",
+   "recorded_in_this_file_at": "2026-10-06T11:36:41Z",
+   "measurement_created": "2026-10-06T11:36:53Z",
+   "drifted_verifier_scores_last_modified_on_server": "2026-10-06T11:35:53Z"
+  }
+ ]
+}

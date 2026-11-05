@@ -1,0 +1,64 @@
+{
+  "model": "cross-encoder/ms-marco-MiniLM-L12-v2",
+  "revision": "7b0235231ca2674cb8ca8f022859a6eba2b1c968",
+  "backend": "mps",
+  "batch_size": 32,
+  "inference_runs": [
+    {
+      "intent": "quoted",
+      "seconds": 1132.01
+    },
+    {
+      "intent": "lf2",
+      "seconds": 1112.87
+    }
+  ],
+  "files": {
+    "cross_encoder_quoted_mps.jsonl": {
+      "sha256": "0b1c9c685763074f3887241ff0e6921aa11e2873fee5777b299012a17fd6c3ef",
+      "historical_sha256": "0b1c9c685763074f3887241ff0e6921aa11e2873fee5777b299012a17fd6c3ef",
+      "byte_identical": true,
+      "rows": 3339,
+      "size": 3700215
+    },
+    "cross_encoder_lf2_mps.jsonl": {
+      "sha256": "d31d4451613a7a877272d9701ca1aa6e47ffed9280ca313cd888fcfbf97c97f9",
+      "historical_sha256": "d31d4451613a7a877272d9701ca1aa6e47ffed9280ca313cd888fcfbf97c97f9",
+      "byte_identical": true,
+      "rows": 3270,
+      "size": 3624919
+    },
+    "cross_encoder_scores.sqlite": {
+      "sha256": "b3fe108487f2b599e76d54133a7183112a21216cf16e98eec2145713350f1e8a",
+      "size": 489787392,
+      "scores": 2926040,
+      "note": "Rebuilt cache; physical SQLite bytes need not match the historical file."
+    }
+  },
+  "validation": {
+    "quoted_summary_and_manuscript_numbers_match": true,
+    "lf2_summary_and_manuscript_numbers_match": true,
+    "cuda_reader_analysis_all_provenance_and_predictions_match": true,
+    "historical_cross_encoder_shortlists_matched": 10017,
+    "sqlite_integrity": "ok",
+    "all_passed": true
+  },
+  "provenance": {
+    "packages": {
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "numpy": "2.5.3",
+      "tokenizers": "0.23.2",
+      "safetensors": "0.8.0"
+    },
+    "code_sha256": {
+      "cross_encoder_rank.py": "6ca767bd892ab552ffb01d09dab028afd5820a10a5c0f8e039a24e4478bc2150",
+      "analyze_cross_encoder.py": "8036d013b28fe8e277849fb224f1bdf474ffcdec76b7a1ee3305dfea0bdea65d",
+      "reader_retrieval_control.py": "1ca908e8b18a97c350ec744cf28023058a5a77a3a9a785dafe448618f084bc98",
+      "analyze_reader_retrieval.py": "a3f69294951ff8e629c77ae0b523548b07c29fae4ca9b48ab9e673b552a2950c"
+    },
+    "source_manifest_sha256": "f5eff9eb8091fda4e45651525432abe7f9a48150e42667755a217831aea77613",
+    "method": "Fresh inference for both quoted and lf2 on MPS, batch size 32, pinned model revision; no historical predictions modified."
+  },
+  "restored_date": "2026-11-03"
+}
