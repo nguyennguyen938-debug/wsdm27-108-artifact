@@ -313,9 +313,9 @@
   },
   {
    "output": "manuscript/revision-numbers.tex",
-   "output_sha256": "27d4c2ce16e4d97f59cca5187e5925a3e8be57b60d11112866394b5f9bad5d6b",
+   "output_sha256": "7d07a0a50c2a19bc81d13be83b04de971c839c88f8d3cede9644303ec86cab9a",
    "script": "artifact/code/make_revision_numbers.py",
-   "script_sha256": "3f6a8abecfab8a711c91f69d665be10e2c277447d12a9bb5b5d91746ae46079d",
+   "script_sha256": "bd96143a3a8d5dbb4bea67159da6aa0ecbb4fba8867eebd3bfbedd611a6732d0",
    "result_inputs": [
     {
      "path": "artifact/results/revision/a1-numbers.tex",
@@ -336,6 +336,36 @@
      "path": "artifact/results/revision/a5-numbers.tex",
      "exists": true,
      "sha256": "ec5f19d63b31b36d6415b5771ce9a56dd59083cdab3aafc10fee9029cb9557e9"
+    },
+    {
+     "path": "artifact/results/revision/h1-numbers.tex",
+     "exists": true,
+     "sha256": "620ea5e61c4e0ea430fee9fad22241224994a8b1ecf70f86e17b7f08edd4e05e"
+    },
+    {
+     "path": "artifact/results/revision/h1_counts.json",
+     "exists": true,
+     "sha256": "81c3fbbb2d7e95faf086ce5b9934ecaa539264927b40476be6bb38ba2dc10f69"
+    },
+    {
+     "path": "artifact/results/reprobreak_initial_baselines.json",
+     "exists": true,
+     "sha256": "5f220ab899b82df22460f594afaec1b514cdce5ddb83bac7493396dae140f9f5"
+    },
+    {
+     "path": "artifact/results/m2w_llm_ground_q7.jsonl",
+     "exists": true,
+     "sha256": "9510afc632e19742e8aca4a81581b6ea4b13ab59ce740a6be7c114ea4ae2c67d"
+    },
+    {
+     "path": "artifact/results/reader_retrieval_jobs.jsonl",
+     "exists": true,
+     "sha256": "63617bb17b0ea0fc29e083a327d4b5b05dcbd0b356c59060d4056c967d8eeb45"
+    },
+    {
+     "path": "artifact/results/reader_retrieval_control_cuda.jsonl",
+     "exists": true,
+     "sha256": "7b2925b82226393cecbf323ec33240423d3e20e61ec84ed5c17fef4205a43131"
     },
     {
      "path": "artifact/results/composed_frontier_audit.json",
@@ -378,10 +408,43 @@
      "path": "artifact/code/build_m2w.py",
      "exists": true,
      "sha256": "d2063d9191dbc1d9a17c593d7e7237a68784b05cd9a124700476ff339a4a2167"
+    },
+    {
+     "path": "artifact/code/revision_h1_counts.py",
+     "exists": true,
+     "sha256": "e30ea490512227048b408791184b8fbd018e656904014b3180b5fc754a028bb0"
+    },
+    {
+     "path": "artifact/data/m2w_views/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 546
+    },
+    {
+     "path": "artifact/data/external/reprobreak_snapshots/initial-state-v2/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 49
+    },
+    {
+     "path": "artifact/data/external/semantic-escalation-bench/data/phase2a/scenario-suite.json",
+     "exists": true,
+     "sha256": "a3e77433869ff77f513a0cdb435c5c46fd6627e6b0905be50fc20e1c129ab722"
+    },
+    {
+     "path": "artifact/data/external/semantic-escalation-bench/evidence/phase2a/runs/",
+     "exists": true,
+     "kind": "directory, restricted data, not hashed",
+     "files": 100
+    },
+    {
+     "path": "artifact/data/external/semantic-rescoring/membership.json",
+     "exists": true,
+     "sha256": "27bf75abe4f00f9a270d4ff55ce14b791e9417bc70d775bc2959f803a2a3b28b"
     }
    ],
    "missing_result_inputs": [],
-   "note": "Copies only the macros the manuscript uses. a1-numbers.tex comes from revision_a1_numbers.py (summaries, ReproBreak results, data/m2w_views, data/m2w_index.jsonl, data/external/reprobreak_snapshots); a2-numbers.tex from revision_a2_analysis.py (saved Mind2Web outcome rows, data/m2w_index.jsonl and results/revision/input_audit_rows.jsonl, which revision_a2_run_audit.py regenerates with Chromium 151, not the historical 153); a3-numbers.tex comes from revision_a3_numbers.py (m2w_summary_q7.json, m2w_summary_q7_lf2.json, reprobreak_menu_states_v2.json, reprobreak_inventory.json, the saved LLM rows and data/m2w_views); a5-numbers.tex from revision_a5_flips.py (the saved LLM and MiniLM rows, data/m2w_views, m2w_summary_q7.json, reprobreak_initial_baselines.json). The Table 2 suite sizes and the Mind2Web sampling parameters (build_m2w.py) are read directly by make_revision_numbers.py."
+   "note": "Copies only the macros the manuscript uses. a1-numbers.tex comes from revision_a1_numbers.py (summaries, ReproBreak results, data/m2w_views, data/m2w_index.jsonl, data/external/reprobreak_snapshots); a2-numbers.tex from revision_a2_analysis.py (saved Mind2Web outcome rows, data/m2w_index.jsonl and results/revision/input_audit_rows.jsonl, which revision_a2_run_audit.py regenerates with Chromium 151, not the historical 153); a3-numbers.tex comes from revision_a3_numbers.py (m2w_summary_q7.json, m2w_summary_q7_lf2.json, reprobreak_menu_states_v2.json, reprobreak_inventory.json, the saved LLM rows and data/m2w_views); a5-numbers.tex from revision_a5_flips.py (the saved LLM and MiniLM rows, data/m2w_views, m2w_summary_q7.json, reprobreak_initial_baselines.json). h1-numbers.tex and h1_counts.json come from revision_h1_counts.py (the Table 1 and reader-run rows, the initial-state-v2 snapshots for the role+name replay, data/m2w_views for gold absent from the AX candidates, and the Semantic Escalation Bench scenario suite, its 25 published run files and semantic-rescoring/membership.json for the same-seed scenario pairs; h1_counts.json records the input digests). The Table 2 suite sizes and the Mind2Web sampling parameters (build_m2w.py) are read directly by make_revision_numbers.py."
   },
   {
    "output": "manuscript/semantic-uncertainty-numbers.tex",

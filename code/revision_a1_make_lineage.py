@@ -54,13 +54,20 @@ E = {
     ["artifact/data/external/reprobreak_menu_states_v2/"],
     "Also writes results/reprobreak_menu_baselines_v2.json and refuses to overwrite it. Needs Chromium and the pinned enhanced-similo checkout under data/external/."),
  "manuscript/revision-numbers.tex": (CODE("make_revision_numbers.py"), R("revision/a1-numbers.tex", "revision/a2-numbers.tex", "revision/a3-numbers.tex", "revision/a5-numbers.tex",
-      "composed_frontier_audit.json", "semantic_rescoring.json", "semantic_uncertainty.json", "similo_repro.json", "m2w_summary_q7.json",
-      "frontier_extras_q7.json", "reader_retrieval_cuda_summary.json"), [CODE("build_m2w.py")],
+      "revision/h1-numbers.tex", "revision/h1_counts.json", "reprobreak_initial_baselines.json", "m2w_llm_ground_q7.jsonl",
+      "reader_retrieval_jobs.jsonl", "reader_retrieval_control_cuda.jsonl", "composed_frontier_audit.json", "semantic_rescoring.json", "semantic_uncertainty.json", "similo_repro.json", "m2w_summary_q7.json",
+      "frontier_extras_q7.json", "reader_retrieval_cuda_summary.json"), [CODE("build_m2w.py"), CODE("revision_h1_counts.py"),
+      "artifact/data/m2w_views/", "artifact/data/external/reprobreak_snapshots/initial-state-v2/",
+      "artifact/data/external/semantic-escalation-bench/data/phase2a/scenario-suite.json",
+      "artifact/data/external/semantic-escalation-bench/evidence/phase2a/runs/",
+      "artifact/data/external/semantic-rescoring/membership.json"],
     "Copies only the macros the manuscript uses. a1-numbers.tex comes from revision_a1_numbers.py (summaries, ReproBreak results, data/m2w_views, data/m2w_index.jsonl, "
     "data/external/reprobreak_snapshots); a2-numbers.tex from revision_a2_analysis.py (saved Mind2Web outcome rows, data/m2w_index.jsonl and "
     "results/revision/input_audit_rows.jsonl, which revision_a2_run_audit.py regenerates with Chromium 151, not the historical 153); "
     "a3-numbers.tex comes from revision_a3_numbers.py (m2w_summary_q7.json, m2w_summary_q7_lf2.json, reprobreak_menu_states_v2.json, reprobreak_inventory.json, the saved LLM rows and data/m2w_views); "
     "a5-numbers.tex from revision_a5_flips.py (the saved LLM and MiniLM rows, data/m2w_views, m2w_summary_q7.json, reprobreak_initial_baselines.json). "
+    "h1-numbers.tex and h1_counts.json come from revision_h1_counts.py (the Table 1 and reader-run rows, the initial-state-v2 snapshots for the role+name replay, data/m2w_views for gold absent from the AX candidates, "
+    "and the Semantic Escalation Bench scenario suite, its 25 published run files and semantic-rescoring/membership.json for the same-seed scenario pairs; h1_counts.json records the input digests). "
     "The Table 2 suite sizes and the Mind2Web sampling parameters (build_m2w.py) are read directly by make_revision_numbers.py."),
  "manuscript/release-numbers.tex": (CODE("evaluate_reprobreak.py"), R("reprobreak_initial_validation.json"),
     ["artifact/data/external/reprobreak_snapshots/", "artifact/data/external/reprobreak_features/"],

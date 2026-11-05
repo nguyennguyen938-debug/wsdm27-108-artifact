@@ -105,6 +105,7 @@ venv/bin/python code/revision_a1_numbers.py
 venv/bin/python code/revision_a2_analysis.py
 venv/bin/python code/revision_a3_numbers.py       # menu pair, no-AX steps, label-free drops, kept Relabel/Reorder
 venv/bin/python code/revision_a5_flips.py         # break, fix and net counts per grounder; release locator hits on the 43 targets
+venv/bin/python code/revision_h1_counts.py        # role+name transitions on the 43 targets, gold absent from AX, Table 1 run vs matched reader run
 venv/bin/python code/make_revision_numbers.py     # -> ../manuscript/revision-numbers.tex
 venv/bin/python code/make_semantic_table.py       # Table 2, now with the Inside column
 venv/bin/python code/revision_a1_make_lineage.py  # -> LINEAGE.json
@@ -149,18 +150,18 @@ are fixed in the analysis scripts.
 
 ## What the package contains
 
-The code-only package written by `code/package_artifact.py` holds exactly the 86 files in its `ALLOW`
+The code-only package written by `code/package_artifact.py` holds exactly the 88 files in its `ALLOW`
 list, plus the `SHIP-MANIFEST.json` that records their SHA-256:
 
 - Documents and pins (10): `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
   `REPRODUCE.md`, `RESCORE.md`, `requirements.txt`, `MODEL-DIGESTS.json` and `LINEAGE.json`.
-- Code (63 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
+- Code (65 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
   grounding runs behind Table 1 and the analyses built on them (fixed-shortlist ablation, 32B reader,
   repair, paired sentence retention, task channel, cross-encoder and matched-reader controls, verifier
   factorial); the input and snapshot audits; the ReproBreak release checks and the Enhanced Similo
   port; the Table 2 re-scoring; the scripts that write the tables and the number macros
   (`make_tables.py`, `make_table1.py`, `make_wording_table.py`, `make_semantic_table.py`,
-  `revision_a1_*.py` to `revision_a3_*.py`, `make_revision_numbers.py`, `revision_a1_make_lineage.py`);
+  `revision_a1_*.py` to `revision_a3_*.py`, `revision_h1_counts.py`, `make_revision_numbers.py`, `revision_a1_make_lineage.py`);
   and the packaging and rights gate (`package_artifact.py`, `inventory_distribution_rights.py`).
 - Tests (13 files), one per area above, including `test_packaging.py`.
 

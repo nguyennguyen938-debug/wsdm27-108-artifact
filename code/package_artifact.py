@@ -43,7 +43,7 @@ ALLOW = (
     # tables, figures and macros of the manuscript
     "code/paperfig.py", "code/make_tables.py", "code/make_table1.py", "code/make_wording_table.py",
     "code/revision_a1_data_counts.py", "code/revision_a1_numbers.py", "code/revision_a2_run_audit.py",
-    "code/revision_a2_analysis.py", "code/revision_a3_numbers.py", "code/revision_a5_flips.py", "code/make_revision_numbers.py",
+    "code/revision_a2_analysis.py", "code/revision_a3_numbers.py", "code/revision_a5_flips.py", "code/revision_h1_counts.py", "code/make_revision_numbers.py",
     "code/revision_a1_make_lineage.py",
     # packaging and rights gate
     "code/package_artifact.py", "code/inventory_distribution_rights.py",

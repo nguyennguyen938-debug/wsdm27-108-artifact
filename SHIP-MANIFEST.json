@@ -19,8 +19,8 @@
     },
     {
       "path": "LINEAGE.json",
-      "bytes": 21229,
-      "sha256": "8ad43090d619df9e081840f13cc439a0138fdfb2bf3940af31475a30b02bdea4"
+      "bytes": 23797,
+      "sha256": "67d9970c84505a08218e3625e8040a5c21f4220fee7b7ebe3bb15c5d9ff94f23"
     },
     {
       "path": "MODEL-DIGESTS.json",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15128,
-      "sha256": "41652ecc51b555116f2ec44e47b90540edc381a8ae5fde5678470df3da5d5ee0"
+      "bytes": 15302,
+      "sha256": "56345d53a3ac5174c7baa67f216757ce04f5add7d0cf626a2ea03bb6b6f17558"
     },
     {
       "path": "REPRODUCE.md",
@@ -224,8 +224,8 @@
     },
     {
       "path": "code/make_revision_numbers.py",
-      "bytes": 5685,
-      "sha256": "3f6a8abecfab8a711c91f69d665be10e2c277447d12a9bb5b5d91746ae46079d"
+      "bytes": 5781,
+      "sha256": "bd96143a3a8d5dbb4bea67159da6aa0ecbb4fba8867eebd3bfbedd611a6732d0"
     },
     {
       "path": "code/make_semantic_table.py",
@@ -254,8 +254,8 @@
     },
     {
       "path": "code/package_artifact.py",
-      "bytes": 6073,
-      "sha256": "e383a5d1c3d5f807f46037b88ba76c94a2a2e1b482ab270229a2548a93996af8"
+      "bytes": 6103,
+      "sha256": "2519bc11c4b735fe95ddf3eab3d3d42609f4f9c0edf51d592ef6896e9cc9ec90"
     },
     {
       "path": "code/pages.py",
@@ -299,8 +299,8 @@
     },
     {
       "path": "code/revision_a1_make_lineage.py",
-      "bytes": 11017,
-      "sha256": "c67521ad92b9a7686c09f26a1574bb3831e565ad2e36ddbc56b93f4649d838f1"
+      "bytes": 12006,
+      "sha256": "97b7190906d34ebda56e9af4a3b4c9d50681a91f8eedbd371fc67b2505177e32"
     },
     {
       "path": "code/revision_a1_numbers.py",
@@ -326,6 +326,11 @@
       "path": "code/revision_a5_flips.py",
       "bytes": 11351,
       "sha256": "7f3dd00a0b85d8a1f2035908840b0608f260c97de1aa1775fb6940e9e4280a49"
+    },
+    {
+      "path": "code/revision_h1_counts.py",
+      "bytes": 16622,
+      "sha256": "e30ea490512227048b408791184b8fbd018e656904014b3180b5fc754a028bb0"
     },
     {
       "path": "code/run_m2w.py",
