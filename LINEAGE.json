@@ -468,16 +468,110 @@
    "note": "Same script writes tables/tab_semantic.tex."
   },
   {
-   "output": "manuscript/tables/tab_main.tex",
-   "output_sha256": "ef556a695f72bf568caae7f74aa8eae4e68a8e503ae29968deae97b715e06169",
-   "script": "artifact/code/make_table1.py",
-   "script_sha256": "4c798e0fef8a2d8e2e13bdeee438d7fa62e8d588025ce8c2fe9629d32ccd754d",
+   "output": "manuscript/shortlist-audit-numbers.tex",
+   "output_sha256": "4d80d4865bab687d4e22b0d1a6a079ff59969cce11424dfe3f4c0e0edf2651f4",
+   "script": "artifact/code/camera_ready_tables.py",
+   "script_sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b",
+   "helper_scripts": [
+    {
+     "path": "artifact/code/recompute_public.py",
+     "sha256": "a6b5287c7275787c2792752fa03d695a6a756277857f02f7b93dd839198f0072"
+    }
+   ],
    "result_inputs": [
     {
-     "path": "artifact/results/m2w_summary_q7.json",
+     "path": "artifact/results_public/m2w_steps.jsonl",
      "exists": true,
-     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+     "sha256": "5003deb553923422ffade27e1c407269d845bd99981b070d48e37ec5d214a38b"
     },
+    {
+     "path": "artifact/results_public/m2w_flags.jsonl",
+     "exists": true,
+     "sha256": "cedc900347a6ee5c7e300a55cef83925c3c32af2983606d937c8fa7fd019597d"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_replay.jsonl",
+     "exists": true,
+     "sha256": "8c7a2311c0de7dd39007601f5cd3fec9c9848d58ba626c000f272ee7befb7023"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_embpick.jsonl",
+     "exists": true,
+     "sha256": "75b026919b3a194db35a068bc0580dfb53752f169106db5907df147b41bcc93e"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_llm_q7.jsonl",
+     "exists": true,
+     "sha256": "7aa574cb9007ca07c5b6ca2e908723b372a05337a61fcd5dd879d98cf8e1c67d"
+    },
+    {
+     "path": "artifact/results/fixedset_q7.jsonl",
+     "exists": true,
+     "sha256": "27375871f78a3c877334cf5527e097c9a6fddb328ceee4925303e4acecea0a07"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Shared-candidate comparison; task bootstrap, 2000 draws, seed 20261224."
+  },
+  {
+   "output": "manuscript/strata-numbers.tex",
+   "output_sha256": "ba4cc96324a1ec547c3d650a2380db99fb57af891cac2df0ed52c15bcd4e3a2f",
+   "script": "artifact/code/camera_ready_tables.py",
+   "script_sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b",
+   "helper_scripts": [
+    {
+     "path": "artifact/code/stratum_breaks.py",
+     "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
+    },
+    {
+     "path": "artifact/code/recompute_public.py",
+     "sha256": "a6b5287c7275787c2792752fa03d695a6a756277857f02f7b93dd839198f0072"
+    }
+   ],
+   "result_inputs": [
+    {
+     "path": "artifact/results_public/m2w_steps.jsonl",
+     "exists": true,
+     "sha256": "5003deb553923422ffade27e1c407269d845bd99981b070d48e37ec5d214a38b"
+    },
+    {
+     "path": "artifact/results_public/m2w_flags.jsonl",
+     "exists": true,
+     "sha256": "cedc900347a6ee5c7e300a55cef83925c3c32af2983606d937c8fa7fd019597d"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_replay.jsonl",
+     "exists": true,
+     "sha256": "8c7a2311c0de7dd39007601f5cd3fec9c9848d58ba626c000f272ee7befb7023"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_embpick.jsonl",
+     "exists": true,
+     "sha256": "75b026919b3a194db35a068bc0580dfb53752f169106db5907df147b41bcc93e"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_llm_q7.jsonl",
+     "exists": true,
+     "sha256": "7aa574cb9007ca07c5b6ca2e908723b372a05337a61fcd5dd879d98cf8e1c67d"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_llm_l8.jsonl",
+     "exists": true,
+     "sha256": "64a5a48aeb4a02482a87684036e981da57800eb388fb20c22a344153a04be52e"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Break rates by AX stratum for both readers."
+  },
+  {
+   "output": "manuscript/tables/tab_label_views.tex",
+   "output_sha256": "c0304f3774ae6a670c56da4289a4c30e4029125f81fac85d892f1cfce59e8fcf",
+   "script": "artifact/code/camera_ready_tables.py",
+   "script_sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b",
+   "helper_scripts": [],
+   "result_inputs": [
     {
      "path": "artifact/results/m2w_summary_q7_lf2.json",
      "exists": true,
@@ -486,13 +580,65 @@
    ],
    "local_data_inputs": [],
    "missing_result_inputs": [],
-   "note": "make_tables.py also writes this file from the same rows; make_table1.py is the one with a provenance record (results/table1_provenance.json)."
+   "note": "Label-free sentences, clean and composed accuracy."
+  },
+  {
+   "output": "manuscript/tables/tab_main.tex",
+   "output_sha256": "c9617c99ef1ffff6ea5682ce7bb4171d144e50ae63d1d8f8da8b6ea3297706a8",
+   "script": "artifact/code/camera_ready_tables.py",
+   "script_sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b",
+   "helper_scripts": [
+    {
+     "path": "artifact/code/stratum_breaks.py",
+     "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
+    },
+    {
+     "path": "artifact/code/recompute_public.py",
+     "sha256": "a6b5287c7275787c2792752fa03d695a6a756277857f02f7b93dd839198f0072"
+    }
+   ],
+   "result_inputs": [
+    {
+     "path": "artifact/results/m2w_summary_q7.json",
+     "exists": true,
+     "sha256": "63a836c35c878201d2b01145120f45010655cfdea87dcb2536d1127e3c9d72b3"
+    },
+    {
+     "path": "artifact/results_public/m2w_steps.jsonl",
+     "exists": true,
+     "sha256": "5003deb553923422ffade27e1c407269d845bd99981b070d48e37ec5d214a38b"
+    },
+    {
+     "path": "artifact/results_public/m2w_flags.jsonl",
+     "exists": true,
+     "sha256": "cedc900347a6ee5c7e300a55cef83925c3c32af2983606d937c8fa7fd019597d"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_replay.jsonl",
+     "exists": true,
+     "sha256": "8c7a2311c0de7dd39007601f5cd3fec9c9848d58ba626c000f272ee7befb7023"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_embpick.jsonl",
+     "exists": true,
+     "sha256": "75b026919b3a194db35a068bc0580dfb53752f169106db5907df147b41bcc93e"
+    },
+    {
+     "path": "artifact/results_public/m2w_outcomes_llm_q7.jsonl",
+     "exists": true,
+     "sha256": "7aa574cb9007ca07c5b6ca2e908723b372a05337a61fcd5dd879d98cf8e1c67d"
+    }
+   ],
+   "local_data_inputs": [],
+   "missing_result_inputs": [],
+   "note": "Clean, AX-preserving and composed columns as in make_table1.py; AX-changed columns from stratum_breaks.py."
   },
   {
    "output": "manuscript/tables/tab_semantic.tex",
-   "output_sha256": "5b10bb0ba15befe0f53cf51fe34642effd3ae13c5393327ef459090051a1cb2e",
-   "script": "artifact/code/make_semantic_table.py",
-   "script_sha256": "b8cb203a5ee4a29c96dbcdbaec35d30df2d9535190d1f366e93bfc472a0d264e",
+   "output_sha256": "45f5ed44d5861146760d93ab5147a4e9391e239db9da7daa70f5af7296665487",
+   "script": "artifact/code/camera_ready_tables.py",
+   "script_sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b",
+   "helper_scripts": [],
    "result_inputs": [
     {
      "path": "artifact/results/semantic_rescoring.json",
@@ -507,7 +653,7 @@
    ],
    "local_data_inputs": [],
    "missing_result_inputs": [],
-   "note": "Same script writes semantic-uncertainty-numbers.tex. The Inside column is descriptive (score and hits, no interval). semantic_uncertainty.json is made by analyze_semantic_uncertainty.py from semantic_rescoring.json plus data/external/semantic-escalation-bench and semantic-rescoring/membership.json."
+   "note": "The numbers of make_semantic_table.py without the rank column."
   },
   {
    "output": "manuscript/tables/tab_wording.tex",
@@ -593,6 +739,6 @@
    "m2w_summary_q7.json": true,
    "m2w_summary_q7_lf2.json": true
   },
-  "table_sha256_matches_manuscript/tables/tab_main.tex": true
+  "table_note": "table1_provenance.json records the digest of the table as make_table1.py writes it. The published layout, with the AX-changed columns, comes from camera_ready_tables.py."
  }
 }

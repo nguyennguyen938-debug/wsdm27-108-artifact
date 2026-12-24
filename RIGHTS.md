@@ -48,8 +48,8 @@ The resulting archive is deliberately labeled **code plus numeric result files**
 complete reproducibility release: it has no snapshots, no page text and no model-written text. A new
 result file ships only after the same field-by-field audit and an explicit allowlist addition. No upload
 or publication is performed by the script.
-Author-code licensing and anonymous release review remain prerequisites for
-external publication. The old `.shipignore` and `export_ship_caches.py` are not
+The authors' code is released under the MIT license (`LICENSE`). That license does not extend to the
+third-party material in the table above. The old `.shipignore` and `export_ship_caches.py` are not
 release-authoritative and must not be used to approve a whole-workspace upload.
 
 

@@ -1,4 +1,19 @@
-# Artifact: drift robustness of web-agent grounding, measured offline
+# Artifact: What Do UI-Drift Tests Measure? An Accessibility-Tree Audit of Web Grounding
+
+Code, numeric results and supplement (`supplement.pdf`) of the WSDM 2027 short paper,
+https://doi.org/10.1145/3862322.3877467.
+
+The numbers of the main grounding results can be recomputed without a model, a browser or the dataset:
+
+```sh
+pip install numpy
+python code/recompute_public.py            # Table 1: clean, AX-preserving and composed columns
+python code/stratum_breaks.py              # AX-changed columns and break rates by stratum
+python code/camera_ready_tables.py out     # LaTeX of Tables 1 and 2, label-free table, added macros
+```
+
+The authors' code is under the MIT license (`LICENSE`). Third-party material keeps its own terms, see
+`RIGHTS.md` and `THIRD_PARTY.md`.
 
 In the authors' working copy, every number in the paper is produced by the scripts in `code/`
 from the raw outputs in `results/`. The distributed package holds the code, the pins and a set of
@@ -34,6 +49,8 @@ code/
   make_tables.py           numbers.tex, tables and figures of the manuscript
   export_public_results.py writes results_public/ (step-level hit tables without text) and checks every shipped result file
   recompute_public.py      Table 1 statistics and bootstrap intervals from results_public/ alone
+  stratum_breaks.py        break rates split by AX preservation, from results_public/ alone (added after review)
+  camera_ready_tables.py   published layout of Tables 1 and 2, label-free table, strata and shared-candidate macros
   server_*.sh              launch scripts used on the GPU box (working copy only, not in the package)
 ```
 
@@ -113,6 +130,7 @@ venv/bin/python code/revision_h1_counts.py        # role+name transitions on the
 venv/bin/python code/make_revision_numbers.py     # -> ../manuscript/revision-numbers.tex
 venv/bin/python code/make_semantic_table.py       # Table 2, now with the Inside column
 venv/bin/python code/revision_a1_make_lineage.py  # -> LINEAGE.json
+venv/bin/python code/camera_ready_tables.py ../manuscript --lineage   # tables and macros added after review, and their entries
 ```
 
 They read the saved `results/` and local `data/`, make no model call and write to
@@ -136,8 +154,9 @@ edits inside the frontier; it writes `results/revision/a3-numbers.tex`, which
 again, so the script can be run.
 Regenerated on 2026-11-04 (besides the input audit above): `intent_quote_audit.json`, `composed_frontier_audit.json` and `reprobreak_restoration_audit.json`. With them `make_tables.py` and `summarize_revision_controls.py` reproduce `numbers.tex` and `external-control-numbers.tex` (up to line endings), so the warning above no longer applies. Only the restoration audit uses Chromium: 151.0.7922.34 (Playwright 1.62.0), not the 153.0.8010.12 build. The rapidfuzz import was met by an in-process stub that was never called, and Python ran with `PYTHONUTF8=1`.
 `LINEAGE.json` lists, for each manuscript number or table file, the script that writes it, its
-inputs and their SHA-256, and the inputs missing from this tree (none at present). It is written
-by `revision_a1_make_lineage.py`, not by hand; rerun it after any change to a listed script or output.
+inputs and their SHA-256, and the inputs missing from this tree (none at
+present). It is written by `revision_a1_make_lineage.py` and `camera_ready_tables.py --lineage`, not by
+hand; rerun them in that order after any change to a listed script or output.
 
 Run tags: `_q7` is the main run (Qwen2.5-7B-Instruct-AWQ on vLLM, constrained-choice harness),
 `_l8` the Llama-3.1-8B replication; suffix `_lf` marks the label-free step sentences. The tags
@@ -154,12 +173,12 @@ are fixed in the analysis scripts.
 
 ## What the package contains
 
-The package written by `code/package_artifact.py` holds exactly the 177 files in its `ALLOW`
+The package written by `code/package_artifact.py` holds exactly the 181 files in its `ALLOW`
 list, plus the `SHIP-MANIFEST.json` that records their SHA-256:
 
-- Documents and pins (10): `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
+- Documents and pins (12): `LICENSE`, `supplement.pdf`, `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
   `REPRODUCE.md`, `RESCORE.md`, `requirements.txt`, `MODEL-DIGESTS.json` and `LINEAGE.json`.
-- Code (67 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
+- Code (69 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
   grounding runs behind Table 1 and the analyses built on them (fixed-shortlist ablation, 32B reader,
   repair, paired sentence retention, task channel, cross-encoder and matched-reader controls, verifier
   factorial); the input and snapshot audits; the ReproBreak release checks and the Enhanced Similo
@@ -167,8 +186,8 @@ list, plus the `SHIP-MANIFEST.json` that records their SHA-256:
   (`make_tables.py`, `make_table1.py`, `make_wording_table.py`, `make_semantic_table.py`,
   `revision_a1_*.py` to `revision_a3_*.py`, `revision_h1_counts.py`, `make_revision_numbers.py`, `revision_a1_make_lineage.py`);
   the packaging and rights gate (`package_artifact.py`, `inventory_distribution_rights.py`); and the
-  two scripts that write and re-use the numeric result files (`export_public_results.py`,
-  `recompute_public.py`).
+  four scripts that write and re-use the numeric result files (`export_public_results.py`,
+  `recompute_public.py`, `stratum_breaks.py`, `camera_ready_tables.py`).
 - Tests (14 files), one per area above, including `test_packaging.py` and `test_public_results.py`.
 - Numeric result files (86 files, listed below).
 

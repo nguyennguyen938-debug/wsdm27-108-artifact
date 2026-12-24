@@ -20,9 +20,14 @@
       "sha256": "bed222856bcaf8e4f07a8e4ec2f86325f252f6c352772d0fbbbda48c45729731"
     },
     {
+      "path": "LICENSE",
+      "bytes": 1169,
+      "sha256": "b883fefe0b03cb996c1338d4e2a1485cdbb8b6d8fce75ecca27a1b7ee2e44007"
+    },
+    {
       "path": "LINEAGE.json",
-      "bytes": 23865,
-      "sha256": "c1f4275d0ef069322571dd1b9dcb272003ef654ec96352cd3510db6618d75fa1"
+      "bytes": 28940,
+      "sha256": "92131bf92163ef520e2e04a7a693dc65fadf459f5db69303aa62edce72ebb09a"
     },
     {
       "path": "MODEL-DIGESTS.json",
@@ -36,8 +41,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21754,
-      "sha256": "f61fbeec9982bfb1aa12ebbce1acbe8c2b3937d37315f418603226140dce6880"
+      "bytes": 22967,
+      "sha256": "f86f36ad126621e8680619fdb06bf4c87811da6925d5ea9d013c7bfff7f8a888"
     },
     {
       "path": "REPRODUCE.md",
@@ -51,8 +56,8 @@
     },
     {
       "path": "RIGHTS.md",
-      "bytes": 11037,
-      "sha256": "b5470fdd7d5cbf51622417ce8315597f96d36af1a7d241cf1b85a01c400203fe"
+      "bytes": 11081,
+      "sha256": "ff2b4d3ab287d3483fc99af7b94d034592326bb8838a6606fc9dd8c52f2e7ebc"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -153,6 +158,11 @@
       "path": "code/calibrate_release_edits.py",
       "bytes": 9388,
       "sha256": "01e0d27a16d8e289b2a69db9ac4398c75a6387fad1163a104a366930b724c81f"
+    },
+    {
+      "path": "code/camera_ready_tables.py",
+      "bytes": 8538,
+      "sha256": "45d8bd3c6d97784f47a46bb44d936b7bf5872d5d5708c70e32d61a10e6658d4b"
     },
     {
       "path": "code/capture_reprobreak.py",
@@ -261,8 +271,8 @@
     },
     {
       "path": "code/package_artifact.py",
-      "bytes": 7250,
-      "sha256": "e5ce5bec24216f314036d00af435b69ffd6aec2b79f558f1c70e9551cb2dc8b7"
+      "bytes": 7341,
+      "sha256": "05d3d2b5dcf55230ede559aa26561b2ae96968868b541870dc1a59a72806f81f"
     },
     {
       "path": "code/pages.py",
@@ -311,8 +321,8 @@
     },
     {
       "path": "code/revision_a1_make_lineage.py",
-      "bytes": 12074,
-      "sha256": "440611960ee7cbe7d20ea6544db1e7a08509cd7276f9f4b5fb2a1ec2f46df7ee"
+      "bytes": 12206,
+      "sha256": "56d14d984d15dd03c573244e2bdd6c270ce85d60240a28fe0c82f3921443109f"
     },
     {
       "path": "code/revision_a1_numbers.py",
@@ -358,6 +368,11 @@
       "path": "code/similo_repro.py",
       "bytes": 3558,
       "sha256": "bf695e2c65d990239a8ae079d3851bed7bd7bd643afbcbaeed379cf7182fef1d"
+    },
+    {
+      "path": "code/stratum_breaks.py",
+      "bytes": 4524,
+      "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
     },
     {
       "path": "code/summarize_input_audit.py",
@@ -828,6 +843,11 @@
       "path": "results_public/server_determinism_vllm.json",
       "bytes": 129,
       "sha256": "5348f3960d8307e32b4738ba6a177b77b14262d0a2eb12d54aecfc741323286f"
+    },
+    {
+      "path": "supplement.pdf",
+      "bytes": 456951,
+      "sha256": "f88b4e735f8d252ff5eb736d83ce47718a1ede7e51af0aff75bee1d28adbf021"
     },
     {
       "path": "tests/test_enhanced_similo.py",

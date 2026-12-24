@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOW = (
     # documents and pins
     "README.md", "DATA.md", "RIGHTS.md", "PROOFS.md", "THIRD_PARTY.md", "requirements.txt",
-    "REPRODUCE.md", "MODEL-DIGESTS.json", "RESCORE.md", "LINEAGE.json",
+    "REPRODUCE.md", "MODEL-DIGESTS.json", "RESCORE.md", "LINEAGE.json", "supplement.pdf", "LICENSE",
     # page, operator, AX tree and view code
     "code/pages.py", "code/operators.py", "code/axtree.py", "code/views.py",
     # Mind2Web build, generation and grounding runs (Table 1)
@@ -53,6 +53,7 @@ ALLOW = (
     "code/package_artifact.py", "code/inventory_distribution_rights.py",
     # numeric result files and the scripts that write and re-use them
     "code/export_public_results.py", "code/recompute_public.py",
+    "code/stratum_breaks.py", "code/camera_ready_tables.py",
     # tests
     "tests/test_frontier.py", "tests/test_packaging.py", "tests/test_semantic_uncertainty.py",
     "tests/test_enhanced_similo.py", "tests/test_menu_mapping.py", "tests/test_ranking.py",

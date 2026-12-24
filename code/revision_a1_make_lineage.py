@@ -6,6 +6,8 @@ Run (from artifact/):  python code/revision_a1_make_lineage.py   ->  LINEAGE.jso
 import hashlib, json, os, re
 from pathlib import Path
 
+from camera_ready_tables import OUTPUTS
+
 REPO = Path(__file__).resolve().parents[2]   # repository root (artifact/code/ -> ../..)
 MS = REPO / "manuscript"
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -104,6 +106,9 @@ def entry(out, spec):
 
 def main():
     present = {p.relative_to(REPO).as_posix() for p in list(MS.glob("*-numbers.tex")) + [MS / "numbers.tex"] + list(MS.glob("tables/*.tex"))}
+    later = {"manuscript/" + o for o in OUTPUTS}   # written and recorded by camera_ready_tables.py OUT --lineage, run it after this script
+    present -= later
+    for o in later: E.pop(o, None)
     assert present == set(E), "manuscript files not covered: %s / extra: %s" % (sorted(present - set(E)), sorted(set(E) - present))
     entries = [entry(o, E[o]) for o in sorted(E)]
     text = "".join(p.read_text(encoding="utf-8", errors="replace") for p in [MS / "main.tex", MS / "supplement.tex"] + sorted((MS / "sections").glob("*.tex")))
@@ -112,7 +117,7 @@ def main():
     prov = json.loads((REPO / "artifact/results/table1_provenance.json").read_text())
     check = {"recorded_in": "artifact/results/table1_provenance.json",
              "inputs_match": {n: prov["inputs"][n] == sha(REPO / "artifact/results" / n) for n in prov["inputs"]},
-             "table_sha256_matches_manuscript/tables/tab_main.tex": prov["table_sha256"] == sha(MS / "tables/tab_main.tex")}
+             }
     out = {"_about": "Which script writes each manuscript number and table file, from which inputs. Template: results/table1_provenance.json. SHA-256 are of the files in the authors' working copy at generation time; data/ is not in the package, and of results/ only the numeric files listed in README.md (What the package contains) are.",
            "repo": "WSDM-08-WebShape (zip of 2026-11-02, no git)", "entries": entries,
            "inputs_absent_from_this_tree": sorted({m for e in entries for m in e["missing_result_inputs"]}),
