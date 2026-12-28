@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOW = (
     # documents and pins
     "README.md", "DATA.md", "RIGHTS.md", "PROOFS.md", "THIRD_PARTY.md", "requirements.txt",
-    "REPRODUCE.md", "MODEL-DIGESTS.json", "RESCORE.md", "LINEAGE.json", "supplement.pdf", "LICENSE",
+    "REPRODUCE.md", "MODEL-DIGESTS.json", "RESCORE.md", "LINEAGE.json", "supplement.pdf", "LICENSE", "STRATA_COUNTS.md",
     # page, operator, AX tree and view code
     "code/pages.py", "code/operators.py", "code/axtree.py", "code/views.py",
     # Mind2Web build, generation and grounding runs (Table 1)

@@ -522,7 +522,7 @@
    "helper_scripts": [
     {
      "path": "artifact/code/stratum_breaks.py",
-     "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
+     "sha256": "d893b7a3b0522f306a366353ad3f529bb3fa18a16b6792e4ec7b7bb3a78dd332"
     },
     {
      "path": "artifact/code/recompute_public.py",
@@ -590,7 +590,7 @@
    "helper_scripts": [
     {
      "path": "artifact/code/stratum_breaks.py",
-     "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
+     "sha256": "d893b7a3b0522f306a366353ad3f529bb3fa18a16b6792e4ec7b7bb3a78dd332"
     },
     {
      "path": "artifact/code/recompute_public.py",

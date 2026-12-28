@@ -22,12 +22,12 @@
     {
       "path": "LICENSE",
       "bytes": 1169,
-      "sha256": "317c6f98b8cb543cffb7ac2690c2bb5a1945329517948805e628a3f570641b83"
+      "sha256": "ad2dc88766a8cf1cdf0f6c28c6b2be33cf0da53928a546417ebe2ae3e52240f9"
     },
     {
       "path": "LINEAGE.json",
       "bytes": 28940,
-      "sha256": "92131bf92163ef520e2e04a7a693dc65fadf459f5db69303aa62edce72ebb09a"
+      "sha256": "404ab769b5b678a7caba7ddc4cb163251bd7b7277c0e7352f7921b5fc0b7fea0"
     },
     {
       "path": "MODEL-DIGESTS.json",
@@ -41,8 +41,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22967,
-      "sha256": "f86f36ad126621e8680619fdb06bf4c87811da6925d5ea9d013c7bfff7f8a888"
+      "bytes": 23097,
+      "sha256": "0f0904f768176d533095518e71c520e04a7e2de0f24cd212f388ffe43bdb5834"
     },
     {
       "path": "REPRODUCE.md",
@@ -58,6 +58,11 @@
       "path": "RIGHTS.md",
       "bytes": 11081,
       "sha256": "ff2b4d3ab287d3483fc99af7b94d034592326bb8838a6606fc9dd8c52f2e7ebc"
+    },
+    {
+      "path": "STRATA_COUNTS.md",
+      "bytes": 7615,
+      "sha256": "207028f5bc6a1be9cd926de901c5a78b62381e7103b93e812abb5d97b30525d8"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -271,8 +276,8 @@
     },
     {
       "path": "code/package_artifact.py",
-      "bytes": 7341,
-      "sha256": "05d3d2b5dcf55230ede559aa26561b2ae96968868b541870dc1a59a72806f81f"
+      "bytes": 7361,
+      "sha256": "669f7ac1f5276f9596b322565e1d3810e3713e9ae5f2e72bc12c1d0efa493e4d"
     },
     {
       "path": "code/pages.py",
@@ -371,8 +376,8 @@
     },
     {
       "path": "code/stratum_breaks.py",
-      "bytes": 4524,
-      "sha256": "8a6531624553b78c114c432cb87abf3dc9035243409eca945e3bd7ae942cbb10"
+      "bytes": 7779,
+      "sha256": "d893b7a3b0522f306a366353ad3f529bb3fa18a16b6792e4ec7b7bb3a78dd332"
     },
     {
       "path": "code/summarize_input_audit.py",
@@ -846,8 +851,8 @@
     },
     {
       "path": "supplement.pdf",
-      "bytes": 456951,
-      "sha256": "f88b4e735f8d252ff5eb736d83ce47718a1ede7e51af0aff75bee1d28adbf021"
+      "bytes": 468054,
+      "sha256": "947a88da7dd2620c1ee209f17b2e0f47a7e692668263d87e6f2c0550d3dd9381"
     },
     {
       "path": "tests/test_enhanced_similo.py",

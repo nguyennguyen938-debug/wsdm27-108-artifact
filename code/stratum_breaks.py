@@ -4,8 +4,11 @@ Pools single-operator step/edit pairs, as the AX-preserving columns of Table 1 d
 preserving, changed and pooled strata. Intervals are 95% task-cluster bootstraps (2,000 draws, seed
 20261224); every grounder shares the same resampled tasks, so AX-minus-DOM contrasts are paired.
 
-  python code/stratum_breaks.py      # print the strata; camera_ready_tables.py writes them to LaTeX
+  python code/stratum_breaks.py              # print the strata; camera_ready_tables.py writes them to LaTeX
+  python code/stratum_breaks.py --counts     # write STRATA_COUNTS.md: N, C, B, F for every grounder and stratum
 """
+import sys
+
 import numpy as np
 
 import recompute_public as R
@@ -90,7 +93,46 @@ def strata():
     return mac, cells
 
 
+def counts_table():
+    """STRATA_COUNTS.md, from the public files; also checks the published Table 1 counts."""
+    out = ["# Counts behind the break rates", "",
+           "Written by `python code/stratum_breaks.py --counts`. Units are applicable step/edit pairs of the five single operators,",
+           "label-quoting sentences. N: pairs. C: correct on the clean page. B: correct to wrong. F: wrong to correct.",
+           "Break rate = 100 B / C (undefined when C = 0). Net change = 100 (F - B) / N, in percentage points.",
+           "C counts pairs, not steps: a step contributes once per applicable edit, so C is not clean accuracy times N.",
+           "AX preservation is `ax_same` in `results_public/m2w_flags.jsonl`.",
+           "The Qwen2.5-32B reader ran only on Attr and Wrap, so its strata are marked and not comparable with the others.", "",
+           "| Model | View or method | Stratum | N | C | B | F | Break rate (%) | Net change (pp) | Outcomes |",
+           "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |"]
+    label = {"Pres": "AX-preserving", "Chg": "AX-changed", "Pool": "pooled"}
+    views = {"llm_ax": "AX", "llm_mindact": "MindAct", "llm_rawdom": "raw DOM"}
+    base = [("Replay", {"xpath": "absolute XPath", "idxpath": "id-anchored XPath", "attr": "attribute locator", "rolename": "role + name",
+                        "similo": "Similo (geometry-free)"}, "m2w_outcomes_replay.jsonl"),
+            ("Lexical", {"lex_ax": "AX names"}, "m2w_outcomes_embpick.jsonl"),
+            ("MiniLM-L6-v2", {"emb_ax": "AX", "emb_mindact": "MindAct"}, "m2w_outcomes_embpick.jsonl")]
+    runs = [("m2w_outcomes_llm_q7.jsonl", base + [("Qwen2.5-7B-Instruct-AWQ", views, "m2w_outcomes_llm_q7.jsonl")]),
+            ("m2w_outcomes_llm_l8.jsonl", [("Llama-3.1-8B-Instruct-AWQ", views, "m2w_outcomes_llm_l8.jsonl")]),
+            ("m2w_outcomes_llm_q32.jsonl", [("Qwen2.5-32B-Instruct-AWQ", views, "m2w_outcomes_llm_q32.jsonl")])]
+    for run, groups in runs:
+        data = R.load("m2w_outcomes_embpick.jsonl", run)
+        tasks = {t: i for i, t in enumerate(sorted(set(data[0].values())))}
+        for model, methods, source in groups:
+            for g, name in methods.items():
+                for key, same in STRATA.items():
+                    n, c, _, b, f = counts(data, tasks, g, same).sum(0).astype(int)
+                    if n == 0:
+                        continue
+                    if model.startswith("Qwen2.5-7B") and key == "Pres":
+                        assert (n, c, b, f) == {"llm_ax": (1100, 596, 0, 0), "llm_mindact": (1100, 503, 68, 25), "llm_rawdom": (1100, 411, 97, 83)}[g]
+                    out.append("| %s | %s | %s | %d | %d | %d | %d | %s | %+.2f | `results_public/%s` |" % (
+                        model, name, label[key] + (" (Attr, Wrap only)" if "32B" in model else ""), n, c, b, f, "%.2f" % (100 * b / c) if c else "undefined", 100 * (f - b) / n, source))
+    (R.ROOT / "STRATA_COUNTS.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
+
+
 if __name__ == "__main__":
+    if "--counts" in sys.argv[1:]:
+        counts_table()
+        raise SystemExit
     macros, table_cells = strata()
     for k, v in macros:
         print(k, v)

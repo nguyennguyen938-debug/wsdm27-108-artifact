@@ -9,6 +9,7 @@ The numbers of the main grounding results can be recomputed without a model, a b
 pip install numpy
 python code/recompute_public.py            # Table 1: clean, AX-preserving and composed columns
 python code/stratum_breaks.py              # AX-changed columns and break rates by stratum
+python code/stratum_breaks.py --counts     # N, C, B and F for every grounder and stratum (STRATA_COUNTS.md)
 python code/camera_ready_tables.py out     # LaTeX of Tables 1 and 2, label-free table, added macros
 ```
 
@@ -173,10 +174,10 @@ are fixed in the analysis scripts.
 
 ## What the package contains
 
-The package written by `code/package_artifact.py` holds exactly the 181 files in its `ALLOW`
+The package written by `code/package_artifact.py` holds exactly the 182 files in its `ALLOW`
 list, plus the `SHIP-MANIFEST.json` that records their SHA-256:
 
-- Documents and pins (12): `LICENSE`, `supplement.pdf`, `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
+- Documents and pins (13): `LICENSE`, `supplement.pdf`, `STRATA_COUNTS.md`, `README.md`, `DATA.md`, `RIGHTS.md`, `PROOFS.md`, `THIRD_PARTY.md`,
   `REPRODUCE.md`, `RESCORE.md`, `requirements.txt`, `MODEL-DIGESTS.json` and `LINEAGE.json`.
 - Code (69 scripts): the page, operator, AX-tree and view code; the Mind2Web build, generation and
   grounding runs behind Table 1 and the analyses built on them (fixed-shortlist ablation, 32B reader,
